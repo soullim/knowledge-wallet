@@ -1,54 +1,248 @@
 {
-  "updated": "2026년 11월 30일 AM 06:15",
-  "count": 304,
+  "updated": "2026년 12월 1일 PM 02:21",
+  "count": 309,
   "articles": [
+    {
+      "category": "frontend",
+      "title": "워드프레스 웹사이트의 코어 웹 바이탈 개선 방법: 개발자를 위한 실용 가이드",
+      "summary": "워드프레스는 웹의 큰 부분을 차지하지만, 코어 웹 바이탈 문제는 주로 발생한다. 이는 워드프레스의 구성 요소들이 통합된 시스템으로 설계되지 않았기 때문이다.",
+      "summary_full": "워드프레스는 웹의 상당 부분을 운영하고 있으며, 코어 웹 바이탈 문제는 주로 이 플랫폼에서 나타난다. 이는 워드프레스의 기본 구성 요소들이 각자 최적화되어 있어 전체적으로 조화롭게 작동하지 않기 때문이다. 테마, 페이지 빌더, 여러 플러그인 및 호스팅 제공업체의 기본 설정이 복합적으로 작용하여 성능 저하를 초래한다. 따라서 개발자들은 이러한 문제를 해결하기 위해 실용적인 접근이 필요하다.",
+      "keywords": [
+        "워드프레스",
+        "코어 웹 바이탈",
+        "웹사이트 성능"
+      ],
+      "source": "dev.to",
+      "date": "12월 1일",
+      "publishedAt": "2026-12-01T14:20:31.000Z",
+      "url": "https://dev.to/growthkul/how-to-improve-core-web-vitals-on-a-wordpress-website-a-practical-guide-for-developers-2oo0",
+      "collectedAt": "2026-12-01"
+    },
     {
       "category": "industry",
       "title": "이사떡 캠페인 제작기",
-      "summary": "오늘의집이 이웃에게 첫인사를 전하기 위한 이사떡 캠페인을 디자인했다. 이 캠페인은 이사 후 이웃과의 관계를 돈독히 하기 위한 아이디어로 시작되었다.",
-      "summary_full": "오늘의집은 이웃에게 건네는 첫인사를 디자인하기 위해 이사떡 캠페인을 제작했다. 이 캠페인은 이사한 가구가 이웃에게 따뜻한 인사를 전하는 방법으로, 이사떡을 활용하여 소통을 촉진하고자 한다. 제작 과정에서는 다양한 디자인 요소와 메시지를 고민하며, 이웃 간의 친목을 도모하는 데 중점을 두었다. 이를 통해 이사 후 새로운 환경에 적응하는 데 도움을 주고자 한다.",
+      "summary": "오늘의집이 이웃에게 첫인사를 전하기 위해 이사떡 캠페인을 기획했다. 이 캠페인은 이사 후 이웃과의 관계를 돈독히 하기 위한 아이디어로 시작되었다.",
+      "summary_full": "오늘의집은 이웃에게 첫인사를 디자인하기 위해 '이사떡 캠페인'을 제작하였다. 이 캠페인은 이사 후 이웃과의 관계를 강화하기 위한 목적으로 기획되었다. 이사떡은 전통적인 인사 방식으로, 이웃에게 따뜻한 마음을 전하는 매개체로 활용된다. 캠페인의 제작 과정과 아이디어에 대한 자세한 설명이 포함되어 있다.",
       "keywords": [
         "이사떡",
         "캠페인",
         "이웃"
       ],
       "source": "오늘의집 Culture",
-      "date": "11월 30일",
-      "publishedAt": "2026-11-30T06:14:44.045Z",
+      "date": "12월 1일",
+      "publishedAt": "2026-12-01T14:20:12.673Z",
       "url": "https://www.bucketplace.com/post/2026-11-09-%EC%9D%B4%EC%9B%83%EC%97%90%EA%B2%8C-%EA%B1%B4%EB%84%A4%EB%8A%94-%EC%B2%AB%EC%9D%B8%EC%82%AC%EB%A5%BC-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%9C%EB%8B%A4%EB%A9%B4/",
-      "collectedAt": "2026-11-30"
+      "collectedAt": "2026-12-01"
     },
     {
       "category": "design",
-      "title": "Daily Prompt 전체",
-      "summary": "Daily Prompt의 모든 내용을 다룹니다. 다양한 주제와 아이디어를 제공하여 창의력을 자극합니다.",
-      "summary_full": "Daily Prompt는 매일 새로운 주제를 제시하여 글쓰기와 창의적 사고를 촉진합니다. 이 자료는 다양한 분야의 아이디어를 포함하고 있어, 작가와 예술가들에게 유용합니다. 또한, 각 프롬프트는 독창적인 접근 방식을 장려하여 독자들이 자신의 스타일을 개발할 수 있도록 돕습니다. 이로 인해 Daily Prompt는 창작 활동에 영감을 주는 중요한 자원으로 자리 잡고 있습니다.",
+      "title": "데일리 프롬프트 전체",
+      "summary": "데일리 프롬프트는 매일 제공되는 창의적인 글쓰기 주제입니다. 이를 통해 작가들은 다양한 아이디어를 탐색하고 글쓰기 능력을 향상시킬 수 있습니다.",
+      "summary_full": "데일리 프롬프트는 매일 새로운 주제를 제공하여 창의적인 글쓰기를 장려합니다. 작가들은 이 프롬프트를 통해 다양한 스타일과 장르를 실험할 수 있습니다. 또한, 정기적인 글쓰기 연습을 통해 자신만의 목소리를 찾고 발전시킬 수 있는 기회를 제공합니다. 이 프로그램은 초보자부터 숙련된 작가까지 모두에게 유용합니다.",
       "keywords": [
-        "프롬프트",
-        "창의력",
-        "글쓰기"
+        "글쓰기",
+        "창의성",
+        "프롬프트"
       ],
       "source": "Secondbrush Blog",
-      "date": "11월 30일",
-      "publishedAt": "2026-11-30T06:14:38.613Z",
+      "date": "12월 1일",
+      "publishedAt": "2026-12-01T14:20:07.185Z",
       "url": "https://blog.secondbrush.co.kr/tag/daily-prompt/",
-      "collectedAt": "2026-11-30"
+      "collectedAt": "2026-12-01"
     },
     {
       "category": "design",
       "title": "일라이 릴리, 칼리트릭스 인수 합의",
-      "summary": "일라이 릴리가 CALR 변이 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이번 인수는 혈액암 치료 분야에서의 경쟁력을 강화하기 위한 전략으로 풀이된다.",
-      "summary_full": "일라이 릴리가 CALR 변이 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이 인수는 혈액암 치료에 대한 연구와 개발을 더욱 가속화할 것으로 기대된다. 칼리트릭스는 혁신적인 치료법을 개발하고 있는 스타트업으로, 이번 거래는 업계의 큰 주목을 받고 있다. 일라이 릴리는 이를 통해 혈액암 치료 시장에서의 입지를 더욱 강화할 계획이다.",
+      "summary": "일라이 릴리가 CALR 변이 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이번 인수는 혈액암 치료에 대한 연구 및 개발을 강화하기 위한 전략으로 보인다.",
+      "summary_full": "일라이 릴리가 CALR 변이 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이 인수는 혈액암 치료에 대한 혁신적인 접근을 목표로 하고 있다. 칼리트릭스는 CALR 변이를 타겟으로 하는 치료제를 개발 중이다. 일라이 릴리는 이번 인수를 통해 혈액암 분야에서의 입지를 더욱 강화할 계획이다.",
       "keywords": [
         "일라이 릴리",
         "칼리트릭스",
-        "혈액암"
+        "혈액암",
+        "CALR 변이",
+        "인수 합의"
       ],
       "source": "TMSS 매거진",
-      "date": "11월 30일",
-      "publishedAt": "2026-11-30T06:14:33.719Z",
+      "date": "12월 1일",
+      "publishedAt": "2026-12-01T14:20:01.698Z",
       "url": "https://tmssmag.com/article/lilly-calytrix-bio-acquisition-mcalr-15-billion",
-      "collectedAt": "2026-11-30"
+      "collectedAt": "2026-12-01"
+    },
+    {
+      "category": "industry",
+      "title": "인간 없는 운전석, 피지컬 AI의 안전성 검증",
+      "summary": "AI가 물리적 세계에서 인간을 대신하여 운전하는 시대가 열렸다. 피지컬 AI의 상용화는 안전성을 사회에 입증하는 과제를 안고 있다.",
+      "summary_full": "AI가 인간 없이 운전하는 화물트럭과 굴착기가 등장하고 있다. 이러한 피지컬 AI의 상용화는 완전 자율 주행 능력 확보를 넘어야 한다. 특히, 사람의 개입 없이 기계를 안전하게 움직일 수 있다는 것을 사회에 입증해야 한다. 이는 기술 발전과 함께 중요한 사회적 과제가 되고 있다.",
+      "keywords": [
+        "피지컬 AI",
+        "자율 주행",
+        "안전성 검증"
+      ],
+      "source": "바이라인네트워크",
+      "date": "12월 1일",
+      "publishedAt": "2026-12-01T14:17:41.000Z",
+      "url": "https://byline.network/2026/12/30-642/",
+      "collectedAt": "2026-12-01"
+    },
+    {
+      "category": "trend",
+      "title": "최고의 AI 로고 생성기 비교",
+      "summary": "AI 로고 생성기의 파일 형식을 기준으로 비교한 기사입니다. 다양한 생성기의 특징과 장단점을 분석합니다.",
+      "summary_full": "이 기사는 AI 로고 생성기를 파일 형식에 따라 비교합니다. 각 생성기의 특징과 장단점을 상세히 분석하여 사용자가 선택하는 데 도움을 줍니다. 로고 디자인에 관심 있는 사람들에게 유용한 정보를 제공합니다. 최신 AI 기술을 활용한 로고 생성의 트렌드도 다룹니다.",
+      "keywords": [
+        "AI 로고 생성기",
+        "디자인",
+        "기술 비교"
+      ],
+      "source": "dev.to",
+      "date": "12월 1일",
+      "publishedAt": "2026-12-01T14:15:09.000Z",
+      "url": "https://dev.to/usman_basheers/best-ai-logo-generators-compared-by-the-file-you-get-1d46",
+      "collectedAt": "2026-12-01"
+    },
+    {
+      "category": "industry",
+      "title": "구글, 피차이 CEO 개입 후 SMS로 잘못된 계정 정지 해제 가능",
+      "summary": "구글은 사용자들이 SMS를 통해 정지된 계정을 스스로 복구할 수 있도록 허용하기 시작했다. 이는 한 개발자의 계정 정지 사건이 화제가 된 후 이루어진 변화이다.",
+      "summary_full": "구글은 사용자들이 SMS를 통해 정지된 계정을 스스로 복구할 수 있도록 허용하기 시작했다. 이 변화는 한 개발자의 계정 정지 사건이 화제가 된 후 이루어졌다. 피차이 CEO는 이 사건에 공개적으로 응답하며, SMS 인증의 사용을 크게 확대할 것이라고 밝혔다. 이를 통해 더 많은 사용자들이 계정 정지 문제를 해결할 수 있게 될 예정이다.",
+      "keywords": [
+        "구글",
+        "계정 정지",
+        "SMS 인증"
+      ],
+      "source": "thenextweb.com",
+      "date": "12월 1일",
+      "publishedAt": "2026-12-01T14:13:22.000Z",
+      "url": "https://thenextweb.com/news/google-account-bans-sms-verification-ai-training-opt-out",
+      "collectedAt": "2026-12-01"
+    },
+    {
+      "category": "trend",
+      "title": "유튜브, AI로 개인 맞춤형 연말 요약 제작",
+      "summary": "유튜브 개발자들은 방대한 데이터셋을 활용해 개인의 시청 기록에서 패턴을 찾아내는 AI를 사용했다. 이 과정에서 사용자에게 불쾌감을 주지 않도록 주의했다.",
+      "summary_full": "유튜브는 연말 요약을 개인 맞춤형으로 만들기 위해 AI 기술을 적극 활용했다. 개발자들은 사용자의 시청 기록에서 패턴을 분석하여 개인화된 내러티브를 생성했다. 이 과정에서 사용자가 느낄 수 있는 불쾌감을 최소화하기 위해 노력했다. 결과적으로, 사용자에게 더욱 친근하고 의미 있는 연말 요약을 제공하게 되었다.",
+      "keywords": [
+        "유튜브",
+        "AI",
+        "개인 맞춤형"
+      ],
+      "source": "wired.com",
+      "date": "12월 1일",
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "collectedAt": "2026-12-01"
+    },
+    {
+      "category": "industry",
+      "title": "미디어 리터러시의 시각화: 색상, 대비 및 '소수 장벽'의 현실",
+      "summary": "데이터 시각화에서 그래프는 여러 가정에 의존한다. 잘 설계된 그래프는 읽는 것보다 더 빠르게 정보를 처리할 수 있는 장점을 제공한다.",
+      "summary_full": "데이터 시각화 작업 중 그래프는 여러 가지 가정에 기반하고 있다는 점이 인상적이다. 특히 시각적 인지가 독서보다 빠르다는 점이 중요하다. 잘 설계된 그래프는 정보를 더 효과적으로 전달할 수 있다. 이러한 요소들은 미디어 리터러시와 관련된 중요한 논의의 일환으로 볼 수 있다.",
+      "keywords": [
+        "미디어 리터러시",
+        "데이터 시각화",
+        "그래프 디자인"
+      ],
+      "source": "uxdesign.cc",
+      "date": "12월 1일",
+      "publishedAt": "2026-12-01T11:50:45.000Z",
+      "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+      "collectedAt": "2026-12-01"
+    },
+    {
+      "category": "design",
+      "title": "개인화된 크로스 브라우저 테스트 체크리스트 구축하기",
+      "summary": "브라우저에 따라 날짜 처리 방식이 달라 사용자에게 혼란을 줄 수 있다. 이 글에서는 테스트 시 발생할 수 있는 실수를 통해 체크리스트를 만드는 방법을 제시한다.",
+      "summary_full": "브라우저에 따라 '10-03-2024'라는 문자열을 처리하는 방식이 다르다. Chrome, Edge, Firefox는 2024년 10월 3일로 해석하지만, Safari는 잘못된 날짜로 처리한다. 이는 사용자가 잘못된 예약을 하게 만들 수 있으며, 폼 제출이 불가능한 경우도 발생한다. 이러한 문제를 피하기 위해 개인화된 체크리스트를 만드는 것이 중요하다.",
+      "keywords": [
+        "크로스 브라우저",
+        "테스트 체크리스트",
+        "날짜 처리 문제"
+      ],
+      "source": "smashingmagazine.com",
+      "date": "12월 1일",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+      "collectedAt": "2026-12-01"
+    },
+    {
+      "category": "ai",
+      "title": "허깅페이스의 오픈 소스 현황: 2026년 가을",
+      "summary": "허깅페이스의 오픈 소스 생태계에 대한 최신 동향을 다룬다. 2026년 가을 기준으로 주요 발전 사항과 커뮤니티의 기여를 분석한다.",
+      "summary_full": "허깅페이스는 오픈 소스 기술의 발전에 중요한 역할을 하고 있다. 2026년 가을 현재, 다양한 프로젝트와 커뮤니티의 참여가 활발히 이루어지고 있다. 이 보고서는 이러한 발전 사항을 정리하고, 앞으로의 방향성을 제시한다. 오픈 소스의 중요성과 그에 따른 혜택을 강조한다.",
+      "keywords": [
+        "허깅페이스",
+        "오픈 소스",
+        "기술 동향"
+      ],
+      "source": "HuggingFace Blog",
+      "date": "11월 30일",
+      "publishedAt": "2026-11-30T22:15:02.000Z",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "collectedAt": "2026-12-01"
+    },
+    {
+      "category": "ai",
+      "title": "Anthropic, Claude 프로젝트 베타 확대",
+      "summary": "Anthropic이 Claude 프로젝트의 베타 버전을 Team 및 Enterprise 요금제로 확대했다. 이는 더 많은 사용자에게 접근성을 제공하기 위한 조치이다.",
+      "summary_full": "Anthropic은 Claude 프로젝트의 베타 버전을 Team 및 Enterprise 요금제로 확대한다고 발표했다. 이로 인해 기업 고객들이 더욱 쉽게 Claude의 기능을 활용할 수 있게 된다. 이번 확대는 사용자 기반을 넓히고, 다양한 비즈니스 요구를 충족시키기 위한 전략으로 보인다. Anthropic은 이러한 변화가 고객들에게 긍정적인 영향을 미칠 것으로 기대하고 있다.",
+      "keywords": [
+        "Anthropic",
+        "Claude 프로젝트",
+        "베타 확대"
+      ],
+      "source": "Google News Anthropic",
+      "date": "11월 30일",
+      "publishedAt": "2026-11-30T21:16:03.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNWJ3QlhfRWNvWkEzZlY0Z19PZUNpZEVzWFcwZVd2d2NWUzJkY3FTXzR3cElhbkZYTER1VjlHNVh3Y2tIUk5vMFlDblNpSi0weXlDSjJoVHlCUjJNdWdSazRwWmQyNk1nUUlnMEtVOW1QOWRYTi00XzNDVk0yaXd2Vk9aNWdLS3Z3ZXY3OTE4V2VfUl9kbWVJ?oc=5",
+      "collectedAt": "2026-12-01"
+    },
+    {
+      "category": "frontend",
+      "title": "CSS 타임라인 범위: 하나의 스크롤, 여러 캐러셀",
+      "summary": "타임라인을 추적하는 요소는 부모 요소의 자식이나 후손에서 애니메이션을 구동할 수 있다. 하나의 스크롤로 여러 요소를 제어하는 방법에 대해 설명한다.",
+      "summary_full": "CSS에서 타임라인 범위를 활용하면 스크롤 타임라인이나 뷰 타임라인이 부모 요소의 자식 요소에 애니메이션을 적용할 수 있다. 이 기술을 통해 하나의 스크롤로 여러 캐러셀을 동시에 제어할 수 있는 가능성을 제시한다. CSS-Tricks에서 처음 작성되고 사랑으로 출판된 이 글은 뉴스레터 구독을 권장한다. 다양한 요소를 동시에 애니메이션화하는 방법에 대한 통찰을 제공한다.",
+      "keywords": [
+        "CSS",
+        "타임라인",
+        "애니메이션"
+      ],
+      "source": "css-tricks.com",
+      "date": "11월 30일",
+      "publishedAt": "2026-11-30T14:51:09.000Z",
+      "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+      "collectedAt": "2026-12-01"
+    },
+    {
+      "category": "ai",
+      "title": "미스트랄 멀티모달 임베드 소개",
+      "summary": "Clipstral은 이미지, 비디오, 다국어 텍스트를 통합하는 미스트랄의 12억 개 오픈 웨이트 멀티모달 임베딩 모델입니다. 빠르고 유연한 배포가 가능합니다.",
+      "summary_full": "Clipstral은 미스트랄이 개발한 12억 개의 오픈 웨이트 멀티모달 임베딩 모델입니다. 이 모델은 이미지, 비디오, 다국어 텍스트를 통합하여 다양한 멀티모달 작업을 지원합니다. 또한, Clipstral은 빠르고 유연한 배포가 가능하여 다양한 응용 프로그램에 적합합니다. 이는 최신 AI 기술의 발전을 반영한 혁신적인 솔루션입니다.",
+      "keywords": [
+        "미스트랄",
+        "멀티모달",
+        "임베딩 모델"
+      ],
+      "source": "Mistral AI",
+      "date": "11월 30일",
+      "publishedAt": "2026-11-30T12:00:18.000Z",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed",
+      "collectedAt": "2026-12-01"
+    },
+    {
+      "category": "ai",
+      "title": "넷토미, 기업을 위한 에이전틱 웹 개방",
+      "summary": "넷토미의 에이전틱 디지털 경험 스튜디오는 OpenAI의 최첨단 인공지능을 활용하여 브랜드의 디지털 세계를 형성한다. 고객이 탐색하는 과정에서 개인화된 경험을 제공한다.",
+      "summary_full": "넷토미의 에이전틱 디지털 경험 스튜디오는 OpenAI의 최첨단 인공지능을 활용하여 브랜드의 디지털 세계를 형성한다. 이 플랫폼은 고객이 탐색하는 과정에서 개인화된 경험을 제공한다. 이를 통해 기업은 고객과의 상호작용을 개선하고, 브랜드 충성도를 높일 수 있다. 넷토미는 이러한 기술을 통해 기업의 디지털 전략을 혁신하고 있다.",
+      "keywords": [
+        "넷토미",
+        "디지털 경험",
+        "OpenAI"
+      ],
+      "source": "OpenAI News",
+      "date": "11월 30일",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "collectedAt": "2026-12-01"
     },
     {
       "category": "frontend",
@@ -131,6 +325,22 @@
       "publishedAt": "2026-11-30T02:04:11.000Z",
       "url": "https://byline.network/2026/11/1127-9/",
       "collectedAt": "2026-11-30"
+    },
+    {
+      "category": "figma",
+      "title": "템플릿 및 기술을 워크스페이스에 게시할 수 있게 되다",
+      "summary": "이제 FigJam, Slides, Make용 템플릿과 기술을 워크스페이스에 게시할 수 있습니다. 이를 통해 내부 자원의 배포를 더욱 맞춤화하고 제어할 수 있습니다.",
+      "summary_full": "FigJam, Slides, Make용 템플릿과 기술을 워크스페이스에 게시할 수 있는 기능이 추가되었습니다. 이는 기존의 조직 및 팀 게시 옵션과 함께 제공됩니다. 이를 통해 비즈니스 유닛이나 부서 내에서 내부 자원의 배포를 더욱 맞춤화하고 제어할 수 있습니다. 이 기능은 오늘부터 엔터프라이즈 플랜에 배포됩니다.",
+      "keywords": [
+        "템플릿",
+        "워크스페이스",
+        "맞춤화"
+      ],
+      "source": "Figma Release Notes",
+      "date": "11월 30일",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "url": "https://www.figma.com/release-notes/",
+      "collectedAt": "2026-12-01"
     },
     {
       "category": "industry",
@@ -668,8 +878,8 @@
     {
       "category": "frontend",
       "title": "디자인 시스템이 있는데도 화면은 왜 제각각일까?",
-      "summary": "대출 심사 플랫폼의 화면 일관성을 높이기 위한 노력에 대해 이야기합니다. 다양한 대출 상품에 따라 화면이 다르게 구성된 문제를 해결하고자 합니다.",
-      "summary_full": "토스뱅크의 Product Designer 신재희가 대출 심사 플랫폼의 화면 일관성을 높이기 위한 과정을 설명합니다. 대출 운영 담당자들이 사용하는 이 툴은 상품마다 화면이 달라 혼란을 초래했습니다. 신재희는 이를 하나의 구조로 통합하기 위해 필요한 이해와 기준 설정 과정을 공유합니다. 복잡한 업무 툴에서 일관성을 만드는 것이 목표입니다.",
+      "summary": "대출 심사 플랫폼의 화면 일관성을 높이기 위한 노력에 대해 설명한다.",
+      "summary_full": "토스뱅크의 Product Designer 신재희가 대출 심사 플랫폼의 화면 일관성을 확보하기 위한 과정을 공유한다. 다양한 대출 상품에 따라 화면이 달라지는 문제를 해결하기 위해 이해한 점과 기준 설정 방법을 논의한다. 이 플랫폼은 대출 운영 담당자가 매일 사용하는 업무 툴로, 일관성이 부족하다는 문제를 겪고 있다.",
       "keywords": [
         "디자인 시스템",
         "대출 심사 플랫폼",
@@ -679,7 +889,7 @@
       "date": "11월 25일",
       "publishedAt": "2026-11-25T08:06:00.000Z",
       "url": "https://toss.tech/article/loan_review",
-      "collectedAt": "2026-11-30"
+      "collectedAt": "2026-12-01"
     },
     {
       "category": "frontend",
@@ -763,19 +973,19 @@
     },
     {
       "category": "ai",
-      "title": "메시지 API를 Rust로 이전하기",
-      "summary": "우리는 메시지 API를 Python에서 Rust로 이전하는 과정을 설명합니다. 이 과정에서의 주요 이점과 도전 과제를 다룹니다.",
-      "summary_full": "이 글에서는 메시지 API를 Python에서 Rust로 이전한 경험을 공유합니다. Rust의 성능과 안전성 덕분에 API의 효율성이 향상되었습니다. 그러나 이전 과정에서 여러 가지 도전 과제가 있었습니다. 이러한 경험을 통해 Rust의 장점과 단점을 이해할 수 있습니다.",
+      "title": "메시지 API를 Rust로 마이그레이션하기",
+      "summary": "우리는 메시지 API를 Python에서 Rust로 마이그레이션했습니다. 이 과정에서 성능과 안정성을 개선할 수 있었습니다.",
+      "summary_full": "이 글에서는 메시지 API를 Python에서 Rust로 마이그레이션한 과정을 설명합니다. Rust의 성능과 안전성 덕분에 API의 응답 속도가 빨라졌습니다. 마이그레이션 과정에서 직면한 도전과 해결책도 공유합니다. Rust로의 전환이 가져온 이점에 대해 논의합니다.",
       "keywords": [
         "메시지 API",
         "Rust",
-        "Python"
+        "마이그레이션"
       ],
       "source": "Anthropic Research",
       "date": "11월 25일",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-      "collectedAt": "2026-11-30"
+      "collectedAt": "2026-12-01"
     },
     {
       "category": "industry",
@@ -1102,22 +1312,6 @@
       "publishedAt": "2026-11-23T04:59:38.000Z",
       "url": "https://dev.to/oneakira/kagelin-v150-v151-a-matte-ui-pass-zero-dependency-37k3",
       "collectedAt": "2026-11-23"
-    },
-    {
-      "category": "figma",
-      "title": "회의 준비와 질문 탐색을 위한 Figma의 새로운 기능",
-      "summary": "Figma의 에이전트가 FigJam과 Figma Slides에서 일반적으로 사용 가능해졌습니다. Hex, Slack, Asana와 같은 도구에서 컨텍스트를 가져와 보드와 다이어그램, 프레젠테이션을 생성할 수 있습니다.",
-      "summary_full": "Figma의 에이전트가 이제 모든 유료 플랜에서 FigJam과 Figma Slides에서 일반적으로 사용 가능해졌습니다. 이 기능은 연결자와 첨부파일을 지원하며, 다양한 도구에서 컨텍스트를 가져올 수 있습니다. 사용자는 Hex, Slack, Asana와 같은 도구를 통해 보드, 다이어그램 및 프레젠테이션을 생성하고 채울 수 있습니다. 이를 통해 팀의 협업과 준비 작업이 더욱 효율적으로 이루어질 수 있습니다.",
-      "keywords": [
-        "Figma",
-        "FigJam",
-        "프레젠테이션"
-      ],
-      "source": "Figma Release Notes",
-      "date": "11월 23일",
-      "publishedAt": "2026-11-23T00:00:00.000Z",
-      "url": "https://www.figma.com/release-notes/",
-      "collectedAt": "2026-11-30"
     },
     {
       "category": "ai",
@@ -4576,70 +4770,6 @@
       "collectedAt": "2026-11-03"
     },
     {
-      "category": "frontend",
-      "title": "올인원 AI 스튜디오로 시각 콘텐츠 빠르게 제작하기",
-      "summary": "올인원 브라우저 스튜디오를 활용하면 시각 콘텐츠 제작이 간편해진다.",
-      "summary_full": "기존에는 여러 탭과 구독을 관리하며 콘텐츠를 제작해야 했지만, 올인원 스튜디오로 아이디어에서 완성된 자산까지 빠르게 이동할 수 있다. 명확한 브리프를 작성하는 것이 첫 단계이다. 주제, 스타일, 분위기를 한 문장으로 정리하는 것이 중요하다.",
-      "keywords": [
-        "AI 스튜디오",
-        "시각 콘텐츠",
-        "제작 워크플로우"
-      ],
-      "source": "dev.to",
-      "date": "10월 31일",
-      "publishedAt": "2026-10-31T03:59:31.000Z",
-      "url": "https://dev.to/vulcanfeynman/building-visual-content-faster-with-an-all-in-one-ai-studio-3pb5",
-      "collectedAt": "2026-10-31"
-    },
-    {
-      "category": "industry",
-      "title": "애플, 12월 중국에 AI 기능 출시 확정",
-      "summary": "애플은 12월 iOS 27.3와 함께 중국에서 첫 번째 AI 기능을 출시한다고 발표했다. 알리바바의 Qwen 모델이 Siri, Writing Tools 및 Visual Intelligence와 함께 작동할 예정이다.",
-      "summary_full": "애플은 12월에 중국에서 iOS 27.3과 함께 첫 번째 Apple Intelligence 기능을 출시할 것이라고 밝혔다. 11월 4일부터 개발자 베타가 제공된다. 알리바바의 Qwen 모델은 Siri, Writing Tools 및 Visual Intelligence와 통합되어 작동할 예정이다. Siri AI와 애플의 최신 기능은 포함되지 않는다.",
-      "keywords": [
-        "애플",
-        "AI 기능",
-        "중국 출시"
-      ],
-      "source": "thenextweb.com",
-      "date": "10월 30일",
-      "publishedAt": "2026-10-30T23:24:25.000Z",
-      "url": "https://thenextweb.com/news/apple-intelligence-china-ios-27-3-alibaba-qwen",
-      "collectedAt": "2026-10-31"
-    },
-    {
-      "category": "trend",
-      "title": "구글 픽셀 워치 5 세일: 역대 최저가",
-      "summary": "구글의 최신 스마트워치가 건강 및 피트니스 기능을 대폭 강화하여 출시되었다. 블랙 프라이데이를 앞두고 이미 할인 판매 중이다.",
-      "summary_full": "구글 픽셀 워치 5는 최신 건강 및 피트니스 기능을 갖춘 스마트워치로, 소비자들에게 큰 인기를 끌고 있다. 현재 이 제품은 블랙 프라이데이를 맞아 역대 최저가로 판매되고 있다. 사용자들은 이 기회를 통해 더욱 저렴하게 스마트워치를 구매할 수 있다. 다양한 기능을 통해 건강 관리에 도움을 줄 것으로 기대된다.",
-      "keywords": [
-        "구글",
-        "픽셀 워치 5",
-        "스마트워치"
-      ],
-      "source": "wired.com",
-      "date": "10월 30일",
-      "publishedAt": "2026-10-30T22:15:06.000Z",
-      "url": "https://www.wired.com/story/googles-pixel-watch-5-is-down-to-its-lowest-price-yet/",
-      "collectedAt": "2026-10-31"
-    },
-    {
-      "category": "trend",
-      "title": "F1 스타일 대시보드로 재구성하기",
-      "summary": "기존 포트폴리오는 일반적인 긴 스크롤 페이지였다. 새로운 디자인은 F1 스타일의 대시보드로 변화를 주었다.",
-      "summary_full": "기존의 포트폴리오는 대부분의 사람들과 마찬가지로 긴 스크롤 페이지 형식이었다. 그러나 새로운 디자인은 F1 스타일의 대시보드로 재구성되어 더 직관적이고 시각적으로 매력적인 사용자 경험을 제공한다. 이 변화는 사용자가 정보를 더 쉽게 접근하고 이해할 수 있도록 돕는다. 결과적으로, 포트폴리오는 현대적인 디자인 트렌드에 부합하게 되었다.",
-      "keywords": [
-        "포트폴리오",
-        "F1 스타일",
-        "대시보드"
-      ],
-      "source": "dev.to",
-      "date": "10월 30일",
-      "publishedAt": "2026-10-30T21:54:43.000Z",
-      "url": "https://dev.to/wapenshaw/rebuilding-this-site-as-an-f1-style-dashboard-3o41",
-      "collectedAt": "2026-10-31"
-    },
-    {
       "category": "ai",
       "title": "네모트론 할로윈",
       "summary": "네모트론 할로윈은 할로윈 테마의 특별한 이벤트입니다. 이 이벤트는 다양한 활동과 즐길 거리를 제공합니다.",
@@ -4686,22 +4816,6 @@
       "publishedAt": "2026-10-30T07:06:26.000Z",
       "url": "https://uxdesign.cc/the-people-using-ai-should-set-its-strategy-473c7f2ebb94?source=rss----138adf9c44c---4",
       "collectedAt": "2026-11-01"
-    },
-    {
-      "category": "industry",
-      "title": "배민 AI 검색 팀의 고민",
-      "summary": "AI 검색 결과가 매번 달라지는 문제에 대한 배민의 고민을 다룬다.",
-      "summary_full": "배달의민족은 AI 검색에서 정답이 정해지지 않은 상황에 대해 고민하고 있다. 예를 들어, '비 오는데 뭐 먹지'라는 질문에 AI가 다양한 음식을 추천하는데, 이는 예측할 수 없는 결과를 초래한다. 우아한형제들은 이러한 AI 검색의 기획과 검증 과정을 우아콘2026에서 소개했다.",
-      "keywords": [
-        "배달의민족",
-        "AI 검색",
-        "우아콘2026"
-      ],
-      "source": "바이라인네트워크",
-      "date": "10월 30일",
-      "publishedAt": "2026-10-30T05:31:38.000Z",
-      "url": "https://byline.network/2026/10/28_219288733/",
-      "collectedAt": "2026-10-31"
     },
     {
       "category": "frontend",
@@ -4752,22 +4866,6 @@
       "collectedAt": "2026-11-04"
     },
     {
-      "category": "ai",
-      "title": "Anthropic, Claude를 활용한 신약 개발 초기 성과 공개",
-      "summary": "Anthropic이 개발한 AI 모델 Claude를 이용한 신약 개발의 초기 성과가 발표되었다. 이 연구는 신약 발견 과정에서 AI의 활용 가능성을 보여준다.",
-      "summary_full": "Anthropic이 AI 모델 Claude를 활용하여 신약 개발의 초기 성과를 공개했다. 이 연구는 AI가 신약 발견 과정에서 중요한 역할을 할 수 있음을 시사한다. Claude는 다양한 데이터 분석을 통해 신약 후보 물질을 발굴하는 데 기여하고 있다. 이러한 성과는 향후 AI 기반의 신약 개발이 더욱 활성화될 수 있는 기반이 될 것으로 기대된다.",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "신약 개발"
-      ],
-      "source": "Google News Anthropic",
-      "date": "10월 28일",
-      "publishedAt": "2026-10-28T05:38:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WN2xDc2dma1NJRXl1c1diaFR5SXA4cGlFOXdUTWFQZXRVSDFiUmlNcU4wRTloZEhXSXVwQ29ERzF3VlJRaE9vdXlHOA?oc=5",
-      "collectedAt": "2026-10-31"
-    },
-    {
       "category": "frontend",
       "title": "손가락 튕기기로 LLM 비용 줄이기",
       "summary": "LLM을 활용하여 데이터 레이블링 비용을 줄이고 빠른 솔루션을 제공하는 방법에 대해 설명합니다. 그러나 대량 호출 시 비용과 지연 문제도 발생할 수 있습니다.",
@@ -4800,22 +4898,6 @@
       "collectedAt": "2026-11-02"
     },
     {
-      "category": "design",
-      "title": "아코디언 아이콘: 어떤 것이 가장 효과적인가?",
-      "summary": "아코디언의 확장 및 축소를 나타내는 가장 신뢰할 수 있는 아이콘에 대한 연구 결과를 다룬다. 화살표, 삼각형 등 다양한 아이콘의 차이점과 함께 아이콘과 텍스트 레이블의 분리된 메뉴가 해로운 이유를 설명한다.",
-      "summary_full": "아코디언의 확장 및 축소를 나타내는 아이콘에 대한 연구 결과를 통해 어떤 아이콘이 가장 효과적인지를 분석한다. 연구에 따르면, 화살표, 삼각형, 그리고 caret 아이콘 간에는 실제로 차이가 존재한다. 또한, 분리된 메뉴가 사용자에게 해롭고, 아이콘과 텍스트 레이블이 서로 다른 행동에 연결되는 것이 좋지 않은 이유를 설명한다. 결론적으로, caret 아이콘이 가장 안전한 선택으로 제시된다.",
-      "keywords": [
-        "아코디언",
-        "아이콘",
-        "사용자 경험"
-      ],
-      "source": "smashingmagazine.com",
-      "date": "10월 23일",
-      "publishedAt": "2026-10-23T13:00:00.000Z",
-      "url": "https://smashingmagazine.com/2026/10/accordion-icons-which-work-best/",
-      "collectedAt": "2026-10-31"
-    },
-    {
       "category": "ai",
       "title": "앤트로픽, '페이블 5.5' 출시 예정",
       "summary": "앤트로픽이 새로운 AI 모델 '페이블 5.5'를 출시할 가능성이 있다. 최근 애저 연동 설정서가 포착되면서 관심이 집중되고 있다.",
@@ -4834,8 +4916,8 @@
     {
       "category": "ai",
       "title": "라이너, LLM 비용 절반 줄이는 AI 솔루션 출시",
-      "summary": "라이너가 LLM의 비용을 절반으로 줄이는 AI 솔루션을 출시했다. 이 솔루션은 기업의 AI 운영 비용을 크게 절감할 것으로 기대된다.",
-      "summary_full": "라이너가 새로운 AI 솔루션을 출시하여 LLM의 운영 비용을 절반으로 줄일 수 있게 되었다. 이 솔루션은 특히 기업들이 AI 기술을 도입하는 데 있어 경제적 부담을 덜어줄 것으로 보인다. 또한, 효율적인 비용 절감이 가능해짐에 따라 더 많은 기업들이 AI를 활용할 수 있는 기회를 가질 것으로 예상된다. 라이너의 이번 발표는 AI 기술의 발전과 상용화에 중요한 이정표가 될 것이다.",
+      "summary": "라이너가 LLM의 운영 비용을 절반으로 줄이는 AI 솔루션을 발표했다. 이 솔루션은 기업들이 AI 기술을 보다 효율적으로 활용할 수 있도록 돕는다.",
+      "summary_full": "라이너는 최근 LLM의 운영 비용을 절반으로 줄일 수 있는 AI 솔루션을 출시했다. 이 새로운 기술은 기업들이 인공지능을 보다 효율적으로 활용할 수 있도록 설계되었다. 이를 통해 기업들은 비용 절감과 함께 AI의 활용도를 높일 수 있을 것으로 기대된다. 라이너의 솔루션은 다양한 산업에서 적용 가능성이 높아 주목받고 있다.",
       "keywords": [
         "라이너",
         "AI 솔루션",
@@ -4845,7 +4927,7 @@
       "date": "9월 15일",
       "publishedAt": "2026-09-15T07:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BQmxSQUJDRkxXY0xpS056M2F0R1RudXF3MURmZW1UdTVjVk41NjlqeWtQeHRWVHY0WWdpSHJNMEZ1XzVQbXUwY0NJUG1EQm95UHJITTBnaDRxRUXSAWBBVV95cUxOM0h6dzYyTGFKM3NmWDFfQmViTU56NTFRVlk5TjRobVhvakhyMHA3WUplUUk5QjZ5UjhXTHRXWkFSYUZfU1dadXNVckVSY0xxT09mVUR5Y2xoVkNKajhva3g?oc=5",
-      "collectedAt": "2026-11-22"
+      "collectedAt": "2026-12-01"
     },
     {
       "category": "design",
@@ -4866,18 +4948,18 @@
     {
       "category": "design",
       "title": "죽은 언어를 위한 디자인",
-      "summary": "모든 언어 앱은 라틴어를 위해 설계된 교수법을 계승했다. 이러한 배경을 이해하는 것이 앱 자체가 가르치는 것보다 더 유용한 디자인 교훈이 된다.",
-      "summary_full": "1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이를 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이 과정에서 라틴어 교수법이 현대 언어 학습에 영향을 미치게 되었다. 이러한 역사적 배경을 이해하는 것이 언어 학습 앱의 설계에 대한 통찰을 제공한다.",
+      "summary": "모든 언어 앱은 라틴어를 위해 만들어진 교수법을 계승했다. 이러한 배경을 이해하는 것이 앱이 가르치는 것보다 더 유용한 디자인 교훈이다.",
+      "summary_full": "1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이를 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경이 현재 언어 학습 앱의 디자인에 영향을 미쳤다. 따라서 언어 앱의 디자인을 이해하기 위해서는 라틴어 교수법의 유산을 살펴보는 것이 중요하다.",
       "keywords": [
         "언어 앱",
         "라틴어",
-        "교수법"
+        "디자인 교훈"
       ],
       "source": "alistapart.com",
       "date": "6월 30일",
       "publishedAt": "2026-06-30T16:22:27.000Z",
       "url": "https://alistapart.com/article/designed-for-a-dead-language/",
-      "collectedAt": "2026-11-30"
+      "collectedAt": "2026-12-01"
     }
   ]
 }
