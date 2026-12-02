@@ -1,7 +1,263 @@
 {
-  "updated": "2026년 12월 1일 PM 02:21",
-  "count": 309,
+  "updated": "2026년 12월 2일 PM 08:09",
+  "count": 315,
   "articles": [
+    {
+      "category": "industry",
+      "title": "Figma 대신 LOOM으로 디자인하기",
+      "summary": "LOOM을 활용한 디자인 접근법을 소개한다. LOOM은 팀원들이 동일한 맥락에서 디자인할 수 있도록 돕는 도구이다.",
+      "summary_full": "이 글에서는 Figma 대신 LOOM을 사용하여 디자인하는 방법을 설명한다. LOOM은 팀원들이 같은 맥락에서 디자인을 이해하고 협업할 수 있도록 지원하는 플랫폼이다. 이를 통해 더 나은 커뮤니케이션과 디자인 결과물을 얻을 수 있다. LOOM 제작 과정을 통해 실질적인 디자인 경험을 공유한다.",
+      "keywords": [
+        "LOOM",
+        "디자인",
+        "협업"
+      ],
+      "source": "오늘의집 Culture",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T20:07:45.324Z",
+      "url": "https://www.bucketplace.com/post/2026-12-02-%EC%9E%98-%EB%A7%8C%EB%93%A0-%ED%99%94%EB%A9%B4-%EB%A7%90%EA%B3%A0-%EC%9A%B0%EB%A6%AC-%ED%99%94%EB%A9%B4-figma-%EB%A7%90%EA%B3%A0-loom%EC%9C%BC%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EA%B8%B0/",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "design",
+      "title": "데일리 프롬프트 전체",
+      "summary": "데일리 프롬프트는 매일 새로운 아이디어를 제공하는 도구이다. 이를 통해 창의력을 자극하고 다양한 주제에 대해 생각할 수 있다.",
+      "summary_full": "데일리 프롬프트는 매일 사용자에게 새로운 주제를 제시하여 창의적인 글쓰기나 생각을 촉진하는 역할을 한다. 이 도구는 다양한 분야와 주제를 포함하여 사용자들이 쉽게 접근할 수 있도록 설계되었다. 또한, 정기적으로 업데이트되어 항상 신선한 아이디어를 제공한다. 이를 통해 사용자들은 자신의 사고를 확장하고 새로운 관점을 발견할 수 있다.",
+      "keywords": [
+        "프롬프트",
+        "창의력",
+        "아이디어"
+      ],
+      "source": "Secondbrush Blog",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T20:07:38.741Z",
+      "url": "https://blog.secondbrush.co.kr/tag/daily-prompt/",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "design",
+      "title": "일라이 릴리, 칼리트릭스 인수 합의",
+      "summary": "일라이 릴리가 CALR 변이가 있는 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이번 인수는 혈액암 치료 분야에서의 연구 및 개발을 강화하기 위한 전략으로 풀이된다.",
+      "summary_full": "일라이 릴리가 CALR 변이를 가진 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이 인수는 혈액암 치료에 대한 혁신적인 접근 방식을 모색하는 일환으로 진행된다. 칼리트릭스는 CALR 변이에 대한 전문성을 바탕으로 새로운 치료법 개발에 주력하고 있다. 이번 거래는 일라이 릴리의 혈액암 연구 포트폴리오를 확장하는 데 기여할 것으로 기대된다.",
+      "keywords": [
+        "일라이 릴리",
+        "칼리트릭스",
+        "혈액암"
+      ],
+      "source": "TMSS 매거진",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T20:07:34.345Z",
+      "url": "https://tmssmag.com/article/lilly-calytrix-bio-acquisition-mcalr-15-billion",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "trend",
+      "title": "브랜드를 위한 이중 언어 소셜 미디어: 실용 체크리스트",
+      "summary": "아랍어와 영어를 사용하는 브랜드는 종종 두 개의 분리된 피드를 운영합니다. 이중 언어 콘텐츠를 계획할 때 사용하는 짧은 체크리스트를 소개합니다.",
+      "summary_full": "아랍어와 영어를 사용하는 브랜드는 종종 두 개의 분리된 피드를 운영합니다. 이중 언어 콘텐츠를 계획할 때, 각 언어를 원어민처럼 작성하고 단어를 직역하지 않는 것이 중요합니다. 이 체크리스트는 효과적인 이중 언어 소셜 미디어 전략을 수립하는 데 도움이 됩니다. 브랜드는 두 언어의 문화적 맥락을 이해하고 반영해야 합니다.",
+      "keywords": [
+        "이중 언어",
+        "소셜 미디어",
+        "브랜드 전략"
+      ],
+      "source": "dev.to",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T20:06:31.000Z",
+      "url": "https://dev.to/tilalcreative/bilingual-social-media-for-brands-a-practical-checklist-english-arabic-4gn0",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "frontend",
+      "title": "점프 수상스키 강사를 위한 5가지 무료 PDF 도구",
+      "summary": "수상스키 강사는 종종 서류 작업으로 하루를 마무리합니다. 이 도구들은 서류를 정리하고 관리하는 데 도움을 줍니다.",
+      "summary_full": "점프 수상스키 강사는 서류 작업이 많아 효율적인 관리가 필요합니다. 이 기사에서는 강사가 필요로 하는 5가지 무료 PDF 도구를 소개합니다. 이 도구들은 회원 가입이나 파일 업로드 없이 사용할 수 있어 편리합니다. 서류를 정리하고 한 곳에 모으는 데 큰 도움이 됩니다.",
+      "keywords": [
+        "수상스키",
+        "PDF 도구",
+        "강사 도구"
+      ],
+      "source": "dev.to",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T20:02:40.000Z",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-jump-water-skiing-instructor-needs-no-signup-no-uploads-2oa8",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "ai",
+      "title": "최전선 인공지능에 대한 수요",
+      "summary": "OpenAI 경제 연구는 최전선 추론 모델의 비즈니스 사용 증가를 분석한다. 사용은 역할과 능력에 따라 다르게 나타난다.",
+      "summary_full": "OpenAI 경제 연구는 기업들이 최전선 추론 모델을 어떻게 활용하고 있는지를 조사하였다. 이러한 모델의 사용은 다양한 역할과 능력에 따라 차이를 보인다. 이는 기업들이 인공지능을 통해 경쟁력을 강화하고 있음을 나타낸다. 최전선 인공지능의 수요는 앞으로도 계속 증가할 것으로 예상된다.",
+      "keywords": [
+        "최전선 인공지능",
+        "비즈니스 사용",
+        "추론 모델"
+      ],
+      "source": "OpenAI News",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "industry",
+      "title": "메타, 구글 AI 칩 임대 계약 체결 임박",
+      "summary": "메타가 구글의 AI 칩인 TPU를 임대하기 위해 수십억 달러 규모의 계약을 체결할 예정이다. 이 계약은 Crux AI를 통해 이루어지며, 구글 클라우드 용량 계약도 비슷한 규모로 진행 중이다.",
+      "summary_full": "메타가 구글의 AI 칩인 TPU 약 375MW를 임대하기 위해 수십억 달러 규모의 계약을 체결할 예정이라고 블룸버그가 보도했다. 이 계약은 블랙스톤과 알파벳이 지원하는 벤처인 Crux AI를 통해 이루어질 예정이다. 또한, 비슷한 규모의 구글 클라우드 용량 계약도 가까운 시일 내에 체결될 것으로 보인다. 계약 조건은 아직 변경될 가능성이 있다.",
+      "keywords": [
+        "메타",
+        "구글",
+        "AI 칩"
+      ],
+      "source": "thenextweb.com",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T19:47:54.000Z",
+      "url": "https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "trend",
+      "title": "걱정하지 마세요: AI는 아직 스스로 개선하기에는 너무 게으릅니다 (현재로서는)",
+      "summary": "최신 AI 모델의 능력에서 놀라운 약점이 드러났습니다. 새로운 벤치마크가 이러한 문제를 밝혀냈습니다.",
+      "summary_full": "현재 가장 진보된 AI 모델들이 스스로를 개선하는 데 한계가 있음을 보여주는 새로운 벤치마크가 발표되었습니다. 이 연구는 AI의 능력에서 예상치 못한 약점을 드러내고 있습니다. AI 기술이 발전하고 있지만, 여전히 자가 개선에는 부족함이 많다는 점을 강조합니다. 따라서 AI의 미래 발전에 대한 우려가 커질 수 있습니다.",
+      "keywords": [
+        "AI",
+        "벤치마크",
+        "자기개선"
+      ],
+      "source": "wired.com",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T19:38:13.000Z",
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "ai",
+      "title": "Claude 사용과 웰빙의 관계",
+      "summary": "Anthropic의 연구에 따르면, Claude를 의도적으로 사용할수록 개인의 웰빙이 높아진다고 한다. 이는 인공지능의 활용이 긍정적인 영향을 미칠 수 있음을 시사한다.",
+      "summary_full": "Anthropic의 최근 연구에서 Claude를 의도적으로 사용할수록 개인의 웰빙이 높아진다는 결과가 나타났다. 연구는 인공지능이 인간의 삶에 미치는 긍정적인 영향을 강조하고 있다. Claude의 사용이 어떻게 사람들의 정신적, 정서적 상태에 기여하는지를 분석하였다. 이러한 결과는 인공지능 기술의 활용이 개인의 삶의 질을 향상시킬 수 있는 가능성을 보여준다.",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "웰빙"
+      ],
+      "source": "Google News Anthropic",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T18:22:05.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZXV4LWktN1o5Q3p3TnUyNTBjZUZZQXNrckxuT1Z0bVhFTlI1dzFicUxaZmFQVHhTWG53UENRTEVaRzdkdTVKWWpwQXdRUjI5a2xGSWNLVmFwN2FlLW5pZVZib21keUZjTHVzX0JBOTFvbERpcGM1RWZURjFmX0hhWVpGZGRXUFRadkt6Wk5jektHUEU?oc=5",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "ai",
+      "title": "MolmoWeb 2 소개",
+      "summary": "MolmoWeb 2는 강화 학습을 통해 오픈 비주얼 웹 에이전트를 발전시키는 프로젝트입니다. 이 시스템은 웹 상에서의 시각적 상호작용을 개선하는 데 중점을 두고 있습니다.",
+      "summary_full": "MolmoWeb 2는 강화 학습 기술을 활용하여 오픈 비주얼 웹 에이전트를 발전시키는 혁신적인 플랫폼입니다. 이 프로젝트는 웹 상에서의 시각적 상호작용을 보다 효율적으로 만들기 위해 설계되었습니다. MolmoWeb 2는 사용자 경험을 향상시키고, 다양한 웹 애플리케이션에 적용될 수 있는 가능성을 가지고 있습니다. 이를 통해 웹 에이전트의 성능을 극대화하고, 새로운 기술적 진전을 이루고자 합니다.",
+      "keywords": [
+        "MolmoWeb 2",
+        "강화 학습",
+        "비주얼 웹 에이전트"
+      ],
+      "source": "HuggingFace Blog",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T15:59:23.000Z",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "frontend",
+      "title": "확장된 글꼴 대체",
+      "summary": "프로젝트에서 새로운 변수 글꼴로 제목 글꼴을 교체하는 방법을 설명합니다. @font-face를 사용하여 새로운 글꼴을 등록하는 과정이 간단하다는 점을 강조합니다.",
+      "summary_full": "이 글에서는 프로젝트에서 제목 글꼴을 새로운 변수 글꼴로 교체하는 방법을 다룹니다. @font-face를 사용하여 새로운 글꼴을 등록하는 과정이 쉽다는 것을 보여줍니다. 예시로 제공된 코드에서는 'NewFont'라는 글꼴을 등록하고 다양한 글꼴 두께를 지원하는 방법을 설명합니다. 이러한 방법을 통해 글꼴 대체가 어떻게 이루어지는지를 이해할 수 있습니다.",
+      "keywords": [
+        "글꼴",
+        "웹디자인",
+        "@font-face"
+      ],
+      "source": "css-tricks.com",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T15:03:43.000Z",
+      "url": "https://css-tricks.com/expanded-font-fallbacks/",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "industry",
+      "title": "AI 에이전트의 신원과 권한 관리 필요성",
+      "summary": "AI 에이전트는 사람과 연결해 관리해야 하며, 권한과 활동 이력을 추적해야 한다. 이는 에이전트의 신원 보안과 사람의 신원 보안이 밀접하게 연관되어 있음을 강조한다.",
+      "summary_full": "세일포인트의 첸 위 보이 사장은 AI 에이전트의 아이덴티티가 사람과 연결되어 관리되어야 한다고 강조했다. 에이전트는 사람이 만든 권한으로 움직이며, 따라서 사람과 에이전트의 아이덴티티 보안은 별개의 문제가 아니다. 권한과 활동 이력을 이를 승인한 사람의 신원에 연결하여 접근 경로와 책임을 추적해야 한다. 이는 AI 에이전트의 신뢰성을 높이는 중요한 요소로 작용한다.",
+      "keywords": [
+        "AI 에이전트",
+        "신원 관리",
+        "권한 추적"
+      ],
+      "source": "바이라인네트워크",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T10:58:56.000Z",
+      "url": "https://byline.network/2026/12/2-514/",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "ai",
+      "title": "키링과 텍스트오르카: 다양성을 보존하는 왜곡 없는 워터마크와 강력한 탐지기",
+      "summary": "이 논문에서는 다양성을 보존하면서 왜곡 없는 워터마크를 제공하는 키링과 텍스트오르카를 소개한다. 또한, 추측적 디코딩을 통해 더 강력한 탐지기를 제안한다.",
+      "summary_full": "이 연구는 키링과 텍스트오르카라는 두 가지 기술을 통해 데이터의 다양성을 유지하면서도 왜곡 없는 워터마크를 구현하는 방법을 제시한다. 특히, 추측적 디코딩 기법을 활용하여 워터마크의 강력한 탐지 성능을 향상시키는 방안을 논의한다. 이러한 접근법은 데이터의 무결성을 유지하면서도 보안성을 강화하는 데 기여할 수 있다. 결과적으로, 이 연구는 데이터 보호 및 인증 분야에서의 새로운 가능성을 열어준다.",
+      "keywords": [
+        "워터마크",
+        "탐지기",
+        "추측적 디코딩"
+      ],
+      "source": "Mistral AI",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T10:46:44.000Z",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "figma",
+      "title": "이메일 도메인별 게스트 멤버십 권한 설정 가능",
+      "summary": "기업 관리자는 이제 이메일 도메인에 따라 게스트 멤버십 권한을 설정할 수 있습니다. 이를 통해 수동 승인 시간을 줄이고 참여자를 제어할 수 있습니다.",
+      "summary_full": "기업 관리자는 이제 이메일 도메인에 따라 게스트 멤버십 권한을 설정할 수 있습니다. 이 설정은 기본 게스트 멤버십 설정을 무시합니다. 이를 통해 관리자는 수동 승인에 소요되는 시간을 줄이고, 누가 참여할 수 있는지를 효과적으로 제어할 수 있습니다. 이 기능은 오늘부터 기업 플랜에서 사용할 수 있습니다.",
+      "keywords": [
+        "게스트 멤버십",
+        "이메일 도메인",
+        "기업 관리"
+      ],
+      "source": "Figma Release Notes",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "url": "https://www.figma.com/release-notes/",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "ai",
+      "title": "웰빙과 AI 사용: 2,000명의 Claude 사용자 연구",
+      "summary": "2,000명의 Claude 사용자의 웰빙과 AI 사용 간의 관계를 연구하였다. AI 접근 방식이 웰빙과 더 밀접하게 연관되어 있었다.",
+      "summary_full": "본 연구는 2,000명의 Claude 사용자를 대상으로 그들의 웰빙과 AI 사용의 관계를 분석하였다. 연구 결과, AI 사용량보다는 AI에 대한 접근 방식이 웰빙과 더 큰 연관성을 보였다. 이는 AI 사용이 개인의 정신적 건강에 미치는 영향을 이해하는 데 중요한 통찰을 제공한다. 따라서 AI 사용의 질적 측면이 웰빙에 미치는 영향을 고려해야 한다.",
+      "keywords": [
+        "웰빙",
+        "AI 사용",
+        "Claude 사용자"
+      ],
+      "source": "Anthropic Research",
+      "date": "12월 2일",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "collectedAt": "2026-12-02"
+    },
+    {
+      "category": "industry",
+      "title": "소리 내어 말하라: 디자인의 가장 시급한 문제에 대한 해답",
+      "summary": "자동화의 아이러니가 디자인에 미치는 영향을 다루고 있으며, 이를 해결하기 위한 방법을 제시한다.",
+      "summary_full": "자동화의 발전이 디자인 분야에 미치는 영향과 그로 인해 발생하는 문제들을 탐구한다. 이러한 문제를 해결하기 위한 다양한 접근 방식과 아이디어를 제안한다. 디자인의 미래를 위해 필요한 변화와 혁신을 강조한다. UX 디자인의 중요성을 다시 한번 일깨우는 내용이다.",
+      "keywords": [
+        "디자인",
+        "자동화",
+        "UX 디자인"
+      ],
+      "source": "uxdesign.cc",
+      "date": "12월 1일",
+      "publishedAt": "2026-12-01T22:49:53.000Z",
+      "url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+      "collectedAt": "2026-12-02"
+    },
     {
       "category": "frontend",
       "title": "워드프레스 웹사이트의 코어 웹 바이탈 개선 방법: 개발자를 위한 실용 가이드",
@@ -32,40 +288,6 @@
       "date": "12월 1일",
       "publishedAt": "2026-12-01T14:20:12.673Z",
       "url": "https://www.bucketplace.com/post/2026-11-09-%EC%9D%B4%EC%9B%83%EC%97%90%EA%B2%8C-%EA%B1%B4%EB%84%A4%EB%8A%94-%EC%B2%AB%EC%9D%B8%EC%82%AC%EB%A5%BC-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%9C%EB%8B%A4%EB%A9%B4/",
-      "collectedAt": "2026-12-01"
-    },
-    {
-      "category": "design",
-      "title": "데일리 프롬프트 전체",
-      "summary": "데일리 프롬프트는 매일 제공되는 창의적인 글쓰기 주제입니다. 이를 통해 작가들은 다양한 아이디어를 탐색하고 글쓰기 능력을 향상시킬 수 있습니다.",
-      "summary_full": "데일리 프롬프트는 매일 새로운 주제를 제공하여 창의적인 글쓰기를 장려합니다. 작가들은 이 프롬프트를 통해 다양한 스타일과 장르를 실험할 수 있습니다. 또한, 정기적인 글쓰기 연습을 통해 자신만의 목소리를 찾고 발전시킬 수 있는 기회를 제공합니다. 이 프로그램은 초보자부터 숙련된 작가까지 모두에게 유용합니다.",
-      "keywords": [
-        "글쓰기",
-        "창의성",
-        "프롬프트"
-      ],
-      "source": "Secondbrush Blog",
-      "date": "12월 1일",
-      "publishedAt": "2026-12-01T14:20:07.185Z",
-      "url": "https://blog.secondbrush.co.kr/tag/daily-prompt/",
-      "collectedAt": "2026-12-01"
-    },
-    {
-      "category": "design",
-      "title": "일라이 릴리, 칼리트릭스 인수 합의",
-      "summary": "일라이 릴리가 CALR 변이 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이번 인수는 혈액암 치료에 대한 연구 및 개발을 강화하기 위한 전략으로 보인다.",
-      "summary_full": "일라이 릴리가 CALR 변이 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이 인수는 혈액암 치료에 대한 혁신적인 접근을 목표로 하고 있다. 칼리트릭스는 CALR 변이를 타겟으로 하는 치료제를 개발 중이다. 일라이 릴리는 이번 인수를 통해 혈액암 분야에서의 입지를 더욱 강화할 계획이다.",
-      "keywords": [
-        "일라이 릴리",
-        "칼리트릭스",
-        "혈액암",
-        "CALR 변이",
-        "인수 합의"
-      ],
-      "source": "TMSS 매거진",
-      "date": "12월 1일",
-      "publishedAt": "2026-12-01T14:20:01.698Z",
-      "url": "https://tmssmag.com/article/lilly-calytrix-bio-acquisition-mcalr-15-billion",
       "collectedAt": "2026-12-01"
     },
     {
@@ -150,9 +372,9 @@
     },
     {
       "category": "design",
-      "title": "개인화된 크로스 브라우저 테스트 체크리스트 구축하기",
-      "summary": "브라우저에 따라 날짜 처리 방식이 달라 사용자에게 혼란을 줄 수 있다. 이 글에서는 테스트 시 발생할 수 있는 실수를 통해 체크리스트를 만드는 방법을 제시한다.",
-      "summary_full": "브라우저에 따라 '10-03-2024'라는 문자열을 처리하는 방식이 다르다. Chrome, Edge, Firefox는 2024년 10월 3일로 해석하지만, Safari는 잘못된 날짜로 처리한다. 이는 사용자가 잘못된 예약을 하게 만들 수 있으며, 폼 제출이 불가능한 경우도 발생한다. 이러한 문제를 피하기 위해 개인화된 체크리스트를 만드는 것이 중요하다.",
+      "title": "개인 크로스 브라우저 테스트 체크리스트 구축하기",
+      "summary": "브라우저에 따라 날짜 처리 방식이 달라져 사용자가 잘못된 예약을 할 수 있다. 이 글에서는 이러한 문제를 피하기 위한 체크리스트를 제안한다.",
+      "summary_full": "브라우저마다 날짜 문자열 처리 방식이 달라 사용자가 잘못된 예약을 할 수 있는 사례를 다룬다. Chrome, Edge, Firefox는 동일한 날짜를 올바르게 인식하지만 Safari는 오류를 발생시킨다. 이러한 문제를 해결하기 위해 개인화된 크로스 브라우저 테스트 체크리스트를 만드는 방법을 제안한다. 이를 통해 다양한 브라우저에서의 테스트를 통해 사용자 경험을 개선할 수 있다.",
       "keywords": [
         "크로스 브라우저",
         "테스트 체크리스트",
@@ -162,7 +384,7 @@
       "date": "12월 1일",
       "publishedAt": "2026-12-01T10:00:00.000Z",
       "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-      "collectedAt": "2026-12-01"
+      "collectedAt": "2026-12-02"
     },
     {
       "category": "ai",
@@ -325,22 +547,6 @@
       "publishedAt": "2026-11-30T02:04:11.000Z",
       "url": "https://byline.network/2026/11/1127-9/",
       "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "figma",
-      "title": "템플릿 및 기술을 워크스페이스에 게시할 수 있게 되다",
-      "summary": "이제 FigJam, Slides, Make용 템플릿과 기술을 워크스페이스에 게시할 수 있습니다. 이를 통해 내부 자원의 배포를 더욱 맞춤화하고 제어할 수 있습니다.",
-      "summary_full": "FigJam, Slides, Make용 템플릿과 기술을 워크스페이스에 게시할 수 있는 기능이 추가되었습니다. 이는 기존의 조직 및 팀 게시 옵션과 함께 제공됩니다. 이를 통해 비즈니스 유닛이나 부서 내에서 내부 자원의 배포를 더욱 맞춤화하고 제어할 수 있습니다. 이 기능은 오늘부터 엔터프라이즈 플랜에 배포됩니다.",
-      "keywords": [
-        "템플릿",
-        "워크스페이스",
-        "맞춤화"
-      ],
-      "source": "Figma Release Notes",
-      "date": "11월 30일",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "url": "https://www.figma.com/release-notes/",
-      "collectedAt": "2026-12-01"
     },
     {
       "category": "industry",
@@ -879,7 +1085,7 @@
       "category": "frontend",
       "title": "디자인 시스템이 있는데도 화면은 왜 제각각일까?",
       "summary": "대출 심사 플랫폼의 화면 일관성을 높이기 위한 노력에 대해 설명한다.",
-      "summary_full": "토스뱅크의 Product Designer 신재희가 대출 심사 플랫폼의 화면 일관성을 확보하기 위한 과정을 공유한다. 다양한 대출 상품에 따라 화면이 달라지는 문제를 해결하기 위해 이해한 점과 기준 설정 방법을 논의한다. 이 플랫폼은 대출 운영 담당자가 매일 사용하는 업무 툴로, 일관성이 부족하다는 문제를 겪고 있다.",
+      "summary_full": "토스뱅크의 Product Designer 신재희가 대출 심사 플랫폼의 화면 일관성을 개선하기 위한 과정을 공유한다. 다양한 대출 상품에 따라 제각각인 화면을 하나의 구조로 통합하는 방법을 논의한다. 업무 툴의 일관성 부족 문제를 해결하기 위해 이해한 점과 기준 설정 과정을 설명한다.",
       "keywords": [
         "디자인 시스템",
         "대출 심사 플랫폼",
@@ -889,7 +1095,7 @@
       "date": "11월 25일",
       "publishedAt": "2026-11-25T08:06:00.000Z",
       "url": "https://toss.tech/article/loan_review",
-      "collectedAt": "2026-12-01"
+      "collectedAt": "2026-12-02"
     },
     {
       "category": "frontend",
@@ -4642,86 +4848,6 @@
       "collectedAt": "2026-11-04"
     },
     {
-      "category": "trend",
-      "title": "디자인이 화면에서는 괜찮고 신발에서는 깨지는 이유: 세 가지 제약과 세 가지 결과",
-      "summary": "이 글에서는 프린트 스니커즈를 위한 브라우저 기반 커스터마이저를 소개합니다. 아트워크를 업로드하면 신발 패널에 맞게 잘리고, 주문 전에 실제 신발에서 미리보기할 수 있습니다.",
-      "summary_full": "프린트 스니커즈를 위한 브라우저 기반 커스터마이저를 개발했습니다. 사용자는 아트워크를 업로드하고, 그것이 신발 패널에 맞게 잘리는 과정을 경험합니다. 이 과정에서 디자인이 화면에서는 잘 보이지만 실제 신발에서는 문제가 발생할 수 있는 이유를 설명합니다. 세 가지 제약과 그에 따른 세 가지 결과를 통해 디자인의 한계를 이해할 수 있습니다.",
-      "keywords": [
-        "디자인",
-        "프린트 스니커즈",
-        "커스터마이저"
-      ],
-      "source": "dev.to",
-      "date": "11월 1일",
-      "publishedAt": "2026-11-01T04:28:39.000Z",
-      "url": "https://dev.to/bukestudio/why-your-design-looks-fine-on-screen-and-broken-on-a-shoe-three-constraints-three-consequences-3ji6",
-      "collectedAt": "2026-11-01"
-    },
-    {
-      "category": "design",
-      "title": "AI가 쓴 글 판별하는 법",
-      "summary": "AI가 작성한 텍스트를 식별하는 방법을 소개한다.",
-      "summary_full": "이 글에서는 AI가 생성한 콘텐츠를 효과적으로 판별하는 기술인 DetectorScope에 대해 설명한다. 다양한 기법과 도구를 활용하여 AI 작성 글과 인간 작성 글을 구분하는 방법을 다룬다. 또한, 이러한 기술이 왜 중요한지와 실제 적용 사례에 대해서도 논의한다.",
-      "keywords": [
-        "AI 판별",
-        "DetectorScope",
-        "텍스트 분석"
-      ],
-      "source": "Secondbrush Blog",
-      "date": "11월 1일",
-      "publishedAt": "2026-11-01T04:28:13.384Z",
-      "url": "https://blog.secondbrush.co.kr/dailyprompt-865/",
-      "collectedAt": "2026-11-01"
-    },
-    {
-      "category": "frontend",
-      "title": "스테이지쇼 스킬: AI 코딩 에이전트를 활용한 깔끔한 제품 UI 데모 만들기",
-      "summary": "스테이지쇼 스킬은 AI 코딩 에이전트를 위한 새로운 애드온으로, 간소화된 제품 화면과 애니메이션을 제작하는 데 도움을 줍니다. 이 도구는 소프트웨어 관련 콘텐츠를 제작하는 사람들에게 유용합니다.",
-      "summary_full": "스테이지쇼 스킬은 AI 코딩 에이전트를 위한 새로운 애드온으로, '가짜 UI'를 제작하는 데 도움을 줍니다. 이 기능은 간소화된 제품 화면, 기능 카드, 벤토 그리드 및 짧은 커서 애니메이션을 포함합니다. 2026년 10월 31일 디자이너 벤지 테일러에 의해 출시되었습니다. 소규모 제품을 운영하거나 소프트웨어에 대한 콘텐츠를 만드는 경우 유용할 것입니다.",
-      "keywords": [
-        "AI 코딩 에이전트",
-        "UI 데모",
-        "소프트웨어 콘텐츠"
-      ],
-      "source": "dev.to",
-      "date": "11월 1일",
-      "publishedAt": "2026-11-01T04:25:28.000Z",
-      "url": "https://dev.to/useaifix/stageshow-skill-how-to-make-clean-product-ui-demos-with-your-ai-coding-agent-3dkj",
-      "collectedAt": "2026-11-01"
-    },
-    {
-      "category": "ai",
-      "title": "Anthropic, 더 큰 모델 학습 관련 사용자 차단",
-      "summary": "Anthropic은 대규모 모델 학습과 관련된 작업을 수행하는 사용자를 차단하기로 결정했다. 이는 AI 모델의 안전성과 윤리를 강화하기 위한 조치로 보인다.",
-      "summary_full": "AI 기업 Anthropic이 더 큰 모델 학습에 조금이라도 관련된 작업을 하는 사용자들을 차단하기로 했다. 이 결정은 AI 모델의 안전성과 윤리를 강화하기 위한 노력의 일환으로 해석된다. 이러한 조치는 사용자의 행동을 모니터링하고, 잠재적인 위험 요소를 사전에 차단하기 위한 목적이 있다. 결과적으로, 이는 AI 연구 및 개발의 방향성에 큰 영향을 미칠 수 있다.",
-      "keywords": [
-        "Anthropic",
-        "모델 학습",
-        "AI 안전성"
-      ],
-      "source": "Google News Anthropic",
-      "date": "10월 31일",
-      "publishedAt": "2026-10-31T23:42:59.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUmxndlppQTgzaVFoYnRBSG5UY016a1RyWTZwSV9KV2V5ZHpwMVdwTW16eFo3VGEtZFdRdVpFTm12eXFfOUdhUHppVDdkMzZWN1VfV1RFZ0tqcGpPLXB2OGlmTEdxT0IxYV91QkIyb29NMDFQWWVaZUhrc2M1N2JmaFRsTEhraW9HcHNvVi1rdjFjdw?oc=5",
-      "collectedAt": "2026-11-01"
-    },
-    {
-      "category": "industry",
-      "title": "GM, 운전자의 스마트 드라이버 데이터 판매로 2억 2천만 달러 지급",
-      "summary": "GM은 운전자의 데이터를 판매한 혐의로 35개 주와 워싱턴 D.C.에 2억 2천만 달러를 지급하기로 합의했다. 앞으로 GM은 운전자의 운전 및 위치 데이터를 수집하거나 공유하기 전에 명시적인 동의를 받아야 한다.",
-      "summary_full": "GM은 운전자의 데이터를 데이터 중개인에게 판매한 혐의로 35개 주와 워싱턴 D.C.에 2억 2천만 달러를 지급하기로 합의했다. 이 데이터는 보험사에게 판매되었다고 알려졌다. 이에 따라 GM은 앞으로 운전자의 운전 및 위치 데이터를 수집하거나 공유하기 전에 반드시 운전자의 명시적인 동의를 받아야 한다. 워싱턴의 법무장관인 닉 브라운은 이 사건에 대해 언급하였다.",
-      "keywords": [
-        "GM",
-        "운전 데이터",
-        "개인정보 보호"
-      ],
-      "source": "thenextweb.com",
-      "date": "10월 31일",
-      "publishedAt": "2026-10-31T23:01:05.000Z",
-      "url": "https://thenextweb.com/news/gm-smart-driver-data-220m-settlement-attorneys-general",
-      "collectedAt": "2026-11-01"
-    },
-    {
       "category": "industry",
       "title": "네이버, 오프라인 멤버십 축제 '넾페스타' 개최",
       "summary": "네이버가 멤버십 회원을 위한 오프라인 축제 '넾페스타'를 서울 성수동에서 개최합니다. 회원들은 다양한 브랜드 부스에서 상품 체험과 공연을 즐기며 네이버 서비스를 이용할 수 있습니다.",
@@ -4736,22 +4862,6 @@
       "publishedAt": "2026-10-31T15:16:01.000Z",
       "url": "https://byline.network/2026/11/30_29182773-2/",
       "collectedAt": "2026-11-02"
-    },
-    {
-      "category": "trend",
-      "title": "AI를 이용한 새로운 인포스틸러 악성코드 '볼타-오토독스'",
-      "summary": "최근 발견된 '볼타-오토독스' 악성코드는 AI 도구를 활용하여 피해자의 로그인 자격 증명, 신용카드 번호, Discord 세션 및 UberEats 영수증 등의 데이터를 수집한다. 이 악성코드는 피해자를 '오토독스'하는 방식으로 작동한다.",
-      "summary_full": "최근 발견된 '볼타-오토독스'라는 악성코드는 AI 도구를 사용하여 피해자의 다양한 정보를 수집한다. 이 정보에는 로그인 자격 증명, 신용카드 번호, Discord 세션, UberEats 영수증 등이 포함된다. 이 악성코드는 피해자를 '오토독스'하는 방식으로 작동하여, 더욱 정교한 데이터 수집을 가능하게 한다. 이러한 악성코드의 출현은 사이버 보안에 대한 새로운 위협을 제기하고 있다.",
-      "keywords": [
-        "악성코드",
-        "AI",
-        "데이터 수집"
-      ],
-      "source": "wired.com",
-      "date": "10월 31일",
-      "publishedAt": "2026-10-31T12:00:00.000Z",
-      "url": "https://www.wired.com/story/kernel-panic-volta-autodoxer-ai-infostealer-malware/",
-      "collectedAt": "2026-11-01"
     },
     {
       "category": "design",
@@ -4800,22 +4910,6 @@
       "publishedAt": "2026-10-30T09:30:00.000Z",
       "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
       "collectedAt": "2026-11-02"
-    },
-    {
-      "category": "industry",
-      "title": "AI 전략 설정은 사용자에게 맡겨야 한다",
-      "summary": "연구자들은 AI의 결과물을 검토하고 최종 결정을 내려야 한다. 운영팀은 기술적 부분을 담당해야 한다.",
-      "summary_full": "AI를 사용하는 연구자들은 생성된 결과물을 자신의 인터뷰 노트와 비교하며, 최종 결정을 내리는 역할을 맡아야 한다. AI 도구를 활용해 인터뷰 내용을 정리하고 주제를 도출하는 과정에서, 연구자들은 좋은 결과물이 무엇인지 알고 있다. 따라서, AI의 전략 설정은 사용자에게 맡겨야 하며, 운영팀은 기술적 지원을 제공하는 역할을 해야 한다.",
-      "keywords": [
-        "AI 전략",
-        "연구자",
-        "결정권"
-      ],
-      "source": "uxdesign.cc",
-      "date": "10월 30일",
-      "publishedAt": "2026-10-30T07:06:26.000Z",
-      "url": "https://uxdesign.cc/the-people-using-ai-should-set-its-strategy-473c7f2ebb94?source=rss----138adf9c44c---4",
-      "collectedAt": "2026-11-01"
     },
     {
       "category": "frontend",
@@ -4916,8 +5010,8 @@
     {
       "category": "ai",
       "title": "라이너, LLM 비용 절반 줄이는 AI 솔루션 출시",
-      "summary": "라이너가 LLM의 운영 비용을 절반으로 줄이는 AI 솔루션을 발표했다. 이 솔루션은 기업들이 AI 기술을 보다 효율적으로 활용할 수 있도록 돕는다.",
-      "summary_full": "라이너는 최근 LLM의 운영 비용을 절반으로 줄일 수 있는 AI 솔루션을 출시했다. 이 새로운 기술은 기업들이 인공지능을 보다 효율적으로 활용할 수 있도록 설계되었다. 이를 통해 기업들은 비용 절감과 함께 AI의 활용도를 높일 수 있을 것으로 기대된다. 라이너의 솔루션은 다양한 산업에서 적용 가능성이 높아 주목받고 있다.",
+      "summary": "라이너가 LLM 비용을 절반으로 줄이는 AI 솔루션을 출시했다. 이 솔루션은 기업들이 AI 기술을 보다 효율적으로 활용할 수 있도록 돕는다.",
+      "summary_full": "라이너는 최근 LLM(대형 언어 모델) 비용을 절반으로 줄이는 혁신적인 AI 솔루션을 발표했다. 이 솔루션은 기업들이 AI 기술을 보다 경제적으로 활용할 수 있게 해주며, 비용 절감과 효율성을 동시에 추구할 수 있도록 설계되었다. 이를 통해 기업들은 AI 도입에 대한 부담을 줄이고, 더 많은 자원을 다른 분야에 투자할 수 있게 된다. 라이너의 새로운 솔루션은 AI 기술의 접근성을 높이는 데 기여할 것으로 기대된다.",
       "keywords": [
         "라이너",
         "AI 솔루션",
@@ -4927,13 +5021,13 @@
       "date": "9월 15일",
       "publishedAt": "2026-09-15T07:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BQmxSQUJDRkxXY0xpS056M2F0R1RudXF3MURmZW1UdTVjVk41NjlqeWtQeHRWVHY0WWdpSHJNMEZ1XzVQbXUwY0NJUG1EQm95UHJITTBnaDRxRUXSAWBBVV95cUxOM0h6dzYyTGFKM3NmWDFfQmViTU56NTFRVlk5TjRobVhvakhyMHA3WUplUUk5QjZ5UjhXTHRXWkFSYUZfU1dadXNVckVSY0xxT09mVUR5Y2xoVkNKajhva3g?oc=5",
-      "collectedAt": "2026-12-01"
+      "collectedAt": "2026-12-02"
     },
     {
       "category": "design",
       "title": "디자이너들이 주목하는 새로운 UX/UI 트렌드",
-      "summary": "최근 UX/UI 디자인에서 주목받고 있는 새로운 트렌드에 대해 소개합니다. 이 트렌드는 사용자 경험을 향상시키기 위한 혁신적인 접근 방식을 포함하고 있습니다.",
-      "summary_full": "디자이너들이 주목하는 새로운 UX/UI 트렌드는 사용자 경험을 개선하기 위한 다양한 혁신적인 요소들을 포함하고 있습니다. 최신 기술과 디자인 원칙을 결합하여 더욱 직관적이고 매력적인 인터페이스를 제공하는 방법을 탐구합니다. 이러한 트렌드는 사용자 참여를 높이고, 브랜드 충성도를 강화하는 데 기여할 것으로 기대됩니다. 디자이너들은 이러한 변화를 통해 더욱 창의적이고 효과적인 디자인 솔루션을 개발할 수 있습니다.",
+      "summary": "최근 UX/UI 디자인에서 주목받고 있는 새로운 트렌드에 대해 다룬다. 이 트렌드는 사용자 경험을 향상시키기 위한 혁신적인 접근 방식을 포함한다.",
+      "summary_full": "디자이너들이 주목하는 새로운 UX/UI 트렌드는 사용자 경험을 개선하기 위한 다양한 혁신적인 요소를 포함하고 있다. 이러한 트렌드는 사용자 인터페이스의 직관성을 높이고, 시각적 매력을 강화하는 데 중점을 둔다. 또한, 최신 기술과 디자인 원칙을 결합하여 더욱 몰입감 있는 경험을 제공하는 방향으로 발전하고 있다. 이 기사는 이러한 트렌드의 주요 특징과 사례를 소개한다.",
       "keywords": [
         "UX/UI",
         "디자인 트렌드",
@@ -4943,13 +5037,13 @@
       "date": "8월 3일",
       "publishedAt": "2026-08-03T07:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Cb2Y4dXVSZWNmYUwzMVNpWjZEY2hPWUJoc2NxZkhfNGRPU2VUbFhJNkc0OXBocmNlcXZ2bEIyQnZhNFZ3Z3JCUzN6WDFRbzB2bmc?oc=5",
-      "collectedAt": "2026-11-30"
+      "collectedAt": "2026-12-02"
     },
     {
       "category": "design",
       "title": "죽은 언어를 위한 디자인",
-      "summary": "모든 언어 앱은 라틴어를 위해 만들어진 교수법을 계승했다. 이러한 배경을 이해하는 것이 앱이 가르치는 것보다 더 유용한 디자인 교훈이다.",
-      "summary_full": "1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이를 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경이 현재 언어 학습 앱의 디자인에 영향을 미쳤다. 따라서 언어 앱의 디자인을 이해하기 위해서는 라틴어 교수법의 유산을 살펴보는 것이 중요하다.",
+      "summary": "모든 언어 앱은 라틴어를 위한 교수법을 계승했다. 그 이유를 이해하는 것이 앱이 가르치는 것보다 더 유용한 디자인 교훈이다.",
+      "summary_full": "1788년, 프로이센은 대학과 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이를 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경이 현재 언어 학습 앱의 디자인에 영향을 미쳤다. 따라서, 언어 앱의 설계 원리를 이해하는 것이 중요하다.",
       "keywords": [
         "언어 앱",
         "라틴어",
@@ -4959,7 +5053,7 @@
       "date": "6월 30일",
       "publishedAt": "2026-06-30T16:22:27.000Z",
       "url": "https://alistapart.com/article/designed-for-a-dead-language/",
-      "collectedAt": "2026-12-01"
+      "collectedAt": "2026-12-02"
     }
   ]
 }
