@@ -1,54 +1,136 @@
 {
-  "updated": "2026년 12월 5일 AM 06:04",
-  "count": 315,
+  "updated": "2026년 12월 6일 AM 05:53",
+  "count": 307,
   "articles": [
     {
       "category": "industry",
       "title": "Figma 대신 LOOM으로 디자인하기",
-      "summary": "LOOM을 활용하여 팀원들과 같은 맥락으로 디자인하는 방법을 소개한다. LOOM은 협업을 위한 새로운 디자인 도구로, 사용자 맞춤형 화면 제작을 가능하게 한다.",
-      "summary_full": "이 글에서는 Figma 대신 LOOM을 사용하여 디자인하는 과정을 설명한다. LOOM은 팀원들이 동일한 이해를 바탕으로 디자인할 수 있도록 돕는 도구이다. 이를 통해 사용자 맞춤형 화면을 제작할 수 있는 방법을 제시한다. LOOM의 특징과 장점을 통해 협업 디자인의 새로운 패러다임을 탐구한다.",
+      "summary": "LOOM을 활용하여 팀원들과 같은 맥락에서 디자인하는 방법을 소개한다. LOOM은 협업을 위한 효과적인 디자인 도구로, 기존의 디자인 방식과 차별화된다.",
+      "summary_full": "이 글에서는 Figma 대신 LOOM을 사용하여 디자인하는 과정을 설명한다. LOOM은 팀원들이 같은 맥락에서 디자인할 수 있도록 돕는 도구이다. 기존의 디자인 방식과는 다른 접근 방식을 제공하며, 협업을 더욱 원활하게 만든다. LOOM의 특징과 장점을 통해 효율적인 디자인 작업을 할 수 있는 방법을 제시한다.",
       "keywords": [
         "LOOM",
         "디자인",
         "협업"
       ],
       "source": "오늘의집 Culture",
-      "date": "12월 5일",
-      "publishedAt": "2026-12-05T06:03:20.296Z",
+      "date": "12월 6일",
+      "publishedAt": "2026-12-06T05:52:19.350Z",
       "url": "https://www.bucketplace.com/post/2026-12-02-%EC%9E%98-%EB%A7%8C%EB%93%A0-%ED%99%94%EB%A9%B4-%EB%A7%90%EA%B3%A0-%EC%9A%B0%EB%A6%AC-%ED%99%94%EB%A9%B4-figma-%EB%A7%90%EA%B3%A0-loom%EC%9C%BC%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EA%B8%B0/",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "design",
       "title": "데일리 프롬프트 전체",
-      "summary": "데일리 프롬프트는 매일 새로운 아이디어를 제공하는 시스템이다. 이를 통해 창의력을 자극하고 다양한 주제에 대한 글쓰기 연습을 할 수 있다.",
-      "summary_full": "데일리 프롬프트는 매일 제공되는 주제로 사용자에게 창의적인 글쓰기 기회를 제공한다. 이 시스템은 다양한 장르와 주제를 포함하여 글쓰기의 폭을 넓혀준다. 사용자는 각 프롬프트를 통해 자신의 생각을 정리하고 표현하는 능력을 향상시킬 수 있다. 결과적으로, 데일리 프롬프트는 글쓰기 연습에 유용한 도구가 된다.",
+      "summary": "데일리 프롬프트는 매일 새로운 아이디어를 제공하는 도구입니다. 이를 통해 창의력을 자극하고 글쓰기 연습을 할 수 있습니다.",
+      "summary_full": "데일리 프롬프트는 사용자에게 매일 새로운 주제를 제시하여 창의적인 글쓰기를 유도합니다. 이 도구는 다양한 주제를 통해 글쓰기 능력을 향상시키고, 작가의 블록을 극복하는 데 도움을 줍니다. 사용자는 각 프롬프트를 바탕으로 자신의 생각을 정리하고 표현할 수 있습니다. 결과적으로, 데일리 프롬프트는 지속적인 글쓰기 습관을 기르는 데 유용한 자원입니다.",
       "keywords": [
-        "글쓰기",
+        "프롬프트",
         "창의력",
-        "프롬프트"
+        "글쓰기"
       ],
       "source": "Secondbrush Blog",
-      "date": "12월 5일",
-      "publishedAt": "2026-12-05T06:03:15.303Z",
+      "date": "12월 6일",
+      "publishedAt": "2026-12-06T05:52:14.853Z",
       "url": "https://blog.secondbrush.co.kr/tag/daily-prompt/",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "design",
       "title": "일라이 릴리, 칼리트릭스 인수 합의",
-      "summary": "일라이 릴리가 CALR 변이 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이번 인수는 혈액암 치료 분야에서의 연구 개발을 강화하기 위한 전략으로 보인다.",
-      "summary_full": "일라이 릴리가 CALR 변이 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이 인수는 혈액암 치료에 대한 혁신적인 접근을 목표로 하고 있다. 칼리트릭스는 CALR 변이를 타겟으로 하는 치료제를 개발 중이다. 이번 합의는 일라이 릴리의 연구 개발 역량을 더욱 강화할 것으로 기대된다.",
+      "summary": "일라이 릴리가 CALR 변이 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이 인수는 혈액암 치료 분야에서의 경쟁력을 강화하기 위한 전략으로 보인다.",
+      "summary_full": "일라이 릴리가 CALR 변이 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이번 인수는 혈액암 치료에 대한 혁신적인 접근을 목표로 하고 있다. 칼리트릭스는 CALR 변이를 타겟으로 하는 치료제를 개발 중이다. 이로 인해 일라이 릴리는 혈액암 치료 시장에서의 입지를 더욱 확고히 할 것으로 기대된다.",
       "keywords": [
         "일라이 릴리",
         "칼리트릭스",
-        "혈액암"
+        "혈액암",
+        "CALR 변이",
+        "인수 합의"
       ],
       "source": "TMSS 매거진",
-      "date": "12월 5일",
-      "publishedAt": "2026-12-05T06:03:11.049Z",
+      "date": "12월 6일",
+      "publishedAt": "2026-12-06T05:52:09.678Z",
       "url": "https://tmssmag.com/article/lilly-calytrix-bio-acquisition-mcalr-15-billion",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
+    },
+    {
+      "category": "frontend",
+      "title": "미디엄에 동일한 텍스트를 올릴 수 없는 이유",
+      "summary": "저자는 자신의 사이트에 작성한 글을 미디엄이나 다른 사이트에 게스트 포스트로 올리는 것이 무료 트래픽처럼 보이지만, 실제로는 문제가 있다고 설명한다.",
+      "summary_full": "저자는 매주 급여 계산기에 대한 주제를 다루며 자신의 사이트에 가이드를 작성한다. 누군가 미디엄이나 다른 사이트에 동일한 글을 올리면 백링크를 얻을 수 있다고 제안하지만, 이는 무료 트래픽이 아니다. 동일한 텍스트를 여러 곳에 게시하는 것은 SEO에 부정적인 영향을 미칠 수 있다. 따라서 저자는 각 플랫폼에 맞는 독창적인 콘텐츠를 작성하는 것이 중요하다고 강조한다.",
+      "keywords": [
+        "미디엄",
+        "게스트 포스트",
+        "SEO"
+      ],
+      "source": "dev.to",
+      "date": "12월 6일",
+      "publishedAt": "2026-12-06T05:50:22.000Z",
+      "url": "https://dev.to/mobeenahmedgondal/a-blog-post-that-is-a-guest-post-draft-why-the-same-text-cant-go-on-medium-4e1e",
+      "collectedAt": "2026-12-06"
+    },
+    {
+      "category": "trend",
+      "title": "Parlance 구축: 다른 언어로 전문 용어 사전 만들기",
+      "summary": "Parlance는 다양한 직업의 기술 용어를 다른 언어로 번역하는 프로젝트입니다. 이를 통해 전문 용어의 접근성을 높이고, 다국적 환경에서의 소통을 원활하게 합니다.",
+      "summary_full": "Parlance는 특정 직업의 기술 용어를 다른 언어로 번역하여 사용자가 쉽게 이해할 수 있도록 돕는 플랫폼입니다. 이 프로젝트는 전문 용어의 정확한 번역을 통해 다양한 언어를 사용하는 전문가들 간의 소통을 개선하는 것을 목표로 합니다. 또한, 사용자는 자신의 직업에 맞는 용어를 쉽게 찾아볼 수 있어, 글로벌 환경에서의 협업에 유용합니다. Parlance는 직업별로 특화된 용어집을 제공하여, 언어 장벽을 허물고 지식 공유를 촉진합니다.",
+      "keywords": [
+        "Parlance",
+        "기술 용어",
+        "다국어 소통"
+      ],
+      "source": "dev.to",
+      "date": "12월 6일",
+      "publishedAt": "2026-12-06T05:42:35.000Z",
+      "url": "https://dev.to/arnalich/estoy-construyendo-parlance-vocabulario-tecnico-de-tu-profesion-en-otro-idioma-b04",
+      "collectedAt": "2026-12-06"
+    },
+    {
+      "category": "industry",
+      "title": "eToro CEO, 비트코인 양자 문제 해결책 직접 구축",
+      "summary": "Yoni Assia는 GitHub에 포스트-양자 비트코인 테스트넷을 조용히 공개했다. 이 프로젝트의 핵심은 코드가 아니라 비트코인이 합의하는 것이다.",
+      "summary_full": "Yoni Assia는 비트코인의 양자 컴퓨터 문제를 쉽게 해결할 수 있다고 믿고, 이를 위해 포스트-양자 비트코인 테스트넷을 GitHub에 구축했다. 프로젝트의 어려운 점은 코드가 아니라 비트코인이 합의하는 과정이다. 현재 비트코인 커뮤니티는 양자 컴퓨터가 존재론적 위협인지에 대한 논쟁을 벌이고 있다. 그러나 Assia는 이러한 논쟁을 넘어 해결책을 모색하고 있다.",
+      "keywords": [
+        "비트코인",
+        "양자 컴퓨터",
+        "Yoni Assia"
+      ],
+      "source": "thenextweb.com",
+      "date": "12월 5일",
+      "publishedAt": "2026-12-05T21:56:32.000Z",
+      "url": "https://thenextweb.com/news/etoro-ceo-bitcoin-quantum-fix-bitcoin2x",
+      "collectedAt": "2026-12-06"
+    },
+    {
+      "category": "trend",
+      "title": "모호한 게시물이 AI 관련 암호화 패닉을 부추기고 있다",
+      "summary": "최근의 혼란스러운 발언과 잘못된 추측으로 인해 암호화가 깨졌다는 소문이 퍼지고 있다. 그러나 이는 사실이 아니다.",
+      "summary_full": "최근 일주일간의 혼란스러운 발언과 주요 기술 인사들의 침묵이 암호화에 대한 불안감을 조성하고 있다. 많은 사람들이 암호화가 깨졌다는 소문에 대해 걱정하고 있지만, 이는 사실이 아니다. 이러한 상황은 기술 업계의 명확한 소통 부족에서 비롯된 것이다. 따라서 사용자들은 침착함을 유지하고 정확한 정보를 확인해야 한다.",
+      "keywords": [
+        "암호화",
+        "AI",
+        "기술 소통"
+      ],
+      "source": "wired.com",
+      "date": "12월 5일",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "collectedAt": "2026-12-06"
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI와 Anthropic의 암호학 발전에 대한 공동 성명",
+      "summary": "OpenAI와 Anthropic은 온라인에서 사용되는 일부 암호의 취약점을 보고했습니다. 이들은 NIST의 양자 컴퓨터 이후 표준의 빠른 채택을 지지합니다.",
+      "summary_full": "OpenAI와 Anthropic은 최근 온라인에서 사용되는 일부 암호 시스템의 취약점을 발견했다고 발표했습니다. 이들은 이러한 취약점이 NIST의 양자 컴퓨터 이후 표준에는 영향을 미치지 않는다고 강조했습니다. 따라서 두 회사는 이러한 표준의 빠른 채택을 촉구하고 있습니다. 이는 보안 강화를 위한 중요한 단계로 여겨집니다.",
+      "keywords": [
+        "암호학",
+        "양자 컴퓨터",
+        "NIST"
+      ],
+      "source": "OpenAI News",
+      "date": "12월 5일",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "trend",
@@ -85,18 +167,18 @@
     {
       "category": "industry",
       "title": "더 나은 글쓰기를 위해 규칙을 깨라",
-      "summary": "기존의 글쓰기 규칙은 더 이상 유효하지 않으며, 이를 따르는 것이 취업에 도움이 되지 않는다. 따라서 규칙을 따르는 것의 의미에 대해 다시 생각해볼 필요가 있다.",
-      "summary_full": "전통적인 글쓰기 방식은 현재의 요구에 부합하지 않으며, 이를 따르는 것은 더 이상 유용하지 않다. 새로운 접근 방식을 통해 더 나은 글쓰기를 할 수 있는 방법을 모색해야 한다. 규칙을 깨는 것이 창의성을 발휘하는 데 도움이 될 수 있다. 따라서 글쓰기의 규칙을 재고하고 혁신적인 방법을 탐구하는 것이 중요하다.",
+      "summary": "기존의 글쓰기 규칙은 더 이상 유효하지 않으며, 이를 따르는 것이 취업에 도움이 되지 않는다. 따라서 규칙을 따르는 것의 의미를 다시 생각해볼 필요가 있다.",
+      "summary_full": "전통적인 글쓰기 방식은 이제 더 이상 효과적이지 않으며, 이를 따르는 것이 직업을 얻는 데 도움이 되지 않는다. 따라서 글쓰기를 개선하기 위해서는 기존의 규칙을 깨고 새로운 접근 방식을 모색해야 한다. 이러한 변화는 창의적인 사고를 촉진하고, 독자와의 연결을 강화할 수 있다. 결국, 규칙을 따르기보다는 자신만의 스타일을 찾는 것이 중요하다.",
       "keywords": [
         "글쓰기",
-        "규칙",
-        "창의성"
+        "창의성",
+        "규칙 깨기"
       ],
       "source": "uxdesign.cc",
       "date": "12월 4일",
       "publishedAt": "2026-12-04T22:22:45.000Z",
       "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "industry",
@@ -117,8 +199,8 @@
     {
       "category": "ai",
       "title": "Anthropic, Claude Enterprise에 저장 전 파일 검사 기능 추가",
-      "summary": "Anthropic이 Claude Enterprise에 새로운 파일 검사 기능을 추가했습니다. 이 기능은 사용자가 파일을 저장하기 전에 검토할 수 있도록 도와줍니다.",
-      "summary_full": "Anthropic이 Claude Enterprise에 저장 전 파일 검사 기능을 도입했습니다. 이 기능은 사용자가 파일을 저장하기 전에 내용을 점검할 수 있도록 지원합니다. 이를 통해 데이터의 정확성과 보안을 강화할 수 있습니다. 기업 사용자들에게 유용한 도구가 될 것으로 기대됩니다.",
+      "summary": "Anthropic이 Claude Enterprise에 파일 저장 전에 검사하는 기능을 추가했다. 이 기능은 사용자 데이터의 안전성을 높이는 데 기여할 것으로 기대된다.",
+      "summary_full": "Anthropic이 자사의 AI 모델인 Claude Enterprise에 새로운 기능을 도입했다. 이 기능은 사용자가 파일을 저장하기 전에 해당 파일을 검사하여 보안성을 강화하는 역할을 한다. 이를 통해 사용자 데이터의 안전성을 높이고, 잠재적인 위험 요소를 사전에 차단할 수 있다. 이러한 변화는 AI 기술의 발전과 함께 데이터 보호의 중요성이 커지고 있는 상황에서 더욱 의미가 있다.",
       "keywords": [
         "Anthropic",
         "Claude Enterprise",
@@ -128,7 +210,7 @@
       "date": "12월 4일",
       "publishedAt": "2026-12-04T20:05:03.000Z",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTmJVcFY1LU9hdVktc1QyT2RHVlREaGVKUHVqMDZlbzlfN0JzM0pLem1HLXVOa2NFM2pmWDItTUhpRDZMSnVjR0w0U25xdWxmQjJyVDlma3Q2YXdJRzFwU0R6ZjlyQm9zUTNvVzI5QXprSDRXVm5XWlY4MmpnZm16X2ZYZ1NSSHFURldJZA?oc=5",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "ai",
@@ -164,35 +246,35 @@
     },
     {
       "category": "ai",
-      "title": "엣지를 위한 선도적인 물리적 AI 모델, Ash",
-      "summary": "Ash는 엣지 컴퓨팅을 위해 설계된 물리적 AI 모델입니다. 이 모델은 실시간 데이터 처리와 효율성을 극대화합니다.",
-      "summary_full": "Ash는 엣지 환경에서 최적화된 성능을 제공하는 물리적 AI 모델입니다. 이 모델은 다양한 산업 분야에서 활용될 수 있으며, 실시간 데이터 분석을 통해 빠른 의사 결정을 지원합니다. 또한, Ash는 에너지 효율성을 고려하여 설계되어 지속 가능한 기술 발전에 기여합니다. 이를 통해 기업들은 운영 비용을 절감하고 경쟁력을 강화할 수 있습니다.",
+      "title": "에지 컴퓨팅을 위한 선도적인 물리 AI 모델, Ash",
+      "summary": "Ash는 에지 컴퓨팅 환경을 위해 설계된 물리 AI 모델입니다. 이 모델은 효율적인 데이터 처리를 통해 다양한 응용 분야에서 활용될 수 있습니다.",
+      "summary_full": "Ash는 에지 컴퓨팅을 위해 최적화된 물리 AI 모델로, 실시간 데이터 처리와 분석을 지원합니다. 이 모델은 다양한 산업에서의 적용 가능성을 염두에 두고 개발되었습니다. Ash는 높은 성능과 낮은 지연 시간으로 주목받고 있으며, IoT 기기와의 통합이 용이합니다. 이를 통해 사용자에게 더 나은 경험을 제공할 수 있습니다.",
       "keywords": [
-        "물리적 AI",
-        "엣지 컴퓨팅",
+        "물리 AI",
+        "에지 컴퓨팅",
         "실시간 데이터 처리"
       ],
       "source": "HuggingFace Blog",
       "date": "12월 4일",
       "publishedAt": "2026-12-04T15:30:06.000Z",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "frontend",
       "title": "텍스트 오버플로우의 문자열: 잘린 텍스트의 승리!",
-      "summary": "text-overflow: ellipsis는 줄 박스 끝에 줄임표(…)를 추가하여 문자를 대체합니다. 이 기사는 CSS-Tricks에서 작성된 내용을 다룹니다.",
-      "summary_full": "text-overflow: <string>의 기능을 설명합니다. 특히, text-overflow: ellipsis는 줄 박스의 끝에 줄임표(…)를 추가하여 필요한 만큼의 문자를 대체합니다. 이 주제는 CSS-Tricks에서 사랑으로 손으로 작성되어 발표되었습니다. 뉴스레터 구독도 추천합니다.",
+      "summary": "text-overflow: ellipsis는 줄 끝에 생략 부호를 추가하여 텍스트가 잘리는 방식을 설명한다.",
+      "summary_full": "text-overflow: ellipsis는 줄 상자 끝에 생략 부호(…)를 추가하여, 해당 공간을 차지하는 만큼의 문자를 대체한다. 이 기술은 CSS-Tricks에서 사랑을 담아 손으로 작성되고 발표되었다. 이 뉴스레터를 구독하는 것도 추천한다.",
       "keywords": [
-        "text-overflow",
-        "ellipsis",
-        "CSS-Tricks"
+        "텍스트 오버플로우",
+        "CSS",
+        "생략 부호"
       ],
       "source": "css-tricks.com",
       "date": "12월 4일",
       "publishedAt": "2026-12-04T14:58:11.000Z",
       "url": "https://css-tricks.com/css-text-overflow-strings/",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "frontend",
@@ -277,8 +359,8 @@
     {
       "category": "industry",
       "title": "정원엔시스, 김태권 대표 선임",
-      "summary": "정원엔시스가 김태권 이사회를 대표이사로 선임하며 AI와 로봇 사업을 강화할 계획이다. 각자 대표 체제로 운영되며, 김 대표는 AI 관련 신규 사업을 총괄한다.",
-      "summary_full": "정원엔시스가 김태권 이사회 의장을 대표이사로 선임했다고 4일 밝혔다. 김 대표 취임을 계기로 인공지능(AI)과 로봇 중심의 성장 전략을 강화할 방침이다. 정원엔시스는 각자 대표 체제로 운영되며, 김 대표는 AI 인프라·솔루션과 피지컬 AI 등 신규 사업을 총괄한다. 한덕희 대표는 IT 인프라와 시스템 통합(SI), 유지보수 사업을 맡아 안정적인 실적 성장에 주력한다.",
+      "summary": "정원엔시스가 김태권을 대표이사로 선임하며 AI와 로봇 사업을 강화할 계획이다. 김 대표는 AI 인프라와 신규 사업을 총괄하고, 한덕희 대표는 IT 인프라와 유지보수 사업을 맡는다.",
+      "summary_full": "정원엔시스가 김태권 이사회 의장을 대표이사로 선임했다고 밝혔다. 김 대표는 AI와 로봇 중심의 성장 전략을 강화할 방침이다. 각자 대표 체제로 운영되며, 김 대표는 AI 인프라와 신규 사업을 총괄한다. 한덕희 대표는 IT 인프라와 시스템 통합, 유지보수 사업에 집중할 예정이다.",
       "keywords": [
         "정원엔시스",
         "김태권",
@@ -288,13 +370,13 @@
       "date": "12월 4일",
       "publishedAt": "2026-12-04T09:09:39.000Z",
       "url": "https://byline.network/2026/12/zungwon-2/",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "frontend",
-      "title": "약관 이해를 돕는 디자인 개선",
-      "summary": "대출 화면의 복잡한 금융 정보를 사용자에게 쉽게 전달하기 위해 디자인을 개선했다.",
-      "summary_full": "토스뱅크 대출 화면의 사용자 경험을 개선하여 복잡한 금융 정보를 이해하기 쉽게 만들었다. 전환율은 90%였지만 사용자들이 약관을 읽지 않는 문제를 해결하기 위해 다양한 시도를 했다. 결과적으로 퍼널 단계가 늘어났음에도 전환율이 4.6%p 상승했다. 이 과정에서의 결정과 포기한 요소들에 대해 이야기한다.",
+      "title": "약관 이해를 돕기 위한 디자인 개선",
+      "summary": "토스뱅크 대출 화면 개선 프로젝트를 통해 사용자 이해를 높이고 전환율을 향상시켰다.",
+      "summary_full": "토스뱅크 대출 화면의 복잡한 금융 정보를 사용자에게 쉽게 전달하기 위해 디자인을 개선했다. 결과적으로 퍼널 단계가 늘어났음에도 전환율이 4.6%p 상승했다. 사용자의 이해를 돕기 위한 결정 과정과 시도, 포기한 요소들에 대해 이야기한다.",
       "keywords": [
         "디자인",
         "사용자 경험",
@@ -304,39 +386,39 @@
       "date": "12월 4일",
       "publishedAt": "2026-12-04T06:52:00.000Z",
       "url": "https://toss.tech/article/terms",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "figma",
-      "title": "Figma 에이전트에서 최대 50MB의 MP4 비디오 첨부 가능",
-      "summary": "이제 Figma 에이전트에서 최대 50MB의 MP4 비디오를 채팅에 첨부할 수 있습니다. 비디오는 디자인을 생성하거나 업데이트하는 데 시각적 참고자료로 사용될 수 있습니다.",
-      "summary_full": "Figma 에이전트에서 최대 50MB의 MP4 비디오를 채팅에 첨부할 수 있게 되었습니다. 이 기능은 디자인을 생성하거나 업데이트할 때 비디오를 시각적 참고자료로 활용할 수 있도록 합니다. 그러나 비디오 첨부는 Figma Design에만 제한되며, 오디오는 지원되지 않고 원본 영상을 편집할 수 없으며 디자인에 비디오를 배치할 수 없습니다. 현재 에이전트는 비디오를 볼 수 없는 상태입니다.",
+      "title": "Figma 에이전트에 50MB까지 MP4 비디오 첨부 가능",
+      "summary": "Figma 에이전트에서 최대 50MB의 MP4 비디오를 채팅에 첨부할 수 있게 되었습니다. 이 기능은 디자인을 만들거나 업데이트할 때 시각적 참고자료로 활용할 수 있습니다.",
+      "summary_full": "Figma 에이전트에서 이제 최대 50MB의 MP4 비디오를 채팅에 첨부할 수 있습니다. 비디오는 디자인 생성이나 업데이트 시 시각적 참고자료로 사용되거나 Figma Motion의 참조로 활용될 수 있습니다. 그러나 비디오 첨부는 Figma Design에만 제한되며, 오디오 지원은 아직 제공되지 않습니다. 원본 영상 편집이나 디자인 내 비디오 배치도 불가능합니다.",
       "keywords": [
         "Figma",
         "MP4 비디오",
-        "디자인 업데이트"
+        "디자인"
       ],
       "source": "Figma Release Notes",
       "date": "12월 4일",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "url": "https://www.figma.com/release-notes/",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "ai",
       "title": "모델 능력 측정으로 최전선 조율하기",
-      "summary": "Jared Kaplan은 Anthropic의 사전 훈련 손실 곡선을 공유하며 손실을 사용하여 최전선 AI를 조율하는 것의 장단점을 평가한다.",
-      "summary_full": "Jared Kaplan은 Anthropic의 사전 훈련 손실 곡선을 소개한다. 그는 손실을 활용하여 AI의 최전선 조율을 시도하는 것의 이점과 단점을 논의한다. 이 과정에서 손실 곡선이 모델의 성능을 어떻게 반영하는지를 설명한다. 또한, AI 개발에 있어 손실 측정의 중요성을 강조한다.",
+      "summary": "Jared Kaplan은 Anthropic의 사전 훈련 손실 곡선을 공유하며 손실을 사용하여 최전선 AI의 속도를 조절하는 것의 장단점을 논의한다.",
+      "summary_full": "Jared Kaplan은 Anthropic의 사전 훈련 손실 곡선을 소개한다. 그는 손실을 사용하여 AI의 발전 속도를 조절하는 방법에 대해 설명한다. 이 과정에서 손실을 이용하는 것의 장점과 단점을 분석한다. 최전선 AI의 발전을 위해 어떤 접근이 필요한지를 탐구한다.",
       "keywords": [
         "모델 능력",
         "사전 훈련",
-        "AI 조율"
+        "AI 발전"
       ],
       "source": "Anthropic Research",
       "date": "12월 4일",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "ai",
@@ -485,18 +567,18 @@
     {
       "category": "ai",
       "title": "미스트랄 충돌 역학 소개",
-      "summary": "미스트랄 충돌 역학, 또는 크래시트랄은 밀리미터 단위의 정확도로 전체 차량 충돌 경로를 몇 초 안에 예측합니다.",
-      "summary_full": "미스트랄 충돌 역학은 차량 충돌 시뮬레이션을 혁신적으로 변화시킵니다. 이 기술은 충돌 경로를 신속하게 계산하여 안전성을 높이는 데 기여합니다. 밀리미터 단위의 정밀도로 예측이 가능하여, 다양한 상황에 대한 분석이 용이합니다. 자동차 산업에서의 활용 가능성이 큽니다.",
+      "summary": "미스트랄 충돌 역학, 즉 크래시트랄은 밀리미터 단위의 정확도로 전체 차량의 충돌 궤적을 몇 초 안에 예측합니다.",
+      "summary_full": "미스트랄 충돌 역학, 또는 크래시트랄은 차량 충돌 시뮬레이션을 혁신적으로 변화시키는 기술입니다. 이 시스템은 충돌 궤적을 정확하게 예측하여 안전성을 높이는 데 기여합니다. 밀리미터 단위의 정밀도로 빠른 예측이 가능하여 실시간 데이터 분석에 적합합니다. 이는 자동차 산업에서 충돌 테스트 및 안전 설계에 중요한 역할을 할 것입니다.",
       "keywords": [
-        "충돌 예측",
-        "차량 안전",
-        "시뮬레이션 기술"
+        "미스트랄",
+        "충돌 역학",
+        "차량 안전"
       ],
       "source": "Mistral AI",
       "date": "12월 3일",
       "publishedAt": "2026-12-03T12:00:09.000Z",
       "url": "https://mistral.ai/news/mistral-crash-dynamics",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "ai",
@@ -852,19 +934,19 @@
     },
     {
       "category": "design",
-      "title": "개인화된 크로스 브라우저 테스트 체크리스트 구축하기",
-      "summary": "브라우저에 따라 날짜 처리 결과가 달라지는 문제를 다룬다. 사용자가 잘못된 날짜를 입력했을 때 발생할 수 있는 오류를 설명한다.",
-      "summary_full": "이 기사에서는 다양한 브라우저에서 날짜 입력 처리의 차이로 인해 발생하는 문제를 다룬다. 예를 들어, '10-03-2024'라는 문자열을 Date 객체로 변환할 때 브라우저마다 다른 결과를 반환한다. Chrome, Edge, Firefox는 2024년 10월 3일로 해석하지만, Safari는 잘못된 날짜로 처리한다. 이러한 문제는 사용자에게 혼란을 주고, 잘못된 예약으로 이어질 수 있다.",
+      "title": "개인 크로스 브라우저 테스트 체크리스트 구축하기",
+      "summary": "브라우저에 따라 날짜 처리 방식이 달라져 발생하는 문제를 다룬다. 사용자가 잘못된 날짜를 입력했을 때의 다양한 결과를 설명한다.",
+      "summary_full": "브라우저에 따라 '10-03-2024'라는 문자열을 처리하는 방식이 달라 문제가 발생할 수 있다. Chrome, Edge, Firefox는 2024년 10월 3일로 인식하지만, Safari는 유효하지 않은 날짜로 처리한다. 이는 사용자가 잘못된 예약을 하게 만들고, 일부 브라우저에서는 폼 제출이 불가능하게 만든다. 이러한 문제를 피하기 위해 개인적인 크로스 브라우저 테스트 체크리스트를 만드는 것이 중요하다.",
       "keywords": [
         "크로스 브라우저",
         "테스트 체크리스트",
-        "날짜 처리 오류"
+        "날짜 처리 문제"
       ],
       "source": "smashingmagazine.com",
       "date": "12월 1일",
       "publishedAt": "2026-12-01T10:00:00.000Z",
       "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "ai",
@@ -929,6 +1011,22 @@
       "publishedAt": "2026-11-30T12:00:18.000Z",
       "url": "https://mistral.ai/news/mistral-multimodal-embed",
       "collectedAt": "2026-12-01"
+    },
+    {
+      "category": "ai",
+      "title": "Belfort Labs, 암호화된 데이터로 구동되는 LLM Bel-0 출시",
+      "summary": "Belfort Labs가 암호화된 데이터만으로 작동하는 새로운 언어 모델 Bel-0을 출시했다. 이 모델은 데이터 보안을 강화하며, 다양한 응용 프로그램에서 활용될 것으로 기대된다.",
+      "summary_full": "Belfort Labs는 최근 암호화된 데이터만으로 구동되는 새로운 언어 모델인 Bel-0을 발표했다. 이 모델은 데이터의 보안을 최우선으로 하여 설계되었으며, 기업 및 개인 사용자가 안전하게 AI 기술을 활용할 수 있도록 지원한다. Bel-0은 다양한 산업 분야에서의 응용 가능성을 가지고 있으며, 데이터 보호와 AI의 결합을 통해 혁신적인 솔루션을 제공할 예정이다. 이러한 발전은 AI 기술의 신뢰성을 높이는 데 기여할 것으로 보인다.",
+      "keywords": [
+        "Belfort Labs",
+        "LLM",
+        "암호화된 데이터"
+      ],
+      "source": "Google News AI (KR)",
+      "date": "11월 30일",
+      "publishedAt": "2026-11-30T08:29:03.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3o5UEdDYm56VEEwckZNOUFITHp2cGVNMEd1YzJQVHNNTWZLNGwxN3o3NGdBdTJzMFZQS1V5VEFDZlM0VHhaZ0JJNHI3RjRDcHEzak1SSlozX29wSGxGRDJ0REhVUnVEek5Zby1JdHZJWV9qQU1JS1ZzMTZTV1Z5eEJhUGZyNWpmWVNsTjQtSmw0Y2VVdnAyVzZR?oc=5",
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "ai",
@@ -4704,70 +4802,6 @@
       "collectedAt": "2026-11-30"
     },
     {
-      "category": "design",
-      "title": "작업 노하우를 앱으로 공유하기",
-      "summary": "Runway App Studio를 통해 작업 노하우를 앱 형태로 제작하고 공유하는 방법을 소개한다.",
-      "summary_full": "Runway App Studio는 사용자가 자신의 작업 노하우를 앱으로 변환하여 다른 사용자와 공유할 수 있는 플랫폼이다. 이 과정에서 앱 제작의 기본적인 절차와 유용한 팁을 제공한다. 또한, 앱을 통해 지식을 나누는 것이 어떻게 협업과 학습에 기여할 수 있는지를 설명한다.",
-      "keywords": [
-        "앱 제작",
-        "지식 공유",
-        "Runway App Studio"
-      ],
-      "source": "Secondbrush Blog",
-      "date": "11월 5일",
-      "publishedAt": "2026-11-05T05:10:12.668Z",
-      "url": "https://blog.secondbrush.co.kr/dailyprompt-869/",
-      "collectedAt": "2026-11-05"
-    },
-    {
-      "category": "frontend",
-      "title": "X 스페이스 녹음 다운로드 방법 (무료, 로그인 필요 없음)",
-      "summary": "X 스페이스는 X(구 트위터)에서 진행되는 라이브 오디오 대화입니다. 대화가 끝나면 기본적으로 저장되지 않지만, 녹음을 다운로드하는 방법이 있습니다.",
-      "summary_full": "X 스페이스는 X에서 열리는 라이브 오디오 대화로, 호스트가 방을 열고 사람들이 참여합니다. 대화가 끝나면 기본적으로 저장되지 않지만, 누군가가 녹음을 저장한 경우에만 다시 들을 수 있습니다. X는 일정 기간 동안 재생 기능을 제공하지만, 재생은 만료되며 다운로드 버튼이 없습니다. 유용한 내용을 저장하고 싶다면 녹음 다운로드 방법을 알아두는 것이 좋습니다.",
-      "keywords": [
-        "X 스페이스",
-        "오디오 대화",
-        "녹음 다운로드"
-      ],
-      "source": "dev.to",
-      "date": "11월 5일",
-      "publishedAt": "2026-11-05T04:57:44.000Z",
-      "url": "https://dev.to/chavez_theresa_2723047923/how-to-download-an-x-space-recording-free-no-login-fp5",
-      "collectedAt": "2026-11-05"
-    },
-    {
-      "category": "trend",
-      "title": "QR 코드에 로고 넣기 (스캔 가능성 유지하기)",
-      "summary": "QR 코드에 로고를 추가하면 브랜드 이미지가 향상된다. 하지만 로고가 코드의 중요한 부분을 가리면 스캔이 불가능해질 수 있다.",
-      "summary_full": "QR 코드에 로고를 넣으면 메뉴, 명함, 제품 박스에서 더 눈에 띄는 디자인을 만들 수 있다. 그러나 로고가 코드의 일부를 가리면 스캔이 실패할 위험이 있다. 이 글에서는 로고를 올바르게 추가하는 방법과 결과물이 여전히 작동하는지 확인하는 방법을 설명한다.",
-      "keywords": [
-        "QR 코드",
-        "로고 디자인",
-        "브랜드 이미지"
-      ],
-      "source": "dev.to",
-      "date": "11월 5일",
-      "publishedAt": "2026-11-05T04:04:48.000Z",
-      "url": "https://dev.to/tools1hub_163e645a548d36e/how-to-put-a-logo-in-a-qr-code-and-make-sure-it-still-scans-hf",
-      "collectedAt": "2026-11-05"
-    },
-    {
-      "category": "industry",
-      "title": "피지컬AI 산업의 핵심, 월드 모델",
-      "summary": "피지컬AI의 중요한 요소인 월드 모델에 대해 설명한다. 왕관두루미가 눈밭에서 피아노를 연주하는 장면을 통해 자연과 기술의 융합을 보여준다.",
-      "summary_full": "피지컬AI 산업에서 월드 모델의 중요성을 다룬다. 왕관두루미가 맑은 하늘 아래 눈밭을 걷고, 하얀 피아노에 다가가 건반을 누르는 장면을 통해 자연과 기술의 조화를 표현한다. 이 다큐멘터리 스타일의 영상은 부드러운 색감과 함께 시청자에게 감동을 준다. 별똥별이 하늘을 가로지르는 순간도 강조되어, 자연의 아름다움과 기술의 융합을 시각적으로 전달한다.",
-      "keywords": [
-        "피지컬AI",
-        "월드 모델",
-        "왕관두루미"
-      ],
-      "source": "바이라인네트워크",
-      "date": "11월 5일",
-      "publishedAt": "2026-11-05T03:12:00.000Z",
-      "url": "https://byline.network/2026/11/3849284092830428043/",
-      "collectedAt": "2026-11-05"
-    },
-    {
       "category": "ai",
       "title": "과학적 발견을 위한 AI: 연구자들이 클로드를 사용하는 방법",
       "summary": "이 보고서는 클로드, 클로드 코드, 클로드 과학의 과학적 사용을 연구하기 위해 개인 정보 보호 인프라를 활용합니다. 사용 패턴을 설명하는 요소를 식별하고 AI가 연구를 가속화할 수 있는 시나리오를 제시합니다.",
@@ -4784,150 +4818,6 @@
       "collectedAt": "2026-11-06"
     },
     {
-      "category": "industry",
-      "title": "리더십 교육 중단, 실습으로 전환하라",
-      "summary": "디지털 기술과 인터랙티브 게임에 익숙한 세대가 복잡한 세계를 이끌도록 준비하고 있지만, 여전히 많은 조직이 발표와 스크립트 워크숍으로 교육하고 있다. 리더가 갈등과 불확실성을 헤쳐 나갈 수 있도록 하려면, 그들에게 리더십을 가르치는 대신 실습할 기회를 제공해야 한다.",
-      "summary_full": "조직들은 디지털 기술과 게임에 익숙한 세대가 복잡한 세상을 이끌도록 준비하고 있다. 그러나 많은 조직이 여전히 발표와 스크립트 워크숍을 통해 관리자 교육을 진행하고 있다. 이는 비용이 많이 드는 실수이다. 갈등과 불확실성을 헤쳐 나갈 수 있는 리더를 원한다면, 그들에게 리더십을 가르치는 것을 중단하고 실습할 기회를 제공해야 한다.",
-      "keywords": [
-        "리더십",
-        "교육",
-        "실습"
-      ],
-      "source": "thenextweb.com",
-      "date": "11월 4일",
-      "publishedAt": "2026-11-04T23:43:03.000Z",
-      "url": "https://thenextweb.com/news/leadership-development-immersive-learning-practice",
-      "collectedAt": "2026-11-05"
-    },
-    {
-      "category": "trend",
-      "title": "블루 웨이브가 테크 브로들을 우주 데이터 센터로 몰아가다",
-      "summary": "민주당이 텍사스와 AI 인프라 중심지에서 큰 승리를 거두면서 데이터 센터 애호가들이 저지구 궤도에서 위안을 찾고 있다. 우주 데이터 센터에 대한 관심이 급증하고 있다.",
-      "summary_full": "민주당이 텍사스와 AI 인프라 중심지에서 큰 승리를 거두었다. 이로 인해 데이터 센터 애호가들은 저지구 궤도에서 위안을 찾고 있다. 우주 데이터 센터에 대한 관심이 증가하면서, 테크 업계의 변화가 예상된다. 이는 AI와 데이터 처리의 미래에 중요한 영향을 미칠 수 있다.",
-      "keywords": [
-        "데이터 센터",
-        "우주",
-        "AI 인프라"
-      ],
-      "source": "wired.com",
-      "date": "11월 4일",
-      "publishedAt": "2026-11-04T23:13:14.000Z",
-      "url": "https://www.wired.com/story/the-blue-wave-has-tech-bros-scrambling-for-data-centers-in-space/",
-      "collectedAt": "2026-11-05"
-    },
-    {
-      "category": "industry",
-      "title": "혼란의 시대, 차분함과 확신이 승리하다",
-      "summary": "AI가 산업에 미치는 영향에 대한 불안감 속에서도 차분함이 중요하다. 미래를 두려워하기보다는 함께 만들어가는 선택이 필요하다.",
-      "summary_full": "현재 AI의 영향에 대한 공포가 만연하지만, 차분함은 선택의 문제이다. 실제로 알고 있는 것을 아는 차분함은 이 순간에 가장 귀중한 자산이 된다. 50세가 된 저자는 인생의 전환점을 맞이하며 많은 사람들과 같은 고민을 하게 되었다. 이러한 상황에서 긍정적인 태도를 유지하는 것이 중요하다.",
-      "keywords": [
-        "AI",
-        "차분함",
-        "미래"
-      ],
-      "source": "uxdesign.cc",
-      "date": "11월 4일",
-      "publishedAt": "2026-11-04T22:13:21.000Z",
-      "url": "https://uxdesign.cc/in-a-world-of-panic-calm-and-certainty-win-525c17dd927f?source=rss----138adf9c44c---4",
-      "collectedAt": "2026-11-05"
-    },
-    {
-      "category": "ai",
-      "title": "다르마 필드 추출기: 모든 문서 입력, JSON 형식의 구조화된 필드 출력",
-      "summary": "다르마 필드 추출기는 다양한 문서에서 정보를 추출하여 JSON 형식으로 구조화된 필드를 제공합니다. 이 기술은 문서 처리의 효율성을 높이고 데이터 활용도를 향상시킵니다.",
-      "summary_full": "다르마 필드 추출기는 사용자가 다양한 형식의 문서를 입력하면, 이를 분석하여 구조화된 데이터를 JSON 형식으로 출력하는 혁신적인 도구입니다. 이 시스템은 비즈니스 및 연구 분야에서 문서 처리의 효율성을 크게 향상시킬 수 있습니다. 사용자는 복잡한 문서에서 필요한 정보를 쉽게 추출하고, 이를 데이터베이스나 다른 애플리케이션에 통합할 수 있습니다. 결과적으로, 이 기술은 데이터 활용도를 높이고, 정보 관리의 편리함을 제공합니다.",
-      "keywords": [
-        "다르마",
-        "문서 추출기",
-        "JSON 형식"
-      ],
-      "source": "HuggingFace Blog",
-      "date": "11월 4일",
-      "publishedAt": "2026-11-04T17:50:10.000Z",
-      "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-      "collectedAt": "2026-11-05"
-    },
-    {
-      "category": "frontend",
-      "title": "스매싱 AI 컨퍼런스",
-      "summary": "AI 2027 컨퍼런스는 디자이너와 엔지니어를 위한 온라인 행사로, 현재 AI의 위치와 2027년의 전망을 다룹니다. 팀들이 성공적으로 AI를 활용하는 사례도 소개됩니다.",
-      "summary_full": "AI 2027 컨퍼런스는 디자이너와 엔지니어를 위한 라이브 온라인 행사입니다. 이 행사에서는 현재 AI의 현황과 2027년에 기대되는 변화에 대해 논의합니다. 또한, 성공적으로 AI를 적용하고 있는 팀들의 사례도 공유됩니다. 스매싱 AI 컨퍼런스는 CSS-Tricks에 의해 사랑을 담아 손으로 작성되고 게시되었습니다.",
-      "keywords": [
-        "AI",
-        "디자인",
-        "기술"
-      ],
-      "source": "css-tricks.com",
-      "date": "11월 4일",
-      "publishedAt": "2026-11-04T15:02:51.000Z",
-      "url": "https://css-tricks.com/smashing-ai-conference/",
-      "collectedAt": "2026-11-05"
-    },
-    {
-      "category": "ai",
-      "title": "OpenAI, 피에르 컴퓨터 회사 인수",
-      "summary": "OpenAI가 피에르 컴퓨터 회사를 인수하여 Codex의 도구를 확장합니다. 이를 통해 코드 작성, 이해 및 검토 기능이 향상될 것입니다.",
-      "summary_full": "OpenAI는 피에르 컴퓨터 회사를 인수하여 Codex의 기능을 강화할 계획입니다. 이 인수는 코드 작성, 이해 및 검토를 위한 도구를 확장하는 데 기여할 것입니다. Codex는 개발자들에게 더 나은 지원을 제공할 수 있는 기회를 마련할 것으로 기대됩니다. 이러한 변화는 소프트웨어 개발의 효율성을 높이는 데 중요한 역할을 할 것입니다.",
-      "keywords": [
-        "OpenAI",
-        "피에르 컴퓨터",
-        "Codex"
-      ],
-      "source": "OpenAI News",
-      "date": "11월 4일",
-      "publishedAt": "2026-11-04T14:30:00.000Z",
-      "url": "https://openai.com/index/openai-to-acquire-pierre",
-      "collectedAt": "2026-11-05"
-    },
-    {
-      "category": "ai",
-      "title": "클로드와 함께하는 볼트 입자 연구",
-      "summary": "이번 연구에서는 원핵세포에서 발견된 볼트 입자의 3D 구조를 최초로 밝혀냈습니다. 클로드가 연구의 각 단계에서 어떻게 기여했는지를 설명합니다.",
-      "summary_full": "앤트로픽의 생물학 연구실에서 원핵세포에서 발견된 볼트 입자의 첫 3D 구조를 조사했습니다. 이 연구는 클로드의 도움을 받아 진행되었습니다. 연구 과정에서 클로드가 어떻게 기여했는지를 상세히 설명합니다. 볼트 입자는 생물학적 연구에서 중요한 역할을 할 수 있습니다.",
-      "keywords": [
-        "볼트 입자",
-        "원핵세포",
-        "클로드"
-      ],
-      "source": "Anthropic Research",
-      "date": "11월 4일",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
-      "collectedAt": "2026-11-05"
-    },
-    {
-      "category": "ai",
-      "title": "구글 안티그래비티를 활용한 에이전틱 화학정보학",
-      "summary": "구글 안티그래비티와 화학정보학 기술이 약물 발견 작업을 가속화하는 방법을 배울 수 있습니다. 이 기술은 화합물을 검색하고 새로운 경직된 매크로사이클을 제안합니다.",
-      "summary_full": "구글 안티그래비티와 화학정보학 기술이 약물 발견의 효율성을 높이는 데 기여합니다. 이 과정에서 다양한 화합물을 검색하고 분석할 수 있습니다. 또한, 혁신적인 경직된 매크로사이클을 제안하여 연구의 폭을 넓힙니다. 이러한 기술들은 약물 개발의 미래를 변화시킬 잠재력을 가지고 있습니다.",
-      "keywords": [
-        "구글 안티그래비티",
-        "화학정보학",
-        "약물 발견"
-      ],
-      "source": "Google DeepMind Blog",
-      "date": "11월 3일",
-      "publishedAt": "2026-11-03T17:01:49.000Z",
-      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-      "collectedAt": "2026-11-05"
-    },
-    {
-      "category": "design",
-      "title": "현대 CSS가 프론트엔드를 더 복잡하게 만들 수 있다",
-      "summary": "CSS로 JavaScript를 대체하는 과정에서 코드베이스가 개선된 듯한 기분을 느낄 수 있다. 그러나 이러한 변화가 오히려 복잡성을 증가시킬 수 있다.",
-      "summary_full": "CSS를 사용하여 JavaScript의 많은 부분을 대체하는 것은 코드의 간결성을 가져올 수 있지만, 이로 인해 예상치 못한 복잡성이 발생할 수 있다. 예를 들어, :has(img) 규칙은 의도한 것보다 더 많은 요소에 적용될 수 있어, 선택자가 예상과 다르게 작동할 수 있다. 이러한 상황은 코드 변경 후에도 여전히 주의가 필요함을 시사한다. 따라서 현대 CSS의 사용은 신중해야 한다.",
-      "keywords": [
-        "CSS",
-        "프론트엔드",
-        "복잡성"
-      ],
-      "source": "smashingmagazine.com",
-      "date": "11월 3일",
-      "publishedAt": "2026-11-03T10:00:00.000Z",
-      "url": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
-      "collectedAt": "2026-11-05"
-    },
-    {
       "category": "ai",
       "title": "앤트로픽, 내부 AI 사용 비용이 직원 보수 초과",
       "summary": "앤트로픽이 내부 AI 사용 비용을 고객 요금으로 환산한 결과, 직원 보수를 초과하는 것으로 나타났다. 이는 AI 기술의 상용화가 기업 운영에 미치는 영향을 보여준다.",
@@ -4942,22 +4832,6 @@
       "publishedAt": "2026-11-02T19:39:21.000Z",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SbU1ZdktfRS1yejAySzFRU0ZpU0E4NjVSOFNZMjZGa011SnJicDk3UkZHXzB1QjUxTmR1RGE4aldLMHZnWG04bDBVYw?oc=5",
       "collectedAt": "2026-11-06"
-    },
-    {
-      "category": "ai",
-      "title": "르 총크: 코더를 위해 제작되고 방어자에게 신뢰받다.",
-      "summary": "Mistral Large 4(르 총크)의 가중치가 공개되었습니다. 유럽에서 훈련된 1T 파라미터 멀티모달 모델로, 코딩에 최적화된 최고의 오픈 가중치 모델입니다.",
-      "summary_full": "Mistral Large 4(르 총크)의 가중치가 공개되었습니다. 이 모델은 1T 파라미터를 가진 멀티모달 모델로, 코딩 작업에 최적화되어 있습니다. 유럽에서 훈련된 이 모델은 오픈 가중치 모델 중에서 가장 뛰어난 성능을 자랑합니다. 개발자와 방어자 모두에게 신뢰받는 솔루션으로 자리잡고 있습니다.",
-      "keywords": [
-        "Mistral Large 4",
-        "코딩",
-        "멀티모달 모델"
-      ],
-      "source": "Mistral AI",
-      "date": "10월 29일",
-      "publishedAt": "2026-10-29T12:00:07.000Z",
-      "url": "https://mistral.ai/news/mistral-large-4-oss",
-      "collectedAt": "2026-11-05"
     },
     {
       "category": "ai",
@@ -5026,8 +4900,8 @@
     {
       "category": "design",
       "title": "디자이너들이 주목하는 새로운 UX/UI 트렌드",
-      "summary": "최근 UX/UI 디자인에서 새로운 트렌드가 부각되고 있다. 디자이너들은 이러한 변화에 주목하며 혁신적인 접근 방식을 모색하고 있다.",
-      "summary_full": "최근 UX/UI 디자인 분야에서 새로운 트렌드가 주목받고 있다. 디자이너들은 사용자 경험을 향상시키기 위해 다양한 혁신적인 접근 방식을 탐구하고 있다. 이러한 트렌드는 기술 발전과 사용자 요구의 변화에 따라 진화하고 있다. 디자이너들은 이러한 트렌드를 반영하여 더 나은 디자인 솔루션을 제공하고자 한다.",
+      "summary": "최근 UX/UI 디자인에서 주목할 만한 새로운 트렌드가 등장하고 있다. 이러한 변화는 사용자 경험을 향상시키기 위한 다양한 접근 방식을 포함한다.",
+      "summary_full": "디자이너들이 주목하는 새로운 UX/UI 트렌드는 사용자 경험을 개선하기 위한 혁신적인 접근 방식을 제시한다. 이 트렌드는 시각적 요소와 인터랙션 디자인의 조화를 통해 사용자와의 소통을 강화한다. 또한, 최신 기술을 활용하여 개인화된 경험을 제공하는 방향으로 발전하고 있다. 이러한 변화는 디자인 산업 전반에 걸쳐 큰 영향을 미치고 있다.",
       "keywords": [
         "UX/UI",
         "디자인 트렌드",
@@ -5037,23 +4911,23 @@
       "date": "8월 3일",
       "publishedAt": "2026-08-03T07:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Cb2Y4dXVSZWNmYUwzMVNpWjZEY2hPWUJoc2NxZkhfNGRPU2VUbFhJNkc0OXBocmNlcXZ2bEIyQnZhNFZ3Z3JCUzN6WDFRbzB2bmc?oc=5",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
     },
     {
       "category": "design",
       "title": "죽은 언어를 위한 디자인",
-      "summary": "모든 언어 앱은 라틴어를 위한 교육 방법에서 유래되었다. 이러한 배경을 이해하는 것이 앱 자체에서 배우는 것보다 더 유용한 디자인 교훈이 된다.",
-      "summary_full": "1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이 시험을 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경이 현재의 언어 학습 앱 디자인에 영향을 미쳤다. 따라서 언어 앱의 설계 원리를 이해하는 것이 중요하다.",
+      "summary": "모든 언어 앱은 라틴어를 위해 만들어진 교수법을 계승했다. 이러한 배경을 이해하는 것이 앱 자체가 가르치는 것보다 더 유용한 디자인 교훈이다.",
+      "summary_full": "1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이 시험을 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 시스템은 이후 언어 학습 앱의 디자인에 영향을 미쳤다. 따라서 언어 학습 방법의 기원을 이해하는 것이 중요하다.",
       "keywords": [
         "언어 앱",
         "라틴어",
-        "교육 방법"
+        "교수법"
       ],
       "source": "alistapart.com",
       "date": "6월 30일",
       "publishedAt": "2026-06-30T16:22:27.000Z",
       "url": "https://alistapart.com/article/designed-for-a-dead-language/",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-06"
     }
   ]
 }
