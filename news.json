@@ -1,56 +1,150 @@
 {
-  "updated": "2026년 12월 6일 AM 05:53",
-  "count": 307,
+  "updated": "2026년 12월 7일 AM 06:19",
+  "count": 301,
   "articles": [
     {
       "category": "industry",
-      "title": "Figma 대신 LOOM으로 디자인하기",
-      "summary": "LOOM을 활용하여 팀원들과 같은 맥락에서 디자인하는 방법을 소개한다. LOOM은 협업을 위한 효과적인 디자인 도구로, 기존의 디자인 방식과 차별화된다.",
-      "summary_full": "이 글에서는 Figma 대신 LOOM을 사용하여 디자인하는 과정을 설명한다. LOOM은 팀원들이 같은 맥락에서 디자인할 수 있도록 돕는 도구이다. 기존의 디자인 방식과는 다른 접근 방식을 제공하며, 협업을 더욱 원활하게 만든다. LOOM의 특징과 장점을 통해 효율적인 디자인 작업을 할 수 있는 방법을 제시한다.",
+      "title": "LOOM으로 디자인하기",
+      "summary": "Figma 대신 LOOM을 활용한 디자인 방법을 소개한다. LOOM을 통해 팀원들이 같은 맥락으로 디자인할 수 있는 기반을 마련한다.",
+      "summary_full": "이 글에서는 Figma 대신 LOOM을 사용하여 디자인하는 방법을 다룬다. LOOM은 팀원들이 동일한 이해를 바탕으로 디자인할 수 있도록 돕는 도구이다. 이를 통해 더 나은 협업과 창의적인 결과물을 기대할 수 있다. LOOM의 제작 과정을 통해 디자인의 새로운 가능성을 탐구한다.",
       "keywords": [
         "LOOM",
         "디자인",
         "협업"
       ],
       "source": "오늘의집 Culture",
-      "date": "12월 6일",
-      "publishedAt": "2026-12-06T05:52:19.350Z",
+      "date": "12월 7일",
+      "publishedAt": "2026-12-07T06:17:50.625Z",
       "url": "https://www.bucketplace.com/post/2026-12-02-%EC%9E%98-%EB%A7%8C%EB%93%A0-%ED%99%94%EB%A9%B4-%EB%A7%90%EA%B3%A0-%EC%9A%B0%EB%A6%AC-%ED%99%94%EB%A9%B4-figma-%EB%A7%90%EA%B3%A0-loom%EC%9C%BC%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EA%B8%B0/",
-      "collectedAt": "2026-12-06"
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "design",
       "title": "데일리 프롬프트 전체",
-      "summary": "데일리 프롬프트는 매일 새로운 아이디어를 제공하는 도구입니다. 이를 통해 창의력을 자극하고 글쓰기 연습을 할 수 있습니다.",
-      "summary_full": "데일리 프롬프트는 사용자에게 매일 새로운 주제를 제시하여 창의적인 글쓰기를 유도합니다. 이 도구는 다양한 주제를 통해 글쓰기 능력을 향상시키고, 작가의 블록을 극복하는 데 도움을 줍니다. 사용자는 각 프롬프트를 바탕으로 자신의 생각을 정리하고 표현할 수 있습니다. 결과적으로, 데일리 프롬프트는 지속적인 글쓰기 습관을 기르는 데 유용한 자원입니다.",
+      "summary": "데일리 프롬프트의 모든 내용을 포함한 자료입니다. 다양한 주제와 아이디어를 제공하여 창의성을 자극합니다.",
+      "summary_full": "데일리 프롬프트는 매일 새로운 아이디어를 제공하여 글쓰기와 창작 활동을 촉진합니다. 이 자료는 다양한 주제와 형식을 포함하여 사용자들이 쉽게 접근할 수 있도록 구성되어 있습니다. 창작의 영감을 주고, 일상적인 사고에서 벗어나 새로운 관점을 제시합니다. 이를 통해 사용자들은 자신의 창의력을 한층 더 발전시킬 수 있습니다.",
       "keywords": [
         "프롬프트",
-        "창의력",
-        "글쓰기"
+        "창작",
+        "아이디어"
       ],
       "source": "Secondbrush Blog",
-      "date": "12월 6일",
-      "publishedAt": "2026-12-06T05:52:14.853Z",
+      "date": "12월 7일",
+      "publishedAt": "2026-12-07T06:17:46.242Z",
       "url": "https://blog.secondbrush.co.kr/tag/daily-prompt/",
-      "collectedAt": "2026-12-06"
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "design",
       "title": "일라이 릴리, 칼리트릭스 인수 합의",
-      "summary": "일라이 릴리가 CALR 변이 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이 인수는 혈액암 치료 분야에서의 경쟁력을 강화하기 위한 전략으로 보인다.",
-      "summary_full": "일라이 릴리가 CALR 변이 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이번 인수는 혈액암 치료에 대한 혁신적인 접근을 목표로 하고 있다. 칼리트릭스는 CALR 변이를 타겟으로 하는 치료제를 개발 중이다. 이로 인해 일라이 릴리는 혈액암 치료 시장에서의 입지를 더욱 확고히 할 것으로 기대된다.",
+      "summary": "일라이 릴리가 CALR 변이 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이번 인수는 혈액암 치료에 대한 연구와 개발을 강화하기 위한 전략으로 보인다.",
+      "summary_full": "일라이 릴리가 CALR 변이 혈액암 스타트업 칼리트릭스를 최대 15억 달러에 인수하기로 합의했다. 이 인수는 혈액암 치료에 대한 혁신적인 접근 방식을 모색하는 일환으로 해석된다. 칼리트릭스는 CALR 변이를 타겟으로 하는 치료제를 개발하고 있으며, 이를 통해 새로운 치료 옵션을 제공할 계획이다. 이번 거래는 일라이 릴리의 혈액암 치료 포트폴리오를 확장하는 데 중요한 역할을 할 것으로 기대된다.",
       "keywords": [
         "일라이 릴리",
         "칼리트릭스",
-        "혈액암",
-        "CALR 변이",
-        "인수 합의"
+        "혈액암"
       ],
       "source": "TMSS 매거진",
-      "date": "12월 6일",
-      "publishedAt": "2026-12-06T05:52:09.678Z",
+      "date": "12월 7일",
+      "publishedAt": "2026-12-07T06:17:40.263Z",
       "url": "https://tmssmag.com/article/lilly-calytrix-bio-acquisition-mcalr-15-billion",
-      "collectedAt": "2026-12-06"
+      "collectedAt": "2026-12-07"
+    },
+    {
+      "category": "frontend",
+      "title": "음식 배달 앱 개발: 성공적인 온라인 음식 주문 비즈니스를 위한 필수 기능과 전략",
+      "summary": "음식 배달 산업은 사람들이 식사를 주문하고 레스토랑과 상호작용하는 방식을 변화시켰다. 스마트폰과 디지털 플랫폼의 사용 증가로 고객들은 편리한 음식 주문과 빠른 배달을 기대하고 있다.",
+      "summary_full": "음식 배달 산업은 사람들이 식사를 주문하고 레스토랑과 상호작용하는 방식을 변화시켰다. 스마트폰과 디지털 플랫폼의 사용 증가로 고객들은 편리한 음식 주문, 빠른 배달, 안전한 결제 및 실시간 주문 업데이트를 기대하고 있다. 이러한 수요 증가는 레스토랑, 음식 배달 스타트업 및 기업가들에게 새로운 기회를 창출하고 있다. 성공적인 온라인 음식 주문 비즈니스를 구축하기 위해서는 필수 기능과 전략이 필요하다.",
+      "keywords": [
+        "음식 배달",
+        "앱 개발",
+        "온라인 주문"
+      ],
+      "source": "dev.to",
+      "date": "12월 7일",
+      "publishedAt": "2026-12-07T06:12:46.000Z",
+      "url": "https://dev.to/jayant_chhipa_d9f2b3e4c21/food-delivery-app-development-essential-features-and-strategies-to-build-a-successful-online-food-5epl",
+      "collectedAt": "2026-12-07"
+    },
+    {
+      "category": "trend",
+      "title": "두바이에서 조경 회사를 선택하는 방법: 빌라 소유자를 위한 실용 가이드",
+      "summary": "두바이 빌라 소유자가 조경업체를 고용하기 전에 고려해야 할 사항을 안내한다. 잘 설계된 정원은 빌라의 가치를 높이고 외부 생활 공간을 추가한다.",
+      "summary_full": "두바이에서 조경업체를 선택할 때 주의해야 할 요소들을 설명한다. 잘 디자인된 정원은 빌라의 가치를 높이고 주변 환경을 시원하게 만든다. 하지만 잘못된 계약자를 선택하면 식물이 죽거나 관개 시스템이 누수되는 문제를 겪을 수 있다. 따라서 신중한 선택이 필요하다.",
+      "keywords": [
+        "두바이",
+        "조경",
+        "빌라 소유자"
+      ],
+      "source": "dev.to",
+      "date": "12월 7일",
+      "publishedAt": "2026-12-07T06:03:22.000Z",
+      "url": "https://dev.to/harperwells27/how-to-choose-a-landscape-company-in-dubai-a-practical-guide-for-villa-owners-10pk",
+      "collectedAt": "2026-12-07"
+    },
+    {
+      "category": "industry",
+      "title": "마이크로소프트 UAE의 암르 카멜: AI는 전체 조직에서 운영되어야 한다",
+      "summary": "마이크로소프트는 UAE 기업들이 AI를 개별 프로젝트가 아닌 전체 조직에 걸쳐 운영할 것을 권장하고 있다. 암르 카멜은 GITEX GLOBAL 2026을 앞두고 TNW의 질문에 이메일로 답변했다.",
+      "summary_full": "마이크로소프트 UAE의 관리 이사 암르 카멜은 AI가 기업의 모든 부서에서 활용되어야 한다고 강조했다. 그는 은행이 고객 서비스를 AI 에이전트를 중심으로 재구성할 수 있고, 에너지 회사는 생산 전반에 AI를 적용할 수 있다고 말했다. 스타트업 또한 AI를 통해 혁신할 수 있는 기회를 가질 수 있다고 덧붙였다. 이러한 접근은 기업의 경쟁력을 높이는 데 기여할 것이다.",
+      "keywords": [
+        "AI",
+        "마이크로소프트",
+        "UAE 기업"
+      ],
+      "source": "thenextweb.com",
+      "date": "12월 7일",
+      "publishedAt": "2026-12-07T04:00:01.000Z",
+      "url": "https://thenextweb.com/news/microsoft-uae-amr-kamel-interview-gitex-2026",
+      "collectedAt": "2026-12-07"
+    },
+    {
+      "category": "industry",
+      "title": "KISA, 중소기업 AI 보안 서비스 지원",
+      "summary": "KISA는 내년에 중소기업에 AI 기반 보안 서비스를 지원할 예정이다. 업종별 수요를 반영하여 클라우드 기반의 보안 기능을 제공한다.",
+      "summary_full": "한국인터넷진흥원(KISA)은 내년 중소기업에 인공지능(AI) 기반 보안 서비스 도입을 지원한다. 기업이 필요한 보안 기능을 클라우드로 이용하고 전문 보안기업의 운영 지원을 받는 방식이다. 업종별로 대기업과 협력사가 요구하는 보안 기능을 파악해 서비스에 반영할 계획이다. 국내 클라우드 기업의 서비스와 보안기업의 솔루션에 국내에서 개발한 보안 특화 AI 모델을 결합할 예정이다.",
+      "keywords": [
+        "KISA",
+        "AI 보안 서비스",
+        "중소기업 지원"
+      ],
+      "source": "바이라인네트워크",
+      "date": "12월 7일",
+      "publishedAt": "2026-12-07T00:52:36.000Z",
+      "url": "https://byline.network/2026/12/7-522/",
+      "collectedAt": "2026-12-07"
+    },
+    {
+      "category": "industry",
+      "title": "데이지를 따기 위한 지게차",
+      "summary": "AI 기능이 작은 도구들을 대체하고 있다. 소프트웨어는 작업을 방해하지 않고 효율적으로 일을 처리하도록 돕는다.",
+      "summary_full": "AI 기능이 작은 도구들을 대체하고 있으며, 소프트웨어는 작업을 방해하지 않고 효율적으로 일을 처리하도록 돕는다. 내가 좋아하는 소프트웨어는 빠르게 열리고, 하루하루 변하지 않으며, 사용자가 잊어버릴 정도로 자연스럽게 작동한다. 이러한 소프트웨어를 찾는 것이 점점 더 어려워지고 있다. 결국, 가장 좋은 소프트웨어는 사용자에게 인식되지 않는 것이다.",
+      "keywords": [
+        "AI 기능",
+        "소프트웨어",
+        "작업 효율성"
+      ],
+      "source": "uxdesign.cc",
+      "date": "12월 6일",
+      "publishedAt": "2026-12-06T16:00:54.000Z",
+      "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
+      "collectedAt": "2026-12-07"
+    },
+    {
+      "category": "trend",
+      "title": "타이달, AI 음악 슬롭으로부터 안전한 공간 구축",
+      "summary": "타이달은 2,900만 곡의 AI 생성 음악을 플랫폼에서 삭제하고 향후 업로드를 금지할 예정이다. 이는 아티스트와 청취자들을 달래기 위한 노력의 일환이다.",
+      "summary_full": "타이달은 2,900만 곡의 AI 생성 음악을 플랫폼에서 삭제할 계획이다. 이로 인해 향후 AI 음악의 업로드도 금지된다. 이러한 조치는 아티스트와 청취자들의 우려를 해소하기 위한 노력으로 보인다. 타이달은 음악의 품질을 유지하고자 하는 의지를 드러내고 있다.",
+      "keywords": [
+        "타이달",
+        "AI 음악",
+        "음악 플랫폼"
+      ],
+      "source": "wired.com",
+      "date": "12월 6일",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "frontend",
@@ -119,18 +213,20 @@
     {
       "category": "ai",
       "title": "OpenAI와 Anthropic의 암호학 발전에 대한 공동 성명",
-      "summary": "OpenAI와 Anthropic은 온라인에서 사용되는 일부 암호의 취약점을 보고했습니다. 이들은 NIST의 양자 컴퓨터 이후 표준의 빠른 채택을 지지합니다.",
-      "summary_full": "OpenAI와 Anthropic은 최근 온라인에서 사용되는 일부 암호 시스템의 취약점을 발견했다고 발표했습니다. 이들은 이러한 취약점이 NIST의 양자 컴퓨터 이후 표준에는 영향을 미치지 않는다고 강조했습니다. 따라서 두 회사는 이러한 표준의 빠른 채택을 촉구하고 있습니다. 이는 보안 강화를 위한 중요한 단계로 여겨집니다.",
+      "summary": "OpenAI와 Anthropic은 온라인에서 사용되는 일부 암호의 취약점을 보고하고, NIST의 포스트 양자 표준의 빠른 채택을 지지한다.",
+      "summary_full": "OpenAI와 Anthropic은 최근 온라인에서 사용되는 암호 기술의 몇 가지 취약점을 발견했다고 발표했다. 이들은 이러한 취약점이 NIST의 포스트 양자 표준에는 영향을 미치지 않는다고 강조했다. 따라서 두 회사는 이러한 표준의 빠른 채택을 촉구하고 있다. 이는 향후 보안성을 강화하는 데 중요한 역할을 할 것으로 기대된다.",
       "keywords": [
+        "OpenAI",
+        "Anthropic",
         "암호학",
-        "양자 컴퓨터",
-        "NIST"
+        "NIST",
+        "포스트 양자"
       ],
       "source": "OpenAI News",
       "date": "12월 5일",
       "publishedAt": "2026-12-05T09:00:00.000Z",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "collectedAt": "2026-12-06"
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "trend",
@@ -199,18 +295,18 @@
     {
       "category": "ai",
       "title": "Anthropic, Claude Enterprise에 저장 전 파일 검사 기능 추가",
-      "summary": "Anthropic이 Claude Enterprise에 파일 저장 전에 검사하는 기능을 추가했다. 이 기능은 사용자 데이터의 안전성을 높이는 데 기여할 것으로 기대된다.",
-      "summary_full": "Anthropic이 자사의 AI 모델인 Claude Enterprise에 새로운 기능을 도입했다. 이 기능은 사용자가 파일을 저장하기 전에 해당 파일을 검사하여 보안성을 강화하는 역할을 한다. 이를 통해 사용자 데이터의 안전성을 높이고, 잠재적인 위험 요소를 사전에 차단할 수 있다. 이러한 변화는 AI 기술의 발전과 함께 데이터 보호의 중요성이 커지고 있는 상황에서 더욱 의미가 있다.",
+      "summary": "Anthropic이 Claude Enterprise에 새로운 파일 검사 기능을 도입했다. 이 기능은 사용자가 파일을 저장하기 전에 검사를 수행하여 보안을 강화한다.",
+      "summary_full": "Anthropic이 Claude Enterprise에 저장 전 파일 검사 기능을 추가했다. 이 기능은 사용자가 파일을 저장하기 전에 잠재적인 위험 요소를 검사하여 보안을 강화하는 역할을 한다. 이를 통해 사용자들은 더욱 안전하게 파일을 관리할 수 있게 된다. 새로운 기능은 기업 고객들에게 특히 유용할 것으로 기대된다.",
       "keywords": [
         "Anthropic",
         "Claude Enterprise",
-        "파일 검사 기능"
+        "파일 검사"
       ],
       "source": "Google News Anthropic",
       "date": "12월 4일",
       "publishedAt": "2026-12-04T20:05:03.000Z",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTmJVcFY1LU9hdVktc1QyT2RHVlREaGVKUHVqMDZlbzlfN0JzM0pLem1HLXVOa2NFM2pmWDItTUhpRDZMSnVjR0w0U25xdWxmQjJyVDlma3Q2YXdJRzFwU0R6ZjlyQm9zUTNvVzI5QXprSDRXVm5XWlY4MmpnZm16X2ZYZ1NSSHFURldJZA?oc=5",
-      "collectedAt": "2026-12-06"
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "ai",
@@ -246,25 +342,25 @@
     },
     {
       "category": "ai",
-      "title": "에지 컴퓨팅을 위한 선도적인 물리 AI 모델, Ash",
-      "summary": "Ash는 에지 컴퓨팅 환경을 위해 설계된 물리 AI 모델입니다. 이 모델은 효율적인 데이터 처리를 통해 다양한 응용 분야에서 활용될 수 있습니다.",
-      "summary_full": "Ash는 에지 컴퓨팅을 위해 최적화된 물리 AI 모델로, 실시간 데이터 처리와 분석을 지원합니다. 이 모델은 다양한 산업에서의 적용 가능성을 염두에 두고 개발되었습니다. Ash는 높은 성능과 낮은 지연 시간으로 주목받고 있으며, IoT 기기와의 통합이 용이합니다. 이를 통해 사용자에게 더 나은 경험을 제공할 수 있습니다.",
+      "title": "엣지를 위한 선도적인 물리적 AI 모델, Ash",
+      "summary": "Ash는 엣지 컴퓨팅을 위해 설계된 물리적 AI 모델입니다. 이 모델은 높은 성능과 효율성을 제공하여 다양한 응용 분야에 활용될 수 있습니다.",
+      "summary_full": "Ash는 최신 기술을 활용하여 엣지 환경에서 최적의 성능을 발휘하는 물리적 AI 모델입니다. 이 모델은 데이터 처리 속도를 향상시키고, 실시간 분석을 가능하게 합니다. 또한, 다양한 산업 분야에서의 적용 가능성을 보여줍니다. Ash는 AI 기술의 발전을 이끄는 중요한 요소로 자리잡고 있습니다.",
       "keywords": [
-        "물리 AI",
-        "에지 컴퓨팅",
-        "실시간 데이터 처리"
+        "물리적 AI",
+        "엣지 컴퓨팅",
+        "실시간 분석"
       ],
       "source": "HuggingFace Blog",
       "date": "12월 4일",
       "publishedAt": "2026-12-04T15:30:06.000Z",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "collectedAt": "2026-12-06"
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "frontend",
-      "title": "텍스트 오버플로우의 문자열: 잘린 텍스트의 승리!",
-      "summary": "text-overflow: ellipsis는 줄 끝에 생략 부호를 추가하여 텍스트가 잘리는 방식을 설명한다.",
-      "summary_full": "text-overflow: ellipsis는 줄 상자 끝에 생략 부호(…)를 추가하여, 해당 공간을 차지하는 만큼의 문자를 대체한다. 이 기술은 CSS-Tricks에서 사랑을 담아 손으로 작성되고 발표되었다. 이 뉴스레터를 구독하는 것도 추천한다.",
+      "title": "텍스트 오버플로우에서의 문자열: 잘린 텍스트의 승리!",
+      "summary": "text-overflow: ellipsis는 줄 끝에 생략 부호(…)를 추가하여 텍스트를 잘라냅니다. 이 기술은 CSS-Tricks에서 처음 소개되었습니다.",
+      "summary_full": "text-overflow: <string>의 기능에 대해 설명합니다. 특히 text-overflow: ellipsis는 줄 박스 끝에 생략 부호(…)를 추가하여 텍스트를 잘라내는 방법입니다. 이 기사는 CSS-Tricks에서 처음 작성되고 발표되었습니다. 뉴스레터 구독도 추천합니다.",
       "keywords": [
         "텍스트 오버플로우",
         "CSS",
@@ -274,7 +370,7 @@
       "date": "12월 4일",
       "publishedAt": "2026-12-04T14:58:11.000Z",
       "url": "https://css-tricks.com/css-text-overflow-strings/",
-      "collectedAt": "2026-12-06"
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "frontend",
@@ -374,9 +470,9 @@
     },
     {
       "category": "frontend",
-      "title": "약관 이해를 돕기 위한 디자인 개선",
-      "summary": "토스뱅크 대출 화면 개선 프로젝트를 통해 사용자 이해를 높이고 전환율을 향상시켰다.",
-      "summary_full": "토스뱅크 대출 화면의 복잡한 금융 정보를 사용자에게 쉽게 전달하기 위해 디자인을 개선했다. 결과적으로 퍼널 단계가 늘어났음에도 전환율이 4.6%p 상승했다. 사용자의 이해를 돕기 위한 결정 과정과 시도, 포기한 요소들에 대해 이야기한다.",
+      "title": "약관 이해를 돕는 디자인 개선",
+      "summary": "토스뱅크 대출 화면 개선 프로젝트를 통해 사용자 이해를 높이고 전환율을 증가시킨 사례를 소개한다.",
+      "summary_full": "Visual Designer 한다정이 토스뱅크 대출 화면을 개선하여 복잡한 금융 정보를 사용자에게 쉽게 전달하고자 했다. 개선 결과, 퍼널 단계가 늘어났음에도 전환율이 4.6%p 상승하는 성과를 거두었다. 이 과정에서 사용자 경험과 지표를 동시에 고려한 결정과 시도를 공유한다.",
       "keywords": [
         "디자인",
         "사용자 경험",
@@ -386,13 +482,13 @@
       "date": "12월 4일",
       "publishedAt": "2026-12-04T06:52:00.000Z",
       "url": "https://toss.tech/article/terms",
-      "collectedAt": "2026-12-06"
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "figma",
-      "title": "Figma 에이전트에 50MB까지 MP4 비디오 첨부 가능",
-      "summary": "Figma 에이전트에서 최대 50MB의 MP4 비디오를 채팅에 첨부할 수 있게 되었습니다. 이 기능은 디자인을 만들거나 업데이트할 때 시각적 참고자료로 활용할 수 있습니다.",
-      "summary_full": "Figma 에이전트에서 이제 최대 50MB의 MP4 비디오를 채팅에 첨부할 수 있습니다. 비디오는 디자인 생성이나 업데이트 시 시각적 참고자료로 사용되거나 Figma Motion의 참조로 활용될 수 있습니다. 그러나 비디오 첨부는 Figma Design에만 제한되며, 오디오 지원은 아직 제공되지 않습니다. 원본 영상 편집이나 디자인 내 비디오 배치도 불가능합니다.",
+      "title": "Figma 에이전트에 최대 50MB의 MP4 비디오 첨부 가능",
+      "summary": "Figma 에이전트에서 최대 50MB의 MP4 비디오를 채팅에 첨부할 수 있습니다. 비디오는 디자인을 만들거나 업데이트하는 데 시각적 참고자료로 사용될 수 있습니다.",
+      "summary_full": "Figma 에이전트에서 이제 최대 50MB의 MP4 비디오를 채팅에 첨부할 수 있습니다. 이를 통해 디자인을 만들거나 업데이트하는 데 비디오를 시각적 참고자료로 활용할 수 있습니다. 그러나 비디오 첨부는 Figma Design에만 제한되며, 오디오는 지원되지 않습니다. 원본 영상을 편집하거나 디자인에 비디오를 배치하는 것은 불가능합니다.",
       "keywords": [
         "Figma",
         "MP4 비디오",
@@ -402,23 +498,23 @@
       "date": "12월 4일",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "url": "https://www.figma.com/release-notes/",
-      "collectedAt": "2026-12-06"
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "ai",
       "title": "모델 능력 측정으로 최전선 조율하기",
-      "summary": "Jared Kaplan은 Anthropic의 사전 훈련 손실 곡선을 공유하며 손실을 사용하여 최전선 AI의 속도를 조절하는 것의 장단점을 논의한다.",
-      "summary_full": "Jared Kaplan은 Anthropic의 사전 훈련 손실 곡선을 소개한다. 그는 손실을 사용하여 AI의 발전 속도를 조절하는 방법에 대해 설명한다. 이 과정에서 손실을 이용하는 것의 장점과 단점을 분석한다. 최전선 AI의 발전을 위해 어떤 접근이 필요한지를 탐구한다.",
+      "summary": "Jared Kaplan은 Anthropic의 사전 훈련 손실 곡선을 공유하며 손실을 사용하여 최전선 AI를 조율하는 것의 장단점을 평가한다.",
+      "summary_full": "Jared Kaplan은 Anthropic의 사전 훈련 손실 곡선을 통해 AI 모델의 성능을 측정하는 방법을 논의한다. 그는 손실을 기반으로 한 접근 방식의 이점과 단점을 분석한다. 이러한 분석은 AI 개발의 최전선에서의 조율에 중요한 통찰력을 제공한다. 최전선 AI의 발전을 위해 손실 곡선이 어떻게 활용될 수 있는지를 탐구한다.",
       "keywords": [
         "모델 능력",
         "사전 훈련",
-        "AI 발전"
+        "AI 조율"
       ],
       "source": "Anthropic Research",
       "date": "12월 4일",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "collectedAt": "2026-12-06"
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "ai",
@@ -567,18 +663,18 @@
     {
       "category": "ai",
       "title": "미스트랄 충돌 역학 소개",
-      "summary": "미스트랄 충돌 역학, 즉 크래시트랄은 밀리미터 단위의 정확도로 전체 차량의 충돌 궤적을 몇 초 안에 예측합니다.",
-      "summary_full": "미스트랄 충돌 역학, 또는 크래시트랄은 차량 충돌 시뮬레이션을 혁신적으로 변화시키는 기술입니다. 이 시스템은 충돌 궤적을 정확하게 예측하여 안전성을 높이는 데 기여합니다. 밀리미터 단위의 정밀도로 빠른 예측이 가능하여 실시간 데이터 분석에 적합합니다. 이는 자동차 산업에서 충돌 테스트 및 안전 설계에 중요한 역할을 할 것입니다.",
+      "summary": "미스트랄 충돌 역학, 또는 크래시트랄은 밀리미터 단위의 정확도로 전체 차량 충돌 궤적을 몇 초 안에 예측합니다.",
+      "summary_full": "미스트랄 충돌 역학은 차량 충돌 시뮬레이션을 혁신적으로 변화시키고 있습니다. 이 기술은 충돌 궤적을 빠르고 정확하게 예측하여 안전성을 높이는 데 기여합니다. 밀리미터 단위의 정밀도로 충돌 결과를 분석할 수 있어, 자동차 산업에서 큰 주목을 받고 있습니다. 이는 사고 예방 및 차량 설계 개선에 중요한 역할을 할 것입니다.",
       "keywords": [
-        "미스트랄",
         "충돌 역학",
-        "차량 안전"
+        "차량 시뮬레이션",
+        "안전 기술"
       ],
       "source": "Mistral AI",
       "date": "12월 3일",
       "publishedAt": "2026-12-03T12:00:09.000Z",
       "url": "https://mistral.ai/news/mistral-crash-dynamics",
-      "collectedAt": "2026-12-06"
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "ai",
@@ -807,18 +903,18 @@
     {
       "category": "ai",
       "title": "셀젬마: 세포 반응 예측으로 암 연구 가속화",
-      "summary": "셀젬마는 세포의 반응을 예측하여 암 연구를 가속화하는 도구이다. 이를 통해 연구자들은 보다 효과적인 치료법 개발에 기여할 수 있다.",
-      "summary_full": "셀젬마는 세포의 다양한 반응을 예측하는 기술로, 암 연구에 중요한 역할을 한다. 이 시스템은 세포의 반응을 분석하여 연구자들이 보다 정확한 데이터를 기반으로 연구를 진행할 수 있도록 돕는다. 이를 통해 암 치료법 개발이 더욱 신속하게 이루어질 수 있다. 셀젬마는 암 연구의 혁신적인 도구로 자리잡고 있다.",
+      "summary": "셀젬마는 세포의 반응을 예측하여 암 연구를 가속화하는 도구이다. 이 기술은 연구자들이 보다 효율적으로 치료법을 개발하는 데 도움을 줄 수 있다.",
+      "summary_full": "셀젬마는 세포의 반응을 예측하여 암 연구를 가속화하는 혁신적인 도구이다. 이 시스템은 다양한 세포 유형의 반응을 분석하여 연구자들에게 유용한 정보를 제공한다. 이를 통해 연구자들은 보다 효율적으로 치료법을 개발하고, 암 치료의 성공률을 높일 수 있다. 셀젬마는 암 연구 분야에서 중요한 발전을 이루는 데 기여할 것으로 기대된다.",
       "keywords": [
         "세포 반응",
         "암 연구",
-        "예측 기술"
+        "예측 모델"
       ],
       "source": "Google DeepMind Blog",
       "date": "12월 1일",
       "publishedAt": "2026-12-01T17:01:46.000Z",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "frontend",
@@ -935,8 +1031,8 @@
     {
       "category": "design",
       "title": "개인 크로스 브라우저 테스트 체크리스트 구축하기",
-      "summary": "브라우저에 따라 날짜 처리 방식이 달라져 발생하는 문제를 다룬다. 사용자가 잘못된 날짜를 입력했을 때의 다양한 결과를 설명한다.",
-      "summary_full": "브라우저에 따라 '10-03-2024'라는 문자열을 처리하는 방식이 달라 문제가 발생할 수 있다. Chrome, Edge, Firefox는 2024년 10월 3일로 인식하지만, Safari는 유효하지 않은 날짜로 처리한다. 이는 사용자가 잘못된 예약을 하게 만들고, 일부 브라우저에서는 폼 제출이 불가능하게 만든다. 이러한 문제를 피하기 위해 개인적인 크로스 브라우저 테스트 체크리스트를 만드는 것이 중요하다.",
+      "summary": "브라우저에 따라 날짜 처리 방식이 달라져 사용자에게 혼란을 줄 수 있다. 이 글에서는 이러한 문제를 피하기 위한 체크리스트를 제안한다.",
+      "summary_full": "브라우저마다 날짜 형식 처리 방식이 다르기 때문에, 사용자가 입력한 날짜가 잘못 해석될 수 있다. 예를 들어, '10-03-2024'를 입력했을 때 Chrome, Edge, Firefox는 2024년 3월 10일로 해석하지만, Safari는 Invalid Date로 처리한다. 이러한 문제는 예약 시스템에서 사용자에게 잘못된 정보를 제공할 수 있으며, 체크리스트를 통해 이러한 실수를 줄일 수 있다. 따라서 크로스 브라우저 테스트의 중요성이 강조된다.",
       "keywords": [
         "크로스 브라우저",
         "테스트 체크리스트",
@@ -946,7 +1042,7 @@
       "date": "12월 1일",
       "publishedAt": "2026-12-01T10:00:00.000Z",
       "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-      "collectedAt": "2026-12-06"
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "ai",
@@ -1952,8 +2048,8 @@
     {
       "category": "ai",
       "title": "사이오닉에이아이, LLM 게이트웨이 ‘OpenGateway’ 출시",
-      "summary": "사이오닉에이아이가 새로운 LLM 게이트웨이인 ‘OpenGateway’를 출시했다. 이 제품은 생성 속도를 최대 5배 향상시킬 수 있는 기능을 제공한다.",
-      "summary_full": "사이오닉에이아이가 LLM 게이트웨이 ‘OpenGateway’를 출시했다. 이 게이트웨이는 생성 속도를 최대 5배까지 증가시킬 수 있는 기술을 갖추고 있다. 이를 통해 다양한 AI 응용 프로그램에서 성능을 크게 개선할 수 있을 것으로 기대된다. 스타트업 엔에서 이 소식을 보도했다.",
+      "summary": "사이오닉에이아이가 새로운 LLM 게이트웨이인 ‘OpenGateway’를 출시했다. 이 제품은 생성 속도를 최대 5배 향상시킨다.",
+      "summary_full": "사이오닉에이아이가 최신 LLM 게이트웨이인 ‘OpenGateway’를 출시했다. 이 게이트웨이는 생성 속도를 최대 5배까지 증가시켜 사용자에게 더 빠른 서비스를 제공한다. 이를 통해 기업들은 AI 기반 솔루션을 더욱 효율적으로 활용할 수 있게 된다. 사이오닉에이아이는 이 기술을 통해 시장에서의 경쟁력을 강화할 계획이다.",
       "keywords": [
         "사이오닉에이아이",
         "OpenGateway",
@@ -1963,7 +2059,7 @@
       "date": "11월 24일",
       "publishedAt": "2026-11-24T03:31:04.000Z",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KdnVmdHdLNVQ4S0pEUkdjZUYydk9fbWJETWQ0R1lnYzdwY0pfSDJPVGZtUjNUb1huUVEtV1htUExTUk1adlU0bHVIQ0QzbG5BRkJobHlpbkFqNTZxeklnUGx0bm5NTlhF0gFsQVVfeXFMTXdNUkVoT1NPdnA1cUllaktzdG1GcHM4Z1hKMlNwTjlmU3IwNzFuX3RXMWFsMkw1SnRiaTNMWWxsWGN0SC0zZGlLY2xxaEZqR0ZJLXdCYTQ0a2pYZm1ZdjdiVTZMa0xOXzhsOUhr?oc=5",
-      "collectedAt": "2026-12-05"
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "industry",
@@ -4578,54 +4674,6 @@
       "collectedAt": "2026-11-09"
     },
     {
-      "category": "frontend",
-      "title": "드림호스트 데이터 유출, 두 달간 웹 파일 관리자에 방치",
-      "summary": "드림호스트의 데이터 유출이 두 달 동안 웹 파일 관리자에서 발견되지 않았다. 이 유출은 2026년 8월부터 10월 23일까지 발생했다.",
-      "summary_full": "드림호스트의 데이터 유출이 최근 확인되었다. 이 유출은 2026년 8월부터 10월 23일까지 약 두 달간 지속되었으며, 웹 기반 파일 관리자 도구의 취약점을 통해 발생했다. 발견 당시 공격자들은 FTP 자격 증명을 포함한 여러 데이터를 수집한 상태였다. 이 사건은 웹 파일 관리자의 보안 취약성을 드러내고 있다.",
-      "keywords": [
-        "드림호스트",
-        "데이터 유출",
-        "웹 파일 관리자"
-      ],
-      "source": "dev.to",
-      "date": "11월 6일",
-      "publishedAt": "2026-11-06T05:06:00.000Z",
-      "url": "https://dev.to/rbonweb/the-dreamhost-data-breach-sat-in-a-web-file-manager-for-two-months-before-anyone-noticed-2bp3",
-      "collectedAt": "2026-11-06"
-    },
-    {
-      "category": "trend",
-      "title": "캔바의 5가지 무료 대안",
-      "summary": "캔바는 사용하기 쉬운 디자인 도구로, 무료 플랜이 유용하다. 그러나 프로 플랜의 비용이 부담스러울 수 있어 무료 대안이 필요하다.",
-      "summary_full": "캔바는 많은 사람들이 가장 쉽게 사용할 수 있는 디자인 도구이며, 무료 플랜이 실제로 유용하다. 하지만 프로 플랜은 월 $18 또는 연 $144로, 몇 개의 그래픽을 디자인하는 사용자에게는 비용이 부담스러울 수 있다. 따라서 아래의 무료 대안들이 유용할 수 있다. 이 글에서는 캔바의 무료 대안으로 사용할 수 있는 5가지 도구를 소개한다.",
-      "keywords": [
-        "캔바",
-        "디자인 도구",
-        "무료 대안"
-      ],
-      "source": "dev.to",
-      "date": "11월 6일",
-      "publishedAt": "2026-11-06T04:56:31.000Z",
-      "url": "https://dev.to/usamafarooq/5-free-alternatives-to-canva-4am",
-      "collectedAt": "2026-11-06"
-    },
-    {
-      "category": "industry",
-      "title": "AI 시대에도 여전히 유용한 정보 수집 방식, Berrypicking",
-      "summary": "Berrypicking은 검색자가 여러 출처를 통해 유용한 정보를 수집하는 방식이다. 이는 1989년 Marcia Bates가 제안한 개념으로, AI가 놓치고 있는 부분을 설명한다.",
-      "summary_full": "Berrypicking은 검색자가 여러 출처를 탐색하며 유용한 정보를 하나씩 수집하는 방식이다. 1989년 Marcia Bates는 사람들이 정보를 수집하고 수정하는 과정을 통해 검색을 수행한다고 설명했다. 이 개념은 AI가 여전히 간과하고 있는 점을 보여준다. 현재 제품 팀들이 AI 검색에 대해 배우고 있는 많은 내용이 47년 전의 연구에 이미 기록되어 있었다.",
-      "keywords": [
-        "Berrypicking",
-        "AI 검색",
-        "정보 수집"
-      ],
-      "source": "uxdesign.cc",
-      "date": "11월 6일",
-      "publishedAt": "2026-11-06T04:13:24.000Z",
-      "url": "https://uxdesign.cc/berrypicking-still-beats-the-single-answer-for-search-even-in-the-world-of-ai-6d7174099500?source=rss----138adf9c44c---4",
-      "collectedAt": "2026-11-06"
-    },
-    {
       "category": "ai",
       "title": "AI를 활용한 과학 모델 구축 교육",
       "summary": "AI가 과학 모델링 과정에 미치는 영향을 다룬 글이다. 저자들은 AI가 모델의 구축과 해석 방식을 어떻게 변화시키고 있는지 설명한다.",
@@ -4640,70 +4688,6 @@
       "publishedAt": "2026-11-06T00:00:00.000Z",
       "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
       "collectedAt": "2026-11-09"
-    },
-    {
-      "category": "trend",
-      "title": "2026년 최고의 VPN 서비스 6선, 테스트 및 리뷰",
-      "summary": "모든 VPN이 최고의 서비스라고 주장하지만, 그 중 진실을 말하는 서비스는 일부에 불과하다. 이 기사에서는 검증된 VPN 서비스를 소개한다.",
-      "summary_full": "VPN 서비스는 많은 선택지가 있지만, 실제로 신뢰할 수 있는 서비스는 적다. 이 기사에서는 2026년 기준으로 테스트하고 리뷰한 최고의 VPN 6가지를 소개한다. 각 서비스의 장단점과 특징을 분석하여 독자에게 유용한 정보를 제공한다. VPN 선택 시 고려해야 할 요소들도 함께 다룬다.",
-      "keywords": [
-        "VPN 서비스",
-        "2026년",
-        "테스트 및 리뷰"
-      ],
-      "source": "wired.com",
-      "date": "11월 5일",
-      "publishedAt": "2026-11-05T23:00:00.000Z",
-      "url": "https://www.wired.com/gallery/best-vpn/",
-      "collectedAt": "2026-11-06"
-    },
-    {
-      "category": "industry",
-      "title": "인스타그램, 4K 내보내기 지원하는 무료 동영상 편집기 Edits를 Mac에 출시",
-      "summary": "인스타그램이 Mac용으로 Edits라는 무료 동영상 편집 앱을 출시했다. 이 앱은 Apple Silicon 칩을 탑재한 Mac에서만 사용할 수 있다.",
-      "summary_full": "인스타그램이 자사의 짧은 동영상 편집 앱 Edits를 Mac용으로 출시했다. 이 앱은 무료로 다운로드할 수 있지만, M1 이상의 Apple Silicon 칩이 장착된 Mac에서만 작동한다. 사용자는 인스타그램 계정으로 로그인해야 하며, Edits는 2025년 4월에 모바일에서 처음 출시되었다. 이 앱은 4K 내보내기를 지원한다.",
-      "keywords": [
-        "인스타그램",
-        "동영상 편집기",
-        "Mac"
-      ],
-      "source": "thenextweb.com",
-      "date": "11월 5일",
-      "publishedAt": "2026-11-05T21:56:04.000Z",
-      "url": "https://thenextweb.com/news/instagram-launches-free-edits-video-editor-for-mac-with-4k-exports",
-      "collectedAt": "2026-11-06"
-    },
-    {
-      "category": "industry",
-      "title": "AI 에이전트 제휴사 늘리지 못하던 카카오의 해법은?",
-      "summary": "카카오는 AI 서비스 확산 속도가 시장 기대에 미치지 못했다고 인정하며, 외부 서비스 연동 전략을 변경하기로 했다. 앞으로는 AI가 사람처럼 화면을 탐색하고 버튼을 누르는 방식도 도입할 예정이다.",
-      "summary_full": "카카오는 AI 서비스의 확산 속도가 시장 기대에 미치지 못하고 있음을 인정했다. 카카오는 기존에 외부 기업과 시스템을 직접 연결하는 방식을 우선 추진했으나, 많은 어려움을 겪었다. 이에 따라 카카오는 AI 에이전트가 이용할 수 있는 외부 서비스를 빠르게 늘리기 위해 연동 전략을 변경하기로 했다. 앞으로는 AI가 사람처럼 직접 화면을 탐색하고 버튼을 누르는 ‘컴퓨터 사용 에이전트(CUA)’ 방식을 병행할 예정이다.",
-      "keywords": [
-        "AI 에이전트",
-        "카카오",
-        "연동 전략"
-      ],
-      "source": "바이라인네트워크",
-      "date": "11월 5일",
-      "publishedAt": "2026-11-05T20:49:33.000Z",
-      "url": "https://byline.network/2026/11/05_398172-2/",
-      "collectedAt": "2026-11-06"
-    },
-    {
-      "category": "ai",
-      "title": "NVIDIA 코스모스 3 오픈 모델",
-      "summary": "NVIDIA가 인터랙티브 월드 시뮬레이션을 위한 새로운 코스모스 3 오픈 모델을 발표했다. 이 모델은 다양한 시뮬레이션 환경을 지원한다.",
-      "summary_full": "NVIDIA는 인터랙티브 월드 시뮬레이션을 위한 새로운 코스모스 3 오픈 모델을 출시했다. 이 모델은 개발자들이 보다 현실감 있는 시뮬레이션을 만들 수 있도록 다양한 기능을 제공한다. 또한, 오픈 모델이라는 점에서 사용자들이 자유롭게 활용하고 수정할 수 있는 장점이 있다. 이를 통해 게임, 교육, 연구 등 다양한 분야에서 활용될 것으로 기대된다.",
-      "keywords": [
-        "NVIDIA",
-        "코스모스 3",
-        "월드 시뮬레이션"
-      ],
-      "source": "HuggingFace Blog",
-      "date": "11월 5일",
-      "publishedAt": "2026-11-05T19:35:16.000Z",
-      "url": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-      "collectedAt": "2026-11-06"
     },
     {
       "category": "ai",
@@ -4739,54 +4723,6 @@
     },
     {
       "category": "ai",
-      "title": "호주 대학들이 AI 친화적인 졸업생을 양성하고 있다",
-      "summary": "호주 대학들은 ChatGPT 접근성을 확대하고 AI를 교육에 도입하고 있다. 이는 학생들이 AI 기반의 직업 세계에 대비할 수 있도록 하기 위함이다.",
-      "summary_full": "호주 대학들은 ChatGPT와 같은 AI 도구에 대한 접근을 확대하고, 교육과 학습에 AI를 통합하고 있다. 이러한 변화는 학생들이 AI가 활성화된 직업 세계에 적응할 수 있도록 돕기 위한 것이다. 대학들은 AI 기술을 활용하여 교육의 질을 향상시키고, 학생들에게 실질적인 경험을 제공하고자 한다. 결과적으로, 이들은 AI 친화적인 졸업생을 양성하는 데 중점을 두고 있다.",
-      "keywords": [
-        "호주 대학",
-        "AI 교육",
-        "졸업생 양성"
-      ],
-      "source": "OpenAI News",
-      "date": "11월 5일",
-      "publishedAt": "2026-11-05T17:00:00.000Z",
-      "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-      "collectedAt": "2026-11-06"
-    },
-    {
-      "category": "frontend",
-      "title": "타이포그래피 다루기: 현대 CSS 리셋 구축",
-      "summary": "Stu가 만든 tidy-typography.css는 현대 CSS 기능을 활용하여 타이포그래피를 정돈하는 스타일 리셋이다. 이 리셋은 유동 타이포그래피, 수직 리듬, 하이픈 및 가변 글꼴을 포함한 다양한 요소를 다룬다.",
-      "summary_full": "Stu가 만든 tidy-typography.css는 현대 CSS 기능을 활용하여 타이포그래피를 정돈하는 스타일 리셋이다. 이 리셋은 유동 타이포그래피, 수직 리듬, 하이픈 및 가변 글꼴을 포함한 다양한 요소를 다룬다. 원래 CSS-Tricks에서 손으로 작성되어 사랑을 담아 게시되었다. 뉴스레터 구독도 추천한다.",
-      "keywords": [
-        "타이포그래피",
-        "CSS 리셋",
-        "가변 글꼴"
-      ],
-      "source": "css-tricks.com",
-      "date": "11월 5일",
-      "publishedAt": "2026-11-05T14:55:31.000Z",
-      "url": "https://css-tricks.com/taming-typography-modern-css-reset/",
-      "collectedAt": "2026-11-06"
-    },
-    {
-      "category": "design",
-      "title": "몰입형 LLM 채팅 경험의 접근성 향상",
-      "summary": "LLM 채팅 경험의 접근성을 개선하는 방법을 공유합니다. 접근성은 디지털 경험의 핵심 요소입니다.",
-      "summary_full": "저는 경력 동안 여러 몰입형 LLM 채팅 경험의 접근성을 개선하는 데 도움을 주었습니다. 이제 이 지식을 여러분과 공유하고자 합니다. LLM 채팅 패턴이 웹 전역에 퍼짐에 따라, 접근성을 고려하지 않으면 사람들을 배제할 위험이 있습니다. 따라서 접근성을 염두에 두고 이러한 경험을 구축하는 것이 중요합니다.",
-      "keywords": [
-        "LLM",
-        "접근성",
-        "디지털 경험"
-      ],
-      "source": "smashingmagazine.com",
-      "date": "11월 5일",
-      "publishedAt": "2026-11-05T13:00:00.000Z",
-      "url": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
-      "collectedAt": "2026-11-06"
-    },
-    {
-      "category": "ai",
       "title": "Le Chonk의 지능을 활용한 Mistral Studio",
       "summary": "Mistral Studio를 통해 기업 에이전트, 워크플로우 및 앱을 더 빠르게 구축하고 배포할 수 있습니다. Le Chonk는 모델, 데이터 및 인프라에 대한 완전한 제어를 제공합니다.",
       "summary_full": "Mistral Studio는 기업 에이전트와 앱을 신속하게 구축하고 배포할 수 있는 솔루션입니다. Le Chonk는 이러한 과정에서 지능을 활용하여 효율성을 극대화합니다. 사용자는 모델, 데이터 및 인프라에 대한 완전한 제어를 통해 맞춤형 솔루션을 개발할 수 있습니다. 이를 통해 기업의 디지털 전환을 가속화할 수 있습니다.",
@@ -4800,38 +4736,6 @@
       "publishedAt": "2026-11-05T12:00:14.000Z",
       "url": "https://mistral.ai/news/build-with-studio",
       "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "ai",
-      "title": "과학적 발견을 위한 AI: 연구자들이 클로드를 사용하는 방법",
-      "summary": "이 보고서는 클로드, 클로드 코드, 클로드 과학의 과학적 사용을 연구하기 위해 개인 정보 보호 인프라를 활용합니다. 사용 패턴을 설명하는 요소를 식별하고 AI가 연구를 가속화할 수 있는 시나리오를 제시합니다.",
-      "summary_full": "이 보고서는 클로드, 클로드 코드, 클로드 과학의 과학적 사용을 연구하기 위해 개인 정보 보호 인프라를 활용합니다. 다양한 과학 분야와 연구 작업에서의 사용 변화를 문서화합니다. 사용 패턴을 설명하는 요소를 식별하고, AI가 연구를 가속화할 수 있는 여러 시나리오를 outline합니다. 이러한 연구는 AI의 잠재력을 이해하는 데 중요한 기초 자료를 제공합니다.",
-      "keywords": [
-        "AI",
-        "과학적 발견",
-        "연구"
-      ],
-      "source": "Anthropic Research",
-      "date": "11월 5일",
-      "publishedAt": "2026-11-05T00:00:00.000Z",
-      "url": "https://www.anthropic.com/research/how-researchers-use-claude",
-      "collectedAt": "2026-11-06"
-    },
-    {
-      "category": "ai",
-      "title": "앤트로픽, 내부 AI 사용 비용이 직원 보수 초과",
-      "summary": "앤트로픽이 내부 AI 사용 비용을 고객 요금으로 환산한 결과, 직원 보수를 초과하는 것으로 나타났다. 이는 AI 기술의 상용화가 기업 운영에 미치는 영향을 보여준다.",
-      "summary_full": "앤트로픽은 내부 AI 사용 비용을 고객 요금으로 환산했을 때, 직원 보수보다 더 높은 금액이 나왔다. 이는 AI 기술의 활용이 기업의 재정 구조에 중요한 영향을 미치고 있음을 시사한다. 이러한 결과는 AI 기술의 상용화가 기업 운영에 미치는 영향에 대한 논의를 촉발할 것으로 보인다. 앞으로 AI 기술의 발전이 기업의 비용 구조에 어떤 변화를 가져올지 주목할 필요가 있다.",
-      "keywords": [
-        "앤트로픽",
-        "AI 사용 비용",
-        "직원 보수"
-      ],
-      "source": "Google News Anthropic",
-      "date": "11월 2일",
-      "publishedAt": "2026-11-02T19:39:21.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SbU1ZdktfRS1yejAySzFRU0ZpU0E4NjVSOFNZMjZGa011SnJicDk3UkZHXzB1QjUxTmR1RGE4aldLMHZnWG04bDBVYw?oc=5",
-      "collectedAt": "2026-11-06"
     },
     {
       "category": "ai",
@@ -4900,8 +4804,8 @@
     {
       "category": "design",
       "title": "디자이너들이 주목하는 새로운 UX/UI 트렌드",
-      "summary": "최근 UX/UI 디자인에서 주목할 만한 새로운 트렌드가 등장하고 있다. 이러한 변화는 사용자 경험을 향상시키기 위한 다양한 접근 방식을 포함한다.",
-      "summary_full": "디자이너들이 주목하는 새로운 UX/UI 트렌드는 사용자 경험을 개선하기 위한 혁신적인 접근 방식을 제시한다. 이 트렌드는 시각적 요소와 인터랙션 디자인의 조화를 통해 사용자와의 소통을 강화한다. 또한, 최신 기술을 활용하여 개인화된 경험을 제공하는 방향으로 발전하고 있다. 이러한 변화는 디자인 산업 전반에 걸쳐 큰 영향을 미치고 있다.",
+      "summary": "최근 UX/UI 디자인에서 새로운 트렌드가 주목받고 있다. 디자이너들은 이러한 변화에 맞춰 혁신적인 접근 방식을 모색하고 있다.",
+      "summary_full": "최근 UX/UI 디자인 분야에서 새로운 트렌드가 부각되고 있다. 이러한 트렌드는 사용자 경험을 향상시키기 위한 다양한 혁신적 요소를 포함하고 있다. 디자이너들은 이 새로운 트렌드를 통해 더욱 창의적이고 효과적인 디자인 솔루션을 개발하고 있다. 이와 같은 변화는 디자인 산업 전반에 긍정적인 영향을 미치고 있다.",
       "keywords": [
         "UX/UI",
         "디자인 트렌드",
@@ -4911,13 +4815,13 @@
       "date": "8월 3일",
       "publishedAt": "2026-08-03T07:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Cb2Y4dXVSZWNmYUwzMVNpWjZEY2hPWUJoc2NxZkhfNGRPU2VUbFhJNkc0OXBocmNlcXZ2bEIyQnZhNFZ3Z3JCUzN6WDFRbzB2bmc?oc=5",
-      "collectedAt": "2026-12-06"
+      "collectedAt": "2026-12-07"
     },
     {
       "category": "design",
       "title": "죽은 언어를 위한 디자인",
-      "summary": "모든 언어 앱은 라틴어를 위해 만들어진 교수법을 계승했다. 이러한 배경을 이해하는 것이 앱 자체가 가르치는 것보다 더 유용한 디자인 교훈이다.",
-      "summary_full": "1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이 시험을 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 시스템은 이후 언어 학습 앱의 디자인에 영향을 미쳤다. 따라서 언어 학습 방법의 기원을 이해하는 것이 중요하다.",
+      "summary": "모든 언어 앱은 라틴어를 위한 교수법에서 유래했다. 그 이유를 이해하는 것이 앱 자체가 가르치는 것보다 더 유용한 디자인 교훈이다.",
+      "summary_full": "모든 언어 앱은 라틴어를 위한 교수법에서 유래했다. 1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이를 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경이 현재 언어 학습 앱의 디자인에 영향을 미쳤다.",
       "keywords": [
         "언어 앱",
         "라틴어",
@@ -4927,7 +4831,7 @@
       "date": "6월 30일",
       "publishedAt": "2026-06-30T16:22:27.000Z",
       "url": "https://alistapart.com/article/designed-for-a-dead-language/",
-      "collectedAt": "2026-12-06"
+      "collectedAt": "2026-12-07"
     }
   ]
 }
