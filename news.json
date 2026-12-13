@@ -1,54 +1,134 @@
 {
-  "updated": "2026년 12월 12일 PM 01:44",
-  "count": 313,
+  "updated": "2026년 12월 13일 AM 11:44",
+  "count": 308,
   "articles": [
     {
       "category": "industry",
-      "title": "LOOM으로 디자인하기",
-      "summary": "Figma 대신 LOOM을 활용한 디자인 접근법을 소개한다. LOOM은 팀원들이 같은 맥락에서 디자인할 수 있도록 돕는 도구이다.",
-      "summary_full": "이 글에서는 Figma 대신 LOOM을 사용하여 디자인하는 방법을 설명한다. LOOM은 팀원들이 동일한 이해를 바탕으로 디자인할 수 있는 환경을 제공한다. 이를 통해 협업의 효율성을 높이고, 더 나은 디자인 결과물을 도출할 수 있다. LOOM의 제작 과정을 통해 사용자 경험을 향상시키는 방법을 탐구한다.",
+      "title": "Figma 대신 LOOM으로 디자인하기",
+      "summary": "LOOM을 사용하여 팀원들과 같은 맥락으로 디자인하는 방법을 소개한다. LOOM의 제작 과정을 통해 더 나은 협업 환경을 조성할 수 있다.",
+      "summary_full": "이 글에서는 Figma 대신 LOOM을 활용하여 디자인하는 방법을 다룬다. LOOM은 팀원들이 동일한 이해를 바탕으로 디자인할 수 있도록 돕는 도구이다. 제작 과정을 통해 LOOM의 장점과 활용 방안을 제시한다. 이를 통해 효과적인 협업과 창의적인 디자인을 이끌어낼 수 있다.",
       "keywords": [
         "LOOM",
         "디자인",
         "협업"
       ],
       "source": "오늘의집 Culture",
-      "date": "12월 12일",
-      "publishedAt": "2026-12-12T13:42:58.467Z",
+      "date": "12월 13일",
+      "publishedAt": "2026-12-13T11:43:45.214Z",
       "url": "https://www.bucketplace.com/post/2026-12-02-%EC%9E%98-%EB%A7%8C%EB%93%A0-%ED%99%94%EB%A9%B4-%EB%A7%90%EA%B3%A0-%EC%9A%B0%EB%A6%AC-%ED%99%94%EB%A9%B4-figma-%EB%A7%90%EA%B3%A0-loom%EC%9C%BC%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EA%B8%B0/",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
+    },
+    {
+      "category": "frontend",
+      "title": "한 번의 스프린트로 6개의 개발자 및 핀테크 제품을 만든 이유",
+      "summary": "개발자들은 완벽한 출시를 기다리며 미완성 프로젝트를 오래 두는 경향이 있다. 그러나 Valrend에서는 $0의 초기 자본으로 실제 문제를 해결하고 6개의 작동 제품을 한 번의 스프린트에서 출시했다.",
+      "summary_full": "대부분의 개발자들은 완벽한 출시를 기다리며 미완성 사이드 프로젝트를 몇 달 동안 방치한다. 하지만 Valrend에서는 $0의 초기 자본으로 시작하여 실제로 고통스러운 문제를 해결하고, 한 번의 스프린트에서 6개의 작동 제품을 출시했다. 이 제품들은 바로 구매자와 바운티 헌터 앞에 놓였다. 이러한 접근 방식은 즉각적인 수익 전략을 통해 실현되었다.",
+      "keywords": [
+        "개발자",
+        "핀테크",
+        "제품 출시"
+      ],
+      "source": "dev.to",
+      "date": "12월 13일",
+      "publishedAt": "2026-12-13T11:43:42.000Z",
+      "url": "https://dev.to/hrlpavan/why-we-built-6-developer-fintech-products-in-one-sprint-zero-budget-real-revenue-strategy-2gfk",
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "design",
       "title": "데일리 프롬프트 전체",
-      "summary": "데일리 프롬프트의 모든 내용을 포함하고 있습니다. 다양한 주제와 아이디어를 제공합니다.",
-      "summary_full": "데일리 프롬프트는 창의력을 자극하는 다양한 주제를 제시합니다. 이 자료는 글쓰기, 예술, 자기 개발 등 여러 분야에서 활용될 수 있습니다. 매일 새로운 프롬프트를 통해 지속적인 영감을 받을 수 있습니다. 전체적인 내용을 통해 독자들은 자신만의 아이디어를 발전시킬 수 있습니다.",
+      "summary": "데일리 프롬프트는 매일 제공되는 창의적인 글쓰기 주제입니다. 이를 통해 작가들은 다양한 아이디어를 탐색하고 글쓰기 능력을 향상시킬 수 있습니다.",
+      "summary_full": "데일리 프롬프트는 매일 새로운 글쓰기 주제를 제공하여 작가들에게 영감을 줍니다. 이 프로그램은 창의력을 자극하고 다양한 스타일의 글쓰기를 시도할 수 있는 기회를 제공합니다. 참여자들은 각 주제를 바탕으로 자신의 생각과 경험을 표현할 수 있습니다. 결과적으로, 데일리 프롬프트는 작가들이 지속적으로 글쓰기를 연습하고 발전할 수 있도록 돕습니다.",
       "keywords": [
-        "프롬프트",
-        "창의력",
-        "글쓰기"
+        "글쓰기",
+        "창의성",
+        "프롬프트"
       ],
       "source": "Secondbrush Blog",
-      "date": "12월 12일",
-      "publishedAt": "2026-12-12T13:42:53.826Z",
+      "date": "12월 13일",
+      "publishedAt": "2026-12-13T11:43:40.248Z",
       "url": "https://blog.secondbrush.co.kr/tag/daily-prompt/",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "design",
       "title": "구글, 기업용 제미나이 에이전트 전 세계 출시",
-      "summary": "구글이 기업용 제미나이 에이전트를 전 세계에 출시했다. 또한, 팀 단위 AI 에이전트 '미니'도 공개했다.",
-      "summary_full": "구글이 기업용 제미나이 에이전트를 전 세계적으로 출시했다. 이 에이전트는 팀 단위에서 활용할 수 있도록 설계되었다. 또한, 새로운 AI 에이전트 '미니'도 함께 공개되어 팀워크를 지원한다. 이러한 혁신은 기업의 생산성을 높이는 데 기여할 것으로 기대된다.",
+      "summary": "구글이 기업용 제미나이 에이전트를 전 세계에 출시했다. 팀 단위 AI 에이전트 '미니'도 함께 공개되었다.",
+      "summary_full": "구글이 기업용 제미나이 에이전트를 전 세계적으로 출시했다. 이 에이전트는 기업의 팀 단위 작업을 지원하기 위해 설계되었다. 또한, 구글은 팀 단위 AI 에이전트인 '미니'를 새롭게 공개하였다. 이로 인해 기업들이 AI를 활용한 협업이 더욱 용이해질 전망이다.",
       "keywords": [
         "구글",
         "제미나이",
         "AI 에이전트"
       ],
       "source": "TMSS 매거진",
-      "date": "12월 12일",
-      "publishedAt": "2026-12-12T13:42:49.628Z",
+      "date": "12월 13일",
+      "publishedAt": "2026-12-13T11:43:36.008Z",
       "url": "https://tmssmag.com/article/google-gemini-agent-minis-global-rollout",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
+    },
+    {
+      "category": "industry",
+      "title": "GTA VI, 8개 수상으로 올해의 게임 수상",
+      "summary": "GTA VI가 LA에서 열린 게임 어워드에서 올해의 게임으로 선정되었다. 이 게임은 9개 부문 중 8개 부문에서 수상하며, Rockstar에게 첫 번째 올해의 게임 타이틀을 안겼다.",
+      "summary_full": "GTA VI가 LA에서 열린 The Game Awards에서 올해의 게임으로 선정되었다. 이 게임은 출시 3주 만에 9개 부문 중 8개 부문을 수상하며, Rockstar에게 첫 번째 올해의 게임 타이틀을 안겼다. 이는 2014년 시작된 게임 어워드 역사상 Rockstar의 첫 번째 수상이다. GTA VI는 총 10개의 수상 기록을 세우며 새로운 기록을 수립했다.",
+      "keywords": [
+        "GTA VI",
+        "게임 어워드",
+        "올해의 게임"
+      ],
+      "source": "thenextweb.com",
+      "date": "12월 13일",
+      "publishedAt": "2026-12-13T11:37:40.000Z",
+      "url": "https://thenextweb.com/news/gta-vi-game-of-the-year-game-awards-2026-winners",
+      "collectedAt": "2026-12-13"
+    },
+    {
+      "category": "trend",
+      "title": "구글의 나노 바나나 3를 사용해봤습니다 - AI 편집 시대가 공식적으로 도래했습니다",
+      "summary": "구글의 최신 이미지 모델은 조명 조정, 레이어 분리, 텍스트 편집을 정밀하게 할 수 있게 해줍니다. 이는 합성된 수정 사항을 실제처럼 보이게 하는 것을 더욱 쉽게 만들어줍니다.",
+      "summary_full": "구글의 나노 바나나 3는 사용자가 이미지의 조명을 조정하고 레이어를 분리하며 텍스트를 정밀하게 편집할 수 있는 기능을 제공합니다. 이러한 기능들은 AI 기술이 발전함에 따라 더욱 정교해지고 있습니다. 결과적으로, 합성된 수정 사항이 실제와 구별하기 어려운 수준에 도달하게 되었습니다. 이는 디지털 콘텐츠 제작에 큰 변화를 가져오고 있습니다.",
+      "keywords": [
+        "구글",
+        "AI 편집",
+        "이미지 모델"
+      ],
+      "source": "wired.com",
+      "date": "12월 13일",
+      "publishedAt": "2026-12-13T11:30:00.000Z",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "collectedAt": "2026-12-13"
+    },
+    {
+      "category": "industry",
+      "title": "충성 사용자 이탈의 원인",
+      "summary": "Duolingo의 CEO와 회사 문화, 사용자 및 미션에 대한 학생들의 의견을 공유했다.",
+      "summary_full": "Duolingo에 대한 두 개의 다큐멘터리를 보고 학생들에게 CEO, 회사 문화, 사용자, 미션에 대해 의견을 나누게 했다. 이 과정에서 Duolingo가 AI를 활용하여 더 많은 것을 할 수 있다는 매력적인 약속을 어떻게 보여주는지를 탐구했다. 학생들은 Luis von Ahn의 2022년 CNBC 프로필을 통해 그의 비전과 회사의 방향성을 이해했다.",
+      "keywords": [
+        "Duolingo",
+        "사용자 이탈",
+        "AI 활용"
+      ],
+      "source": "uxdesign.cc",
+      "date": "12월 13일",
+      "publishedAt": "2026-12-13T11:18:03.000Z",
+      "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
+      "collectedAt": "2026-12-13"
+    },
+    {
+      "category": "trend",
+      "title": "3D 레터링을 활용한 작은 CSS 실험",
+      "summary": "헤딩에 깊이를 주는 간단한 방법으로 강한 그림자를 쌓는 방법을 소개한다. 이 예시는 텍스트의 가독성과 선택 가능성을 유지하면서도 입체감을 제공한다.",
+      "summary_full": "헤딩에 깊이를 주기 위해 강한 그림자를 쌓는 간단한 방법을 제시한다. 이 예시는 입체감을 주기 위해 압출과 부드러운 그림자를 분리하여 사용한다. 일반 HTML 텍스트와 함께 작동하여 헤딩이 읽기 쉽고 선택 가능하게 유지된다. CSS를 활용한 디자인 실험으로, 웹 디자인에 유용한 팁을 제공한다.",
+      "keywords": [
+        "CSS",
+        "3D 레터링",
+        "웹 디자인"
+      ],
+      "source": "dev.to",
+      "date": "12월 13일",
+      "publishedAt": "2026-12-13T10:37:17.000Z",
+      "url": "https://dev.to/rudy_steiner_fe8d01a5c492/a-small-css-experiment-with-3d-lettering-349c",
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "frontend",
@@ -117,8 +197,8 @@
     {
       "category": "industry",
       "title": "오픈AI, ‘GPT-6.3 아스트라’ 공개",
-      "summary": "오픈AI는 새로운 프론티어 모델 ‘GPT-6.3 아스트라’를 공개했다. 이 모델은 코딩, 시각 디자인, 전문 업무 성능을 향상시키고 오디오와 영상을 이해할 수 있다.",
-      "summary_full": "오픈AI는 12일에 코딩, 시각 디자인, 전문 업무 성능을 높이는 프론티어 모델 ‘GPT-6.3 아스트라’를 공개했다. 이 모델은 오디오와 영상까지 직접 이해하는 기능을 갖추고 있다. 이전 모델인 GPT-6.2 아스트라는 오픈AI의 실적에 부정적인 영향을 미쳤다. 오픈AI는 AI 모델의 발전 속도를 제한해야 한다고 주장했지만, 24일 만에 새로운 플래그십 모델을 출시했다.",
+      "summary": "오픈AI가 새로운 프론티어 모델 ‘GPT-6.3 아스트라’를 공개했다. 이 모델은 코딩, 시각 디자인, 전문 업무 성능을 향상시키고 오디오와 영상 이해 능력을 갖추고 있다.",
+      "summary_full": "오픈AI는 12일 코딩, 시각 디자인, 전문 업무 성능을 높이고 오디오와 영상 이해 능력을 갖춘 ‘GPT-6.3 아스트라’를 공개했다. 이전 모델인 GPT-6.2 아스트라는 오픈AI의 실적에 부정적인 영향을 미쳤다. 이에 따라 오픈AI는 AI 모델 발전 속도 제한을 주장했으나, 24일 만에 새로운 플래그십 모델을 출시했다.",
       "keywords": [
         "오픈AI",
         "GPT-6.3 아스트라",
@@ -128,13 +208,13 @@
       "date": "12월 12일",
       "publishedAt": "2026-12-12T00:13:31.000Z",
       "url": "https://byline.network/2026/12/12-684/",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "ai",
       "title": "GPT-6.3 아스트라 소개",
       "summary": "GPT-6.3 아스트라가 새로운 플래그십 모델로 출시되었습니다. 이 모델은 가장 어려운 작업을 위한 최적의 솔루션을 제공합니다.",
-      "summary_full": "GPT-6.3 아스트라가 새롭게 출시되었습니다. 이 모델은 다양한 작업을 효율적으로 처리할 수 있도록 설계되었습니다. 특히, 복잡한 문제 해결에 강점을 가지고 있습니다. 사용자들에게 최상의 성능을 제공하기 위해 개발되었습니다.",
+      "summary_full": "GPT-6.3 아스트라가 새롭게 출시되었습니다. 이 모델은 다양한 작업을 처리할 수 있는 강력한 성능을 자랑합니다. 특히, 복잡한 문제 해결에 최적화되어 있습니다. 사용자는 이 모델을 통해 더욱 효율적인 작업을 수행할 수 있습니다.",
       "keywords": [
         "GPT-6.3",
         "아스트라",
@@ -144,7 +224,7 @@
       "date": "12월 11일",
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "industry",
@@ -182,8 +262,8 @@
     {
       "category": "frontend",
       "title": "CSS로 오디오 및 비디오 스타일링하기",
-      "summary": "CSS로 이미지뿐만 아니라 비디오와 오디오도 스타일링할 수 있는 방법을 탐구한다. Declan Chidlow가 CSS에서 오디오와 비디오 스타일링의 복잡한 과정을 다룬다.",
-      "summary_full": "CSS는 이미지 스타일링에 널리 사용되지만, 비디오와 오디오 스타일링은 상대적으로 덜 알려져 있다. 이 기사에서는 CSS를 사용하여 <audio> 및 <video> 요소를 어떻게 스타일링할 수 있는지에 대한 방법을 설명한다. Declan Chidlow는 이 주제를 깊이 있게 탐구하며, CSS-Tricks에서 처음 작성된 내용을 기반으로 한다. 뉴스레터 구독도 추천한다.",
+      "summary": "CSS로 이미지뿐만 아니라 비디오와 오디오도 스타일링할 수 있는 방법을 탐구합니다. Declan Chidlow가 CSS에서 오디오와 비디오 스타일링의 복잡한 영역을 다룹니다.",
+      "summary_full": "CSS로 이미지를 스타일링하는 것은 당연하지만, 비디오와 오디오 스타일링은 어떻게 할까요? Declan Chidlow는 CSS에서 오디오와 비디오를 스타일링하는 어려운 과정을 탐구합니다. 이 글은 CSS-Tricks에서 사랑을 담아 손으로 작성되어 발표되었습니다. 뉴스레터 구독도 추천합니다.",
       "keywords": [
         "CSS",
         "오디오 스타일링",
@@ -193,7 +273,7 @@
       "date": "12월 11일",
       "publishedAt": "2026-12-11T14:41:32.000Z",
       "url": "https://css-tricks.com/styling-audio-video-css/",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "trend",
@@ -277,25 +357,25 @@
     },
     {
       "category": "design",
-      "title": "내일의 비밀: 평면 디자인을 넘어 상호작용 경험으로",
-      "summary": "디지털 인터페이스는 과거에 현실 세계를 닮은 디자인을 가졌으나, 평면 디자인이 등장하면서 단순함과 명료성을 추구하게 되었다. 그러나 디자인은 다시 원래의 형태로 돌아오는 경향이 있다.",
-      "summary_full": "과거의 디지털 인터페이스는 실제 버튼과 달력처럼 보였으나, 평면 디자인의 도입으로 시각적 장식이 제거되었다. 이러한 변화는 사용자 경험을 단순화하고 명확하게 만들기 위한 것이었다. 그러나 디자인은 순환하는 경향이 있어, 애플의 리퀴드 글래스와 같은 새로운 접근이 등장하고 있다. 이는 상호작용 경험을 중시하는 방향으로 나아가고 있음을 보여준다.",
+      "title": "내일의 비밀: 평면 디자인을 넘어 인터랙티브 경험으로",
+      "summary": "디지털 인터페이스가 현실 세계를 닮았던 시절을 회상하며, 평면 디자인이 단순함과 명확성을 위해 시각적 장식을 제거한 과정을 설명한다.",
+      "summary_full": "디지털 인터페이스는 한때 실제 세계와 유사한 모습을 가졌으나, 평면 디자인의 도입으로 많은 시각적 장식이 제거되었다. 그러나 디자인은 순환하는 경향이 있으며, 애플의 Liquid Glass 도입은 이러한 변화를 상징한다. 이는 사용자 경험을 더욱 인터랙티브하고 몰입감 있게 만들어주는 방향으로 나아가고 있다. 디자인의 진화는 단순함을 넘어 새로운 차원의 경험을 창출하고 있다.",
       "keywords": [
         "디지털 인터페이스",
         "평면 디자인",
-        "상호작용 경험"
+        "인터랙티브 경험"
       ],
       "source": "smashingmagazine.com",
       "date": "12월 11일",
       "publishedAt": "2026-12-11T08:00:00.000Z",
       "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "ai",
-      "title": "군집, 솔로, 메시지 보드, 아티팩토리: 군집의 대화가 도움이 되는 경우는?",
-      "summary": "이 글은 군집의 대화가 유용한 상황에 대해 탐구한다. 다양한 커뮤니케이션 방식이 어떻게 협업과 창의성에 기여하는지를 논의한다.",
-      "summary_full": "이 글은 군집의 대화가 유용한 상황에 대해 탐구한다. 군집, 솔로, 메시지 보드, 아티팩토리와 같은 다양한 커뮤니케이션 방식이 어떻게 협업과 창의성에 기여하는지를 논의한다. 특히, 군집의 의견 교환이 문제 해결과 아이디어 발전에 미치는 영향을 분석한다. 이러한 요소들이 현대의 디지털 환경에서 어떻게 적용될 수 있는지를 살펴본다.",
+      "title": "군집, 독립, 메시지 보드, 아티팩토리: 군집이 대화할 때의 이점",
+      "summary": "군집의 대화가 도움이 되는 상황을 탐구하는 기사이다. 다양한 커뮤니케이션 방식과 그 효과를 분석한다.",
+      "summary_full": "이 기사는 군집이 대화할 때의 이점을 다룬다. 군집, 독립, 메시지 보드, 아티팩토리와 같은 다양한 커뮤니케이션 방식이 어떻게 상호작용하는지를 설명한다. 또한, 이러한 방식들이 특정 상황에서 어떻게 효과적일 수 있는지를 분석한다. 마지막으로, 군집의 대화가 정보 공유와 협업에 미치는 긍정적인 영향을 강조한다.",
       "keywords": [
         "군집",
         "커뮤니케이션",
@@ -305,7 +385,7 @@
       "date": "12월 11일",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "industry",
@@ -322,6 +402,22 @@
       "publishedAt": "2026-12-10T20:37:14.000Z",
       "url": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
       "collectedAt": "2026-12-11"
+    },
+    {
+      "category": "ai",
+      "title": "Anthropic, Claude 아티팩트 앱 스토어 Explore 발표",
+      "summary": "Anthropic이 Claude 아티팩트 앱 스토어 Explore를 발표했다. 이 앱 스토어는 다양한 기능을 제공하여 사용자 경험을 향상시킬 것으로 기대된다.",
+      "summary_full": "Anthropic이 새로운 Claude 아티팩트 앱 스토어 Explore를 공개했다. 이 스토어는 사용자들이 다양한 앱과 도구를 탐색하고 활용할 수 있는 플랫폼이다. Claude의 기능을 최대한 활용할 수 있도록 설계되었으며, 사용자 경험을 개선하는 데 중점을 두고 있다. 앞으로 이 앱 스토어가 어떻게 발전할지 주목된다.",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "앱 스토어"
+      ],
+      "source": "Google News Anthropic",
+      "date": "12월 10일",
+      "publishedAt": "2026-12-10T18:55:18.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44N2ljVEV3YnQxdTZiaXFPWmVxdEp4SlBEMXl4bmRGZW9ialFRU05DOHpLUnlsdDlSQWdibmQyemhWTjBtSExfT00tbw?oc=5",
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "ai",
@@ -485,41 +581,41 @@
     },
     {
       "category": "frontend",
-      "title": "AI 시대의 디자이너 역량 평가 과제",
-      "summary": "토스 디자인 챕터는 경력이나 포트폴리오 없이 과제로 디자이너를 선발하는 챌린지를 개최했다. 지원자들은 '여러 사람의 일정을 조율하는 캘린더'를 만들어 제출했다.",
-      "summary_full": "2026년 여름, 토스 디자인 챕터는 Product Designer Challenge 2026을 열어 디자이너를 채용하는 새로운 방식을 시도했다. 지원자들은 경력이나 포트폴리오 없이 주어진 과제를 통해 평가받았다. 이 과제는 '여러 사람의 일정을 조율하는 캘린더'를 실제로 사용할 수 있는 형태로 제출하는 것이었다. 600개의 캘린더가 제출되어 직접 사용해보며 평가하는 과정을 거쳤다.",
+      "title": "AI 시대, 디자이너의 역량 평가 과제",
+      "summary": "토스 디자인 챕터는 경력이나 포트폴리오 없이 디자이너를 뽑기 위해 과제를 제시했다. '여러 사람의 일정을 조율하는 캘린더'를 제작하는 방식으로 600개의 캘린더를 평가했다.",
+      "summary_full": "2026년 여름, 토스 디자인 챕터는 Product Designer Challenge 2026을 열어 경력이나 포트폴리오 없이 디자이너를 선발하는 새로운 방식을 도입했다. 지원자들은 '여러 사람의 일정을 조율하는 캘린더'를 실제로 사용할 수 있는 형태로 제출해야 했다. 600개의 서로 다른 캘린더가 모였고, 이를 통해 디자이너의 역량을 평가했다. 이 글에서는 과제 기획 과정과 디자이너 역량 측정의 중요성에 대해 논의한다.",
       "keywords": [
-        "AI",
-        "디자인",
-        "채용 챌린지"
+        "AI 시대",
+        "디자이너 평가",
+        "토스 디자인 챕터"
       ],
       "source": "toss.tech",
       "date": "12월 10일",
       "publishedAt": "2026-12-10T04:53:00.000Z",
       "url": "https://toss.tech/article/challenge2026",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "figma",
-      "title": "Figma 에이전트로 프로토타입 탐색하기",
-      "summary": "Figma 에이전트를 사용하여 캔버스에서 프로토타입을 탐색하고 외부 에이전트와 협업할 수 있다. 디자인을 더욱 창의적으로 조정할 수 있는 기능을 제공한다.",
-      "summary_full": "Figma 에이전트를 활용하여 디자인 프레임 간의 연결을 구축하고 기존 프로토타입을 편집할 수 있다. 또한, 인터랙티브 컴포넌트 세트를 생성하여 프로토타입을 더욱 풍부하게 만들 수 있다. Figma의 MCP를 통해 프로토타입을 구축하고 수정하는 기능도 제공된다. 이러한 도구들은 사용자에게 더 많은 창의적 제어를 가능하게 한다.",
+      "title": "Figma 에이전트를 활용한 프로토타입 탐색",
+      "summary": "Figma 에이전트를 사용하여 캔버스에서 프로토타입을 탐색하고 외부 에이전트와 협력할 수 있습니다. 디자인을 더욱 창의적으로 조정할 수 있는 기능도 제공합니다.",
+      "summary_full": "Figma 에이전트를 통해 디자인 프레임을 사용하여 프로토타입을 구축할 수 있습니다. 에이전트에게 프레임 간 연결을 생성하고 기존의 유선 프로토타입을 편집하도록 요청할 수 있습니다. 또한, Figma의 MCP를 활용하여 프로토타입을 구축하고 수정할 수 있습니다. 인터랙티브 컴포넌트 세트를 생성하는 기능도 포함되어 있습니다.",
       "keywords": [
         "Figma",
         "프로토타입",
-        "디자인 도구"
+        "디자인"
       ],
       "source": "Figma Release Notes",
       "date": "12월 10일",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "url": "https://www.figma.com/release-notes/",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "ai",
       "title": "AI 능력의 가속화 이해",
-      "summary": "AI 발전의 가속화가 지속될 조건을 탐구한다. 이러한 발전이 세계에 미칠 영향에 대해 논의한다.",
-      "summary_full": "AI 기술의 발전이 계속될 수 있는 상황을 분석한다. 이러한 가속화가 이루어질 경우, 사회와 경제에 미치는 잠재적 영향을 살펴본다. AI의 미래는 기술적 진보와 윤리적 고려에 따라 달라질 수 있다. 따라서 AI의 발전 방향에 대한 깊은 이해가 필요하다.",
+      "summary": "AI 발전의 가속화가 계속될 조건과 그 결과를 탐구한다.",
+      "summary_full": "AI 기술의 발전이 가속화되는 상황을 분석하고, 이러한 발전이 인류와 사회에 미칠 영향을 논의한다. 특히, 기술적 진보가 지속될 경우 예상되는 변화와 도전 과제를 살펴본다. AI의 미래가 어떻게 형성될지에 대한 통찰을 제공한다.",
       "keywords": [
         "AI 발전",
         "기술 가속화",
@@ -529,7 +625,7 @@
       "date": "12월 10일",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "industry",
@@ -1592,18 +1688,18 @@
     {
       "category": "ai",
       "title": "미스트랄 충돌 역학 소개",
-      "summary": "미스트랄 충돌 역학, 또는 크래시트랄은 밀리미터 단위의 정확도로 차량 충돌 경로를 몇 초 안에 예측합니다.",
-      "summary_full": "미스트랄 충돌 역학은 차량 충돌 시뮬레이션을 혁신적으로 변화시킵니다. 이 기술은 충돌 경로를 신속하게 예측하여 안전성을 높이는 데 기여합니다. 밀리미터 단위의 정확도로 충돌 시나리오를 분석할 수 있습니다. 이를 통해 자동차 산업의 안전 기준을 한층 강화할 수 있습니다.",
+      "summary": "미스트랄 충돌 역학, 또는 크래시트랄은 밀리미터 단위의 정확도로 전체 차량 충돌 경로를 몇 초 안에 예측합니다.",
+      "summary_full": "미스트랄 충돌 역학은 차량 충돌 시뮬레이션의 혁신적인 기술입니다. 이 시스템은 충돌 경로를 신속하게 계산하여 안전성을 높이는 데 기여합니다. 밀리미터 단위의 정밀도로 예측하여 충돌 분석의 정확성을 향상시킵니다. 이를 통해 자동차 산업에서의 안전성 연구에 중요한 역할을 할 것으로 기대됩니다.",
       "keywords": [
-        "충돌 예측",
-        "차량 안전",
-        "기술 혁신"
+        "충돌 역학",
+        "차량 안전성",
+        "시뮬레이션 기술"
       ],
       "source": "Mistral AI",
       "date": "12월 3일",
       "publishedAt": "2026-12-03T12:00:09.000Z",
       "url": "https://mistral.ai/news/mistral-crash-dynamics",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "ai",
@@ -2703,8 +2799,8 @@
     {
       "category": "ai",
       "title": "크래프톤, 독자 개발 LLM ‘라온-1 미니’ 출시",
-      "summary": "크래프톤이 독자적으로 개발한 LLM ‘라온-1 미니’를 출시했다. 이는 AI 모델 경쟁을 더욱 치열하게 만들 것으로 예상된다.",
-      "summary_full": "크래프톤이 새로운 LLM ‘라온-1 미니’를 출시하며 AI 모델 개발에 본격적으로 나섰다. 이 모델은 크래프톤의 기술력을 바탕으로 하여 다양한 분야에서 활용될 수 있다. AI 시장에서의 경쟁이 심화될 것으로 보이며, 다른 기업들도 이에 대응하기 위해 노력할 것으로 예상된다. 크래프톤의 이번 발표는 AI 기술 발전에 중요한 이정표가 될 수 있다.",
+      "summary": "크래프톤이 자사 개발의 대형 언어 모델인 ‘라온-1 미니’를 출시했다. 이로 인해 AI 모델 경쟁이 본격화될 전망이다.",
+      "summary_full": "크래프톤이 독자적으로 개발한 LLM ‘라온-1 미니’를 공식 출시했다. 이 모델은 다양한 AI 응용 프로그램에 활용될 수 있도록 설계되었다. 이번 출시로 인해 AI 모델 시장에서의 경쟁이 더욱 치열해질 것으로 예상된다. 크래프톤은 앞으로도 AI 기술 개발에 집중할 계획이다.",
       "keywords": [
         "크래프톤",
         "라온-1 미니",
@@ -2714,7 +2810,7 @@
       "date": "11월 25일",
       "publishedAt": "2026-11-25T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEWF9USmtPQUdIajlhN2xSOTMyTkhTUXkydVJGREw4YlRMTG5XOWJSc3FwQVFoVno2RUd5MlU0d3hvcXBpd0tSOWM5cnpmU2lPaU9aenhSWVVzdmxTUFBKa01n?oc=5",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "frontend",
@@ -4707,54 +4803,6 @@
       "collectedAt": "2026-11-17"
     },
     {
-      "category": "design",
-      "title": "김장표 자동 계산기",
-      "summary": "배추 포기 수를 입력하면 자동으로 김장 재료를 계산해주는 시스템이다. 사용자가 쉽게 김장 준비를 할 수 있도록 돕는다.",
-      "summary_full": "이 시스템은 사용자가 원하는 배추 포기 수를 입력하면 필요한 재료와 양을 자동으로 계산해준다. 이를 통해 김장 준비가 간편해지고, 필요한 재료를 미리 준비할 수 있다. 사용자는 직관적인 인터페이스를 통해 손쉽게 이용할 수 있다. 김장 시즌에 유용한 도구로 자리 잡을 것으로 기대된다.",
-      "keywords": [
-        "김장",
-        "배추",
-        "자동 계산기"
-      ],
-      "source": "Secondbrush Blog",
-      "date": "11월 12일",
-      "publishedAt": "2026-11-12T05:47:51.340Z",
-      "url": "https://blog.secondbrush.co.kr/dailyprompt-874/",
-      "collectedAt": "2026-11-12"
-    },
-    {
-      "category": "frontend",
-      "title": "샬롯에서 네트워크 지원 서비스를 위한 전문가 고용의 주요 이점",
-      "summary": "전문가를 고용하면 네트워크 지원 서비스의 효율성과 안정성을 높일 수 있다. 이는 기업의 IT 인프라를 최적화하고 문제 해결 시간을 단축시킨다.",
-      "summary_full": "샬롯에서 네트워크 지원 서비스를 제공하는 전문가를 고용하는 것은 여러 가지 이점을 가져온다. 첫째, 전문가는 복잡한 네트워크 문제를 신속하게 해결할 수 있는 경험과 지식을 갖추고 있다. 둘째, 이를 통해 기업은 IT 인프라의 안정성을 높이고 운영 비용을 절감할 수 있다. 마지막으로, 전문가의 지원은 비즈니스의 성장과 확장에 기여할 수 있다.",
-      "keywords": [
-        "네트워크 지원",
-        "전문가 고용",
-        "샬롯"
-      ],
-      "source": "dev.to",
-      "date": "11월 12일",
-      "publishedAt": "2026-11-12T05:41:54.000Z",
-      "url": "https://dev.to/itfirm/key-benefits-of-hiring-experts-for-network-support-services-in-charlotte-4mi6",
-      "collectedAt": "2026-11-12"
-    },
-    {
-      "category": "trend",
-      "title": "UGREEN 3C 사례 연구",
-      "summary": "UGREEN의 Shopify 번들 및 장치 탐색에 대한 연구이다. 가격 및 프로모션은 변동 가능성이 있다.",
-      "summary_full": "UGREEN의 사례 연구에서는 Shopify 번들, 장치 탐색 및 페이지 내 비교에 대해 다룬다. 저렴한 케이블이나 충전기를 수익성 있게 판매하는 것이 어려울 수 있음을 언급한다. 가격, 프로모션 및 가용성은 변동할 수 있으며, 나열된 번들 가격은 브랜드의 평균 주문 가치를 증명하지 않는다. 전체 Shopify 섹션은 설치된 체크아웃 통합이 아닌 교육 인터페이스로 기능한다.",
-      "keywords": [
-        "UGREEN",
-        "Shopify",
-        "번들 판매"
-      ],
-      "source": "dev.to",
-      "date": "11월 12일",
-      "publishedAt": "2026-11-12T05:39:00.000Z",
-      "url": "https://dev.to/weswoodtc/ugreen-3c-case-study-shopify-bundles-device-navigation-and-on-page-comparison-ncm",
-      "collectedAt": "2026-11-12"
-    },
-    {
       "category": "ai",
       "title": "Anthropic, Claude를 AI 오피스 제품군으로 확장",
       "summary": "Anthropic이 AI 오피스 제품군에 Claude를 추가했습니다. 이는 AI 기술을 활용한 새로운 기능을 제공할 것으로 기대됩니다.",
@@ -4771,86 +4819,6 @@
       "collectedAt": "2026-11-15"
     },
     {
-      "category": "industry",
-      "title": "네불리, 기업 AI의 ROI 측정을 위한 2100만 달러 시리즈 A 투자 유치",
-      "summary": "네불리는 AI 에이전트의 재무적 수익을 측정하는 기업으로, 2100만 달러의 시리즈 A 투자를 유치했다. 이번 투자는 Planven이 주도했으며, 여러 투자자들이 참여했다.",
-      "summary_full": "네불리는 이탈리아 토리노에 본사를 둔 기업으로, 기업들이 AI 에이전트의 재무적 수익을 측정할 수 있도록 돕는다. 최근 2100만 달러의 시리즈 A 투자를 유치했으며, 투자에는 Planven을 포함한 여러 벤처 캐피탈이 참여했다. 이 회사는 점점 더 많은 기업들이 AI의 효과를 평가하고자 하는 문제를 해결하고 있다. 네불리는 AI와 디지털 전환에 대한 CDP 벤처 캐피탈의 펀드와 함께 여러 투자자들의 지원을 받았다.",
-      "keywords": [
-        "네불리",
-        "AI",
-        "투자"
-      ],
-      "source": "thenextweb.com",
-      "date": "11월 12일",
-      "publishedAt": "2026-11-12T05:00:19.000Z",
-      "url": "https://thenextweb.com/news/nebuly-21m-series-a-enterprise-ai-roi",
-      "collectedAt": "2026-11-12"
-    },
-    {
-      "category": "trend",
-      "title": "최고의 이른 블랙 프라이데이 맥북 에어 할인: 200달러 할인",
-      "summary": "블랙 프라이데이가 아직 2주 남았지만, 이번 맥북 에어 할인은 올 시즌 필수 구매 노트북 거래일 수 있다.",
-      "summary_full": "블랙 프라이데이가 다가오고 있지만, 맥북 에어의 200달러 할인은 주목할 만한 거래로 보인다. 이 할인은 소비자들에게 큰 가치를 제공하며, 많은 사람들이 관심을 가질 것으로 예상된다. 특히, 휴가 시즌을 맞아 노트북 구매를 고려하는 이들에게 좋은 기회가 될 것이다. 따라서 이 기회를 놓치지 않는 것이 중요하다.",
-      "keywords": [
-        "블랙 프라이데이",
-        "맥북 에어",
-        "할인"
-      ],
-      "source": "wired.com",
-      "date": "11월 12일",
-      "publishedAt": "2026-11-12T02:33:02.000Z",
-      "url": "https://www.wired.com/story/early-black-friday-macbook-air-deal/",
-      "collectedAt": "2026-11-12"
-    },
-    {
-      "category": "ai",
-      "title": "길버트 + 토빈, AI로 법률 비즈니스 재구성",
-      "summary": "길버트 + 토빈의 CEO 샘 닉클레스와의 대화에서 AI의 역할을 탐구한다. 법률 산업의 혁신을 위한 새로운 접근 방식을 논의한다.",
-      "summary_full": "길버트 + 토빈의 CEO 샘 닉클레스와의 인터뷰를 통해 AI가 법률 비즈니스에 미치는 영향을 살펴본다. 그는 법률 산업의 효율성을 높이고 새로운 기회를 창출하는 방법에 대해 이야기한다. AI 기술이 변화를 이끄는 가운데, 법률 서비스의 미래에 대한 비전을 공유한다. 이러한 혁신적인 접근은 법률 분야의 전통적인 관행을 재고하게 만든다.",
-      "keywords": [
-        "AI",
-        "법률 비즈니스",
-        "혁신"
-      ],
-      "source": "OpenAI News",
-      "date": "11월 12일",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-      "collectedAt": "2026-11-12"
-    },
-    {
-      "category": "industry",
-      "title": "포토샵을 클론하는 이유는?",
-      "summary": "AI 덕분에 전문 도구를 쉽게 재창조할 수 있다. PhotoCraft는 Adobe Creative Cloud의 높은 가격 없이 유사한 기능을 제공하는 오픈소스 포토샵 클론이다.",
-      "summary_full": "AI를 활용한 소프트웨어 개발이 저렴해지면서 복잡한 제품을 만드는 것이 가능해졌다. PhotoCraft는 최근 출시된 AI 기반의 오픈소스 포토샵 클론으로, Adobe의 높은 월 사용료 없이 유사한 기능을 제공한다. 이러한 변화는 전문 도구의 접근성을 높이고 새로운 기회를 창출할 수 있다. AI 기술이 발전함에 따라 더 많은 혁신이 기대된다.",
-      "keywords": [
-        "AI",
-        "포토샵 클론",
-        "PhotoCraft"
-      ],
-      "source": "uxdesign.cc",
-      "date": "11월 11일",
-      "publishedAt": "2026-11-11T22:20:42.000Z",
-      "url": "https://uxdesign.cc/why-are-we-cloning-photoshop-52e6e165eef7?source=rss----138adf9c44c---4",
-      "collectedAt": "2026-11-12"
-    },
-    {
-      "category": "industry",
-      "title": "AI 로봇 양산의 장애물은 알고리즘이 아닌 제조 현장",
-      "summary": "AI 로봇의 양산이 어려운 이유는 카메라 인식 오류와 기계 부품 고장 등 제조 현장의 문제 때문이다. 아이벡스는 이러한 문제를 해결하기 위해 센서와 AI 모델, 로봇 장비의 유기적 결합을 강조하고 있다.",
-      "summary_full": "AI 로봇의 제조 현장 도입이 증가하고 있지만, 카메라 인식 오류와 기계 부품 고장, 통신 표준화 미비, 현장 데이터 부족 등이 양산을 어렵게 하고 있다. 아이벡스의 성민수 대표는 센서, AI 모델, 로봇 장비, 제어 소프트웨어, 유지관리 체계의 유기적 결합이 필요하다고 강조했다. 아이벡스는 핵심 기술 내재화와 단일 책임 체계, 현장 데이터를 활용한 폐쇄형 루프 운영을 통해 이러한 문제를 해결할 계획이다.",
-      "keywords": [
-        "AI 로봇",
-        "제조 현장",
-        "양산 문제"
-      ],
-      "source": "바이라인네트워크",
-      "date": "11월 11일",
-      "publishedAt": "2026-11-11T14:34:54.000Z",
-      "url": "https://byline.network/2026/11/1111-9/",
-      "collectedAt": "2026-11-12"
-    },
-    {
       "category": "ai",
       "title": "로이드케이, AI 보안 게이트웨이 ‘DO-GATE’ 출시",
       "summary": "로이드케이가 외부 LLM 정보 유출을 차단하는 AI 보안 게이트웨이 ‘DO-GATE’를 출시했다. 이 제품은 기업의 데이터 보안을 강화하는 데 중점을 두고 개발되었다.",
@@ -4865,38 +4833,6 @@
       "publishedAt": "2026-11-11T05:32:27.000Z",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9kZER1TlZtTkl4aEczcm1CeS1jYi1ydjhBTk0yUm85dGFmUVVmMFQtbG4wQk5ROXRldmlpcEtNWm83RGQtelE?oc=5",
       "collectedAt": "2026-11-16"
-    },
-    {
-      "category": "ai",
-      "title": "BotPsy: 서브 억 파라미터 에이전틱 언어 모델을 갖춘 온디바이스 개인 비서",
-      "summary": "BotPsy는 서브 억 파라미터를 가진 언어 모델을 활용한 개인 비서 시스템이다. 이 시스템은 사용자 기기에서 직접 작동하여 개인화된 지원을 제공한다.",
-      "summary_full": "BotPsy는 서브 억 파라미터 에이전틱 언어 모델을 기반으로 한 온디바이스 개인 비서이다. 이 모델은 사용자의 요구를 이해하고 적절한 응답을 생성하는 능력을 갖추고 있다. 개인 비서 기능은 사용자의 기기에서 직접 실행되므로 데이터 프라이버시를 강화한다. BotPsy는 다양한 개인화된 서비스를 제공하여 사용자 경험을 향상시키는 데 초점을 맞추고 있다.",
-      "keywords": [
-        "BotPsy",
-        "개인 비서",
-        "언어 모델"
-      ],
-      "source": "HuggingFace Blog",
-      "date": "11월 11일",
-      "publishedAt": "2026-11-11T05:01:16.000Z",
-      "url": "https://huggingface.co/blog/qvac/botpsy",
-      "collectedAt": "2026-11-12"
-    },
-    {
-      "category": "frontend",
-      "title": "CSS 최적화: 선언을 한 번만 사용하는 것이 여전히 효과적인가?",
-      "summary": "DRY 원칙에서 영감을 받은 CSS 선언 반복 감소 기법이 여전히 유효한 최적화 전략인지에 대한 논의이다.",
-      "summary_full": "CSS 선언을 한 번만 사용하는 기법이 여전히 유효한지에 대한 질문을 다룬다. 이 기법은 CSS 코드의 중복을 줄이고 최적화를 목표로 한다. CSS-Tricks에서 처음 작성되어 발표된 이 기법은 여전히 많은 개발자들에게 관심을 받고 있다. 뉴스레터 구독을 추천한다.",
-      "keywords": [
-        "CSS 최적화",
-        "DRY 원칙",
-        "선언 반복 감소"
-      ],
-      "source": "css-tricks.com",
-      "date": "11월 10일",
-      "publishedAt": "2026-11-10T16:42:18.000Z",
-      "url": "https://css-tricks.com/css-using-declarations-just-once/",
-      "collectedAt": "2026-11-12"
     },
     {
       "category": "frontend",
@@ -4929,22 +4865,6 @@
       "publishedAt": "2026-11-09T00:00:00.000Z",
       "url": "https://www.anthropic.com/research/claude-electronics-design",
       "collectedAt": "2026-11-13"
-    },
-    {
-      "category": "design",
-      "title": "사내 UX 전문가를 위한 새로운 커뮤니티",
-      "summary": "Smashing Magazine과 함께 사내 UX 전문가를 위한 커뮤니티를 시작합니다. 이 커뮤니티는 UX 분야의 전문가들이 모여 경험과 지식을 공유하는 공간이 될 것입니다.",
-      "summary_full": "Paul Boag가 Smashing Magazine과 협력하여 사내 UX 전문가를 위한 새로운 커뮤니티를 1월에 런칭합니다. 이 커뮤니티는 UX 전문가들이 서로의 경험을 나누고, 최신 동향을 논의하는 플랫폼을 제공합니다. Boag는 Smashing Magazine에서 여러 권의 책과 기사를 집필한 경력이 있으며, 이번 프로젝트에 큰 기대를 걸고 있습니다. 새로운 커뮤니티는 UX 분야의 발전에 기여할 것으로 보입니다.",
-      "keywords": [
-        "UX",
-        "커뮤니티",
-        "Smashing Magazine"
-      ],
-      "source": "smashingmagazine.com",
-      "date": "11월 6일",
-      "publishedAt": "2026-11-06T08:00:00.000Z",
-      "url": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
-      "collectedAt": "2026-11-12"
     },
     {
       "category": "ai",
@@ -4997,8 +4917,8 @@
     {
       "category": "design",
       "title": "디자이너들이 주목하는 새로운 UX/UI 트렌드",
-      "summary": "최근 UX/UI 디자인에서 주목할 만한 새로운 트렌드가 소개되고 있다. 이 트렌드는 사용자 경험을 향상시키기 위한 혁신적인 접근 방식을 포함하고 있다.",
-      "summary_full": "디자이너들이 주목하는 새로운 UX/UI 트렌드는 사용자 중심의 디자인을 강조하고 있다. 이러한 트렌드는 기술의 발전과 함께 변화하는 사용자 요구에 부응하기 위해 지속적으로 진화하고 있다. 특히, 인터랙션 디자인과 시각적 요소의 조화가 중요한 요소로 떠오르고 있다. 이와 같은 변화는 디지털 제품의 경쟁력을 높이는 데 기여하고 있다.",
+      "summary": "최근 UX/UI 디자인에서 주목받고 있는 새로운 트렌드를 소개한다. 이 트렌드는 사용자 경험을 향상시키기 위한 혁신적인 접근 방식을 포함하고 있다.",
+      "summary_full": "디자이너들이 주목하는 새로운 UX/UI 트렌드는 사용자의 요구를 충족시키기 위해 지속적으로 발전하고 있다. 이러한 트렌드는 직관적인 인터페이스와 시각적 요소의 조화를 강조한다. 또한, 사용자 피드백을 반영한 디자인 개선이 중요한 요소로 자리잡고 있다. 이와 같은 변화는 더욱 몰입감 있는 사용자 경험을 제공하기 위한 노력의 일환이다.",
       "keywords": [
         "UX/UI 디자인",
         "트렌드",
@@ -5008,23 +4928,23 @@
       "date": "8월 3일",
       "publishedAt": "2026-08-03T07:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Cb2Y4dXVSZWNmYUwzMVNpWjZEY2hPWUJoc2NxZkhfNGRPU2VUbFhJNkc0OXBocmNlcXZ2bEIyQnZhNFZ3Z3JCUzN6WDFRbzB2bmc?oc=5",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
     },
     {
       "category": "design",
       "title": "죽은 언어를 위한 디자인",
-      "summary": "모든 언어 앱은 라틴어를 위한 교육 방법을 계승했다. 그 이유를 이해하는 것이 앱이 가르치는 것보다 더 유용한 디자인 교훈이다.",
-      "summary_full": "1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이 시험을 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경이 현재 언어 앱의 디자인에 영향을 미쳤다. 따라서 언어 학습의 기초를 이해하는 것이 중요하다.",
+      "summary": "모든 언어 앱은 라틴어를 위해 만들어진 교수법을 계승했다. 그 이유를 이해하는 것이 앱이 가르치는 것보다 더 유용한 디자인 교훈이다.",
+      "summary_full": "모든 언어 앱은 라틴어를 위해 만들어진 교수법을 계승했다. 1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이를 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경을 이해하는 것이 앱이 가르치는 것보다 더 유용한 디자인 교훈이다.",
       "keywords": [
         "언어 앱",
         "라틴어",
-        "교육 방법"
+        "교수법"
       ],
       "source": "alistapart.com",
       "date": "6월 30일",
       "publishedAt": "2026-06-30T16:22:27.000Z",
       "url": "https://alistapart.com/article/designed-for-a-dead-language/",
-      "collectedAt": "2026-12-12"
+      "collectedAt": "2026-12-13"
     }
   ]
 }
