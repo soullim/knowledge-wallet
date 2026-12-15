@@ -1,54 +1,280 @@
 {
-  "updated": "2026년 12월 14일 PM 12:30",
-  "count": 305,
+  "updated": "2026년 12월 15일 PM 06:23",
+  "count": 313,
   "articles": [
+    {
+      "category": "frontend",
+      "title": "2026년 10월 오픈 소스 워드프레스 기여 요약",
+      "summary": "이번 달 21개의 저장소에서 71개의 PR이 병합되었습니다. 총 23,809개의 코드 변경이 이루어졌습니다.",
+      "summary_full": "2026년 10월 동안 21개의 저장소에서 71개의 병합된 PR이 있었습니다. 이로 인해 총 23,809개의 코드 변경이 발생했습니다. 대부분의 변경은 작은 세부사항이 실제 문제를 일으켰기 때문입니다. 코드에서 잊혀진 작은 값들이 문제를 일으켰습니다.",
+      "keywords": [
+        "오픈 소스",
+        "워드프레스",
+        "코드 변경"
+      ],
+      "source": "dev.to",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T18:22:49.000Z",
+      "url": "https://dev.to/faisalahammad/71-merged-prs-across-21-repos-my-october-2026-open-source-wordpress-recap-4he5",
+      "collectedAt": "2026-12-15"
+    },
     {
       "category": "industry",
       "title": "LOOM으로 디자인하기",
-      "summary": "Figma 대신 LOOM을 활용하여 디자인하는 방법을 소개한다. LOOM은 팀원들이 같은 맥락에서 디자인할 수 있도록 돕는 도구이다.",
-      "summary_full": "이 글에서는 Figma 대신 LOOM을 사용하여 디자인하는 과정을 설명한다. LOOM은 팀원들이 동일한 이해를 바탕으로 디자인 작업을 수행할 수 있게 해준다. 이를 통해 더 나은 협업과 창의적인 결과물을 도출할 수 있다. LOOM의 기능과 활용 사례를 통해 디자인 프로세스를 개선할 수 있는 방법을 제시한다.",
+      "summary": "Figma 대신 LOOM을 사용하여 디자인하는 방법을 소개한다. LOOM은 모두가 같은 맥락으로 디자인할 수 있는 기반을 제공한다.",
+      "summary_full": "이 글에서는 Figma 대신 LOOM을 활용하여 디자인하는 과정을 설명한다. LOOM은 팀원들이 동일한 이해를 바탕으로 디자인할 수 있도록 돕는 도구이다. 이를 통해 더 나은 협업과 창의적인 결과물을 도출할 수 있다. LOOM의 제작 과정을 통해 디자인의 새로운 가능성을 탐구한다.",
       "keywords": [
         "LOOM",
         "디자인",
         "협업"
       ],
       "source": "오늘의집 Culture",
-      "date": "12월 14일",
-      "publishedAt": "2026-12-14T12:29:39.784Z",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T18:21:37.185Z",
       "url": "https://www.bucketplace.com/post/2026-12-02-%EC%9E%98-%EB%A7%8C%EB%93%A0-%ED%99%94%EB%A9%B4-%EB%A7%90%EA%B3%A0-%EC%9A%B0%EB%A6%AC-%ED%99%94%EB%A9%B4-figma-%EB%A7%90%EA%B3%A0-loom%EC%9C%BC%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EA%B8%B0/",
-      "collectedAt": "2026-12-14"
+      "collectedAt": "2026-12-15"
     },
     {
       "category": "design",
       "title": "데일리 프롬프트 전체",
-      "summary": "데일리 프롬프트의 모든 내용을 다룹니다. 다양한 주제와 아이디어를 제공합니다.",
-      "summary_full": "데일리 프롬프트는 창의력을 자극하는 다양한 질문과 주제를 제공합니다. 이 자료는 글쓰기, 예술, 자기 성찰 등 여러 분야에서 활용될 수 있습니다. 매일 새로운 프롬프트를 통해 지속적인 영감을 받을 수 있습니다. 독자들은 자신의 생각과 감정을 표현하는 데 도움을 받을 수 있습니다.",
+      "summary": "데일리 프롬프트의 모든 내용을 포함하고 있습니다. 다양한 주제와 아이디어를 제공합니다.",
+      "summary_full": "데일리 프롬프트는 창의적인 글쓰기와 사고를 촉진하기 위한 다양한 주제를 제시합니다. 이 자료는 매일 새로운 아이디어를 제공하여 사용자가 자신의 생각을 표현하도록 돕습니다. 각 프롬프트는 독창적인 접근 방식을 장려하며, 다양한 분야에서 활용될 수 있습니다. 이를 통해 사용자들은 자신의 글쓰기 능력을 향상시킬 수 있습니다.",
       "keywords": [
         "프롬프트",
         "창의력",
         "글쓰기"
       ],
       "source": "Secondbrush Blog",
-      "date": "12월 14일",
-      "publishedAt": "2026-12-14T12:29:34.840Z",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T18:21:31.720Z",
       "url": "https://blog.secondbrush.co.kr/tag/daily-prompt/",
-      "collectedAt": "2026-12-14"
+      "collectedAt": "2026-12-15"
     },
     {
       "category": "design",
-      "title": "AI, 2028년 말 인간 능가 전망",
-      "summary": "앤트로픽 연구진은 2028년 말까지 AI가 대부분의 인지 과제에서 최고의 인간 능력을 초월할 것으로 예상하고 있다.",
-      "summary_full": "앤트로픽 연구진이 발표한 보고서에 따르면, AI는 2028년 말까지 다양한 인지 과제에서 인간의 능력을 뛰어넘을 것으로 보인다. 이는 AI 기술의 급속한 발전과 관련이 있으며, 향후 인공지능의 역할이 더욱 중요해질 것이라는 전망을 제시한다. 연구진은 이러한 변화가 사회에 미치는 영향에 대해서도 논의하고 있다. AI의 발전이 인간의 일자리와 생활 방식에 어떤 영향을 미칠지에 대한 우려도 커지고 있다.",
+      "title": "AI, 2028년까지 인간 능가 전망",
+      "summary": "앤트로픽 연구진은 2028년 말까지 AI가 대부분의 인지 과제에서 최고 인간을 능가할 것으로 예상하고 있다.",
+      "summary_full": "앤트로픽 연구진은 AI의 발전 속도가 빠르며, 2028년 말까지 AI가 인간의 인지 능력을 초월할 것이라고 전망하고 있다. 이는 다양한 분야에서 AI의 활용이 증가할 것임을 시사한다. 연구진은 AI의 성능 향상이 인간의 인지 과제를 넘어서게 될 것이라고 강조하고 있다. 이러한 예측은 AI 기술의 발전과 사회적 영향에 대한 논의를 촉발할 것으로 보인다.",
       "keywords": [
         "AI",
         "인지 과제",
         "앤트로픽"
       ],
       "source": "TMSS 매거진",
-      "date": "12월 14일",
-      "publishedAt": "2026-12-14T12:29:30.112Z",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T18:21:27.065Z",
       "url": "https://tmssmag.com/article/anthropic-ai-acceleration-2028-risk-report-model-7",
-      "collectedAt": "2026-12-14"
+      "collectedAt": "2026-12-15"
+    },
+    {
+      "category": "trend",
+      "title": "AI VTuber 캐릭터 디자인 준비하기",
+      "summary": "Live2D 모델링을 위한 AI VTuber 캐릭터 디자인 준비 방법을 설명한다.",
+      "summary_full": "이 기사에서는 Live2D 모델링을 위해 AI VTuber 캐릭터 디자인을 어떻게 준비하는지에 대한 단계별 가이드를 제공한다. 디자인 요소와 기술적 요구사항을 고려하여 효과적인 캐릭터를 만드는 방법을 다룬다. 또한, 성공적인 모델링을 위한 팁과 주의사항도 포함되어 있다.",
+      "keywords": [
+        "AI VTuber",
+        "Live2D",
+        "캐릭터 디자인"
+      ],
+      "source": "dev.to",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T18:12:33.000Z",
+      "url": "https://dev.to/tabi-110/how-to-prepare-an-ai-vtuber-character-design-for-live2d-modeling-1dln",
+      "collectedAt": "2026-12-15"
+    },
+    {
+      "category": "industry",
+      "title": "굿파이어, AI 모델 분석을 위해 2억 달러 투자 유치",
+      "summary": "굿파이어가 AI 모델의 내부 작동 방식을 연구하기 위해 2억 달러의 시리즈 C 투자를 유치했다. 이 회사는 21억 달러의 기업 가치를 평가받으며, 자금을 컴퓨팅 및 인력 확보에 사용할 예정이다.",
+      "summary_full": "굿파이어는 AI 모델의 내부 작동 방식을 연구하는 회사로, NEA 주도로 2억 달러의 시리즈 C 투자를 유치했다. 이로써 굿파이어의 기업 가치는 21억 달러에 달한다. 회사는 자금을 컴퓨팅 자원 및 인력 확보에 사용할 계획이며, 최소 1천만 달러를 오픈 웨이트 Qwen 모델의 역설계에 투자할 예정이다. OpenAI는 이미 굿파이어의 연구자들이 자사의 모델을 분석하도록 하고 있다.",
+      "keywords": [
+        "굿파이어",
+        "AI 모델",
+        "투자 유치"
+      ],
+      "source": "thenextweb.com",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T18:05:46.000Z",
+      "url": "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability",
+      "collectedAt": "2026-12-15"
+    },
+    {
+      "category": "ai",
+      "title": "Lyria 4: 음악 생성의 공동 제작으로의 진화",
+      "summary": "Lyria 4는 음악 생성 기술을 공동 제작으로 발전시키는 프로젝트이다. 이 시스템은 사용자와 협력하여 창의적인 음악을 만들어내는 데 중점을 둔다.",
+      "summary_full": "Lyria 4는 음악 생성 기술을 공동 제작으로 발전시키는 혁신적인 프로젝트이다. 이 시스템은 사용자가 음악을 만들 때 더 많은 참여를 할 수 있도록 설계되었다. 사용자는 Lyria 4와 협력하여 창의적인 음악을 만들어내는 데 중점을 둔다. 이는 음악 제작의 새로운 패러다임을 제시하는 중요한 발전이다.",
+      "keywords": [
+        "음악 생성",
+        "공동 제작",
+        "Lyria 4"
+      ],
+      "source": "Google DeepMind Blog",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "collectedAt": "2026-12-15"
+    },
+    {
+      "category": "ai",
+      "title": "NVIDIA Kumo-Labs의 표 형식 언어 예측 모델",
+      "summary": "NVIDIA Kumo-Labs의 새로운 모델은 대규모 언어 모델(LLMs)에 표 형식의 맥락 학습 기능을 도입합니다. 이 기술은 데이터 분석 및 예측 작업에서의 효율성을 향상시킬 수 있습니다.",
+      "summary_full": "NVIDIA Kumo-Labs는 표 형식 언어 예측 모델을 개발하여 대규모 언어 모델(LLMs)에 표 형식의 맥락 학습을 가능하게 합니다. 이 모델은 데이터의 구조적 특성을 활용하여 보다 정교한 예측을 수행할 수 있도록 설계되었습니다. 이를 통해 데이터 분석 및 예측 작업의 효율성을 크게 향상시킬 수 있습니다. 이러한 혁신은 다양한 산업 분야에서 데이터 처리 방식을 변화시킬 것으로 기대됩니다.",
+      "keywords": [
+        "NVIDIA",
+        "Kumo-Labs",
+        "표 형식 언어 예측 모델"
+      ],
+      "source": "HuggingFace Blog",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "collectedAt": "2026-12-15"
+    },
+    {
+      "category": "ai",
+      "title": "판단의 버블",
+      "summary": "Hemanth Asirvatham과 Elliott Mokski는 초지능 AI가 존재하더라도 조언을 받는 비용이 인간의 판단 여지를 남긴 이유를 탐구한다.",
+      "summary_full": "이 글에서는 초지능 AI가 발전함에 따라 인간의 판단이 여전히 중요한 이유를 다룬다. 조언을 받는 비용이 인간의 결정 과정에 미치는 영향을 분석한다. AI가 모든 것을 해결할 수 있는 시대에도 인간의 경험과 직관이 필요한 순간이 존재한다. 결국, 인간과 AI의 조화로운 관계를 모색하는 것이 중요하다.",
+      "keywords": [
+        "AI",
+        "인간 판단",
+        "조언 비용"
+      ],
+      "source": "OpenAI News",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "collectedAt": "2026-12-15"
+    },
+    {
+      "category": "trend",
+      "title": "카쉬 파텔, 의회가 FBI의 무차별 감시를 갱신하면 민주당에 감사해야",
+      "summary": "FBI 국장이 감사관을 배제하고 자신을 보도한 기자를 겨냥했다. 공화당이 오늘 투표에서 민주당의 도움이 필요하다.",
+      "summary_full": "FBI 국장이 감사관을 배제하고 자신을 보도한 기자를 겨냥하는 사건이 발생했다. 이번 사건은 FBI의 미국인 통신에 대한 무차별 감시 연장을 위한 공화당의 노력과 관련이 있다. 공화당은 이를 위해 민주당의 지지가 필요하다. 오늘 투표에서 이 문제가 중요한 쟁점으로 떠오르고 있다.",
+      "keywords": [
+        "FBI",
+        "무차별 감시",
+        "민주당",
+        "공화당",
+        "카쉬 파텔"
+      ],
+      "source": "wired.com",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T17:24:20.000Z",
+      "url": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
+      "collectedAt": "2026-12-15"
+    },
+    {
+      "category": "frontend",
+      "title": "프레임 크기 조정",
+      "summary": "frame-sizing CSS 속성은 <iframe>의 가로 또는 세로 크기를 포함된 문서의 크기로 설정합니다. 이 속성은 CSS-Tricks에서 처음 작성되고 발표되었습니다.",
+      "summary_full": "frame-sizing CSS 속성은 <iframe>의 가로 또는 세로 크기를 포함된 문서의 크기로 조정하는 기능을 제공합니다. 이 속성은 웹 개발에서 iframe의 크기를 자동으로 조정할 수 있도록 도와줍니다. frame-sizing은 CSS-Tricks에서 처음 소개되었으며, 웹 개발자들에게 유용한 정보를 제공합니다. 뉴스레터 구독을 권장합니다.",
+      "keywords": [
+        "CSS",
+        "iframe",
+        "웹 개발"
+      ],
+      "source": "css-tricks.com",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T14:50:05.000Z",
+      "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "collectedAt": "2026-12-15"
+    },
+    {
+      "category": "ai",
+      "title": "Kyndryl, Anthropic의 Claude Mythos 기반 AI 보안 서비스 출시",
+      "summary": "Kyndryl이 Anthropic의 Claude Mythos를 기반으로 한 새로운 AI 보안 서비스를 출시했다. 이 서비스는 기업의 사이버 보안을 강화하는 데 중점을 두고 있다.",
+      "summary_full": "Kyndryl이 Anthropic의 Claude Mythos를 활용하여 AI 보안 서비스를 새롭게 선보였다. 이 서비스는 인공지능 기술을 통해 기업의 사이버 보안을 강화하는 데 중점을 두고 있으며, 최신 기술을 적용하여 보다 효과적인 보안 솔루션을 제공한다. Kyndryl은 이 서비스를 통해 고객의 데이터 보호와 위협 대응 능력을 향상시키고자 한다. 이러한 혁신적인 접근은 AI 기술의 발전과 함께 기업의 보안 환경을 개선하는 데 기여할 것으로 기대된다.",
+      "keywords": [
+        "Kyndryl",
+        "AI 보안 서비스",
+        "Claude Mythos"
+      ],
+      "source": "Google News Anthropic",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QUGx0WThIWElfVUZsZG81N0tiYW5vaE16T0FKYmRNTlBsa3YyQ2pmd3NVMlhpQ3FRWXJjeHVmanYxcEpWSkMyYU5SRlNhZnU0Tm1XYmI3TXlrancyX1ZzWGExajZ4OVhZNlNTSVFMaU4?oc=5",
+      "collectedAt": "2026-12-15"
+    },
+    {
+      "category": "industry",
+      "title": "로그프레소, AI 관제로 오픈 XDR 결합해 자율 방어 추진",
+      "summary": "로그프레소는 AI를 활용해 사이버 공격에 대한 자율 방어 시스템을 개발하고 있다. 이 시스템은 공격을 분석하고 탐지 규칙을 개선하여 기업의 보안 대응 속도를 높이는 것을 목표로 한다.",
+      "summary_full": "로그프레소는 오픈 XDR에 AI 관제를 결합하여 2027년까지 자율 방어 시스템을 추진할 계획이다. 양봉열 대표는 사이버 공격의 속도와 범위가 증가하고 있지만 기업의 대응은 여전히 느리다고 지적했다. AI는 보안 장비가 놓친 공격을 스스로 분석하고 탐지 규칙을 보완하는 역할을 맡게 된다. 이를 통해 기업은 보안 패치의 호환성 문제를 해결하고 신속하게 대응할 수 있을 것으로 기대된다.",
+      "keywords": [
+        "로그프레소",
+        "AI 관제",
+        "사이버 보안"
+      ],
+      "source": "바이라인네트워크",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T13:32:55.000Z",
+      "url": "https://byline.network/2026/12/15-691/",
+      "collectedAt": "2026-12-15"
+    },
+    {
+      "category": "design",
+      "title": "실제 기기에서 모바일 애플리케이션 디버깅",
+      "summary": "모바일 애플리케이션 개발의 중요한 부분은 버그를 찾아 수정하는 것입니다. 디버깅은 다양한 기기와 운영 체제, 네트워크 조건에서 애플리케이션의 올바른 동작을 검증하는 데 중요한 역할을 합니다.",
+      "summary_full": "모바일 애플리케이션 개발은 버그를 찾아 수정하는 것이 핵심입니다. 디버깅은 애플리케이션이 다양한 기기와 운영 체제, 네트워크 조건에서 올바르게 작동하는지를 확인하는 과정입니다. 실제 기기에서의 디버깅 프로세스를 탐구하기 전에, 개발자들은 여러 가지 도구와 기법을 활용해야 합니다. 이러한 과정은 사용자에게 영향을 미치기 전에 문제를 해결하는 데 필수적입니다.",
+      "keywords": [
+        "모바일 애플리케이션",
+        "디버깅",
+        "실제 기기"
+      ],
+      "source": "smashingmagazine.com",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+      "collectedAt": "2026-12-15"
+    },
+    {
+      "category": "figma",
+      "title": "ChatGPT 브레인스토밍으로 팀과 아이디어 통합하기",
+      "summary": "FigJam에서 ChatGPT를 활용하여 팀과 아이디어를 모으고 요구 사항을 조율합니다. 실시간으로 팀과 협업하며 아이디어를 발전시킬 수 있습니다.",
+      "summary_full": "FigJam에서 ChatGPT를 사용하여 팀과 아이디어를 통합하고 요구 사항을 명확히 합니다. Slides를 통해 계획을 공유하고, 실시간으로 팀원들과 협업할 수 있습니다. 캔버스에서 ChatGPT와 함께 작업하며 아이디어를 발전시켜 나갑니다. 팀원들을 초대하여 함께 브레인스토밍을 진행할 수 있습니다.",
+      "keywords": [
+        "브레인스토밍",
+        "팀 협업",
+        "ChatGPT"
+      ],
+      "source": "Figma Release Notes",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://www.figma.com/release-notes/",
+      "collectedAt": "2026-12-15"
+    },
+    {
+      "category": "ai",
+      "title": "안트로픽 경제 지수 보고서: 숨겨진 흐름",
+      "summary": "AI에 더 노출된 미국 산업에서 노동 생산성이 빠르게 성장하고 있다. 현재 AI는 실업률이나 임금에 뚜렷한 영향을 미치지 않고 있지만, 경력 계획과 직무는 변화하고 있다.",
+      "summary_full": "안트로픽 경제 지수 보고서에서는 AI에 더 노출된 미국 산업의 노동 생산성이 빠르게 증가하고 있다고 언급하고 있다. 그러나 AI가 이러한 변화의 유일한 원인은 아닐 수 있다. 현재까지 AI는 실업률이나 임금에 뚜렷한 영향을 미치지 않았지만, 경력 계획과 직무는 변화하고 있는 상황이다. 이는 AI의 도입이 노동 시장에 미치는 잠재적 영향을 시사한다.",
+      "keywords": [
+        "AI",
+        "노동 생산성",
+        "경제 지수"
+      ],
+      "source": "Anthropic Research",
+      "date": "12월 15일",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "collectedAt": "2026-12-15"
+    },
+    {
+      "category": "industry",
+      "title": "커튼 뒤에서: 게임화와 AI에서 투명성의 중요성",
+      "summary": "시스템의 작동 방식을 이해하지 못하면 사람들은 신뢰할 수 없고 선택할 수 없다. 따라서 투명성은 게임화와 AI의 신뢰성을 높이는 데 필수적이다.",
+      "summary_full": "사람들이 시스템의 작동 방식을 이해하지 못하면 신뢰를 구축할 수 없다. 이는 결국 선택의 자유를 제한하게 된다. 게임화와 AI에서의 투명성은 사용자와의 신뢰를 형성하는 데 중요한 요소이다. 따라서 시스템의 투명성을 높이는 것이 필요하다.",
+      "keywords": [
+        "투명성",
+        "게임화",
+        "AI"
+      ],
+      "source": "uxdesign.cc",
+      "date": "12월 14일",
+      "publishedAt": "2026-12-14T21:16:33.000Z",
+      "url": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
+      "collectedAt": "2026-12-15"
     },
     {
       "category": "frontend",
@@ -692,35 +918,19 @@
     },
     {
       "category": "frontend",
-      "title": "AI 시대, 디자이너의 역량을 평가하는 과제 만들기",
-      "summary": "토스 디자인 챕터는 경력이나 포트폴리오 없이 과제로 디자이너를 선발하는 챌린지를 개최했다. '여러 사람의 일정을 조율하는 캘린더'를 주제로 한 과제를 통해 지원자의 역량을 평가했다.",
-      "summary_full": "2026년 여름, 토스 디자인 챕터는 Product Designer Challenge 2026을 열어 경력이나 포트폴리오 없이 과제로 디자이너를 선발하는 방식으로 진행했다. 지원자들은 '여러 사람의 일정을 조율하는 캘린더'를 만들어 실제로 사용할 수 있는 형태로 제출해야 했다. 600개의 다양한 캘린더가 모였고, 이를 직접 사용해 평가하는 방식으로 진행되었다. 이 글에서는 과제 기획 과정과 디자이너의 역량을 측정하기 위한 조건에 대해 이야기한다.",
+      "title": "AI 시대, 디자이너의 역량 평가 과제",
+      "summary": "토스 디자인 챕터는 경력이나 포트폴리오 없이 과제로 디자이너를 채용하는 챌린지를 열었다. 지원자들은 '여러 사람의 일정을 조율하는 캘린더'를 만들어 제출했다.",
+      "summary_full": "2026년 여름, 토스 디자인 챕터는 Product Designer Challenge 2026을 개최했다. 이 챌린지는 경력이나 포트폴리오 없이 단 하나의 과제로 디자이너를 선발하는 방식이었다. 지원자들은 '여러 사람의 일정을 조율하는 캘린더'를 실제로 사용할 수 있는 형태로 제출해야 했다. 이 글에서는 과제의 기획 과정과 디자이너의 역량을 측정하기 위한 조건에 대해 논의한다.",
       "keywords": [
-        "AI",
-        "디자인 챌린지",
-        "디자이너 역량"
+        "AI 시대",
+        "디자이너 채용",
+        "디자인 과제"
       ],
       "source": "toss.tech",
       "date": "12월 10일",
       "publishedAt": "2026-12-10T04:53:00.000Z",
       "url": "https://toss.tech/article/challenge2026",
-      "collectedAt": "2026-12-14"
-    },
-    {
-      "category": "figma",
-      "title": "피그마 에이전트로 프로토타입 탐색하기",
-      "summary": "피그마 에이전트를 사용하여 캔버스에서 프로토타입을 탐색하고 외부 에이전트와 협업할 수 있다. 디자인을 더욱 창의적으로 조정할 수 있는 기능도 제공된다.",
-      "summary_full": "피그마 에이전트를 통해 디자인 프레임을 사용하여 프로토타입을 구축할 수 있다. 에이전트에게 프레임 간의 연결을 만들도록 요청하고, 기존의 유선 프로토타입을 수정하며, 인터랙티브 컴포넌트 세트를 생성할 수 있다. 또한, 피그마의 MCP를 사용하여 프로토타입을 구축하고 편집할 수 있다. 이러한 기능들은 디자인 작업의 효율성을 높여준다.",
-      "keywords": [
-        "피그마",
-        "프로토타입",
-        "디자인"
-      ],
-      "source": "Figma Release Notes",
-      "date": "12월 10일",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "url": "https://www.figma.com/release-notes/",
-      "collectedAt": "2026-12-14"
+      "collectedAt": "2026-12-15"
     },
     {
       "category": "ai",
@@ -1799,18 +2009,18 @@
     {
       "category": "ai",
       "title": "미스트랄 충돌 역학 소개",
-      "summary": "미스트랄 충돌 역학, 일명 크래시트랄은 밀리미터 단위의 정확도로 전체 차량 충돌 궤적을 몇 초 안에 예측합니다.",
-      "summary_full": "미스트랄 충돌 역학은 차량 충돌 시뮬레이션을 혁신적으로 변화시키고 있습니다. 이 기술은 충돌 궤적을 신속하게 예측하여 안전성을 높이는 데 기여합니다. 밀리미터 단위의 정밀도로 데이터를 제공하여, 자동차 산업에서의 활용 가능성을 높이고 있습니다. 이를 통해 사고 예방 및 차량 설계 개선에 중요한 역할을 할 것으로 기대됩니다.",
+      "summary": "미스트랄 충돌 역학, 즉 크래시트랄은 밀리미터 단위의 정확도로 차량 충돌 경로를 몇 초 안에 예측합니다.",
+      "summary_full": "미스트랄 충돌 역학은 차량의 충돌 경로를 신속하게 예측하는 혁신적인 기술입니다. 이 시스템은 밀리미터 단위의 정확도로 충돌 시뮬레이션을 수행합니다. 이를 통해 사고 발생 시 차량의 반응을 보다 정확하게 분석할 수 있습니다. 결과적으로, 이 기술은 자동차 안전성을 향상시키는 데 기여할 것입니다.",
       "keywords": [
-        "충돌 역학",
+        "충돌 예측",
         "차량 안전",
-        "예측 기술"
+        "밀리미터 정확도"
       ],
       "source": "Mistral AI",
       "date": "12월 3일",
       "publishedAt": "2026-12-03T12:00:09.000Z",
       "url": "https://mistral.ai/news/mistral-crash-dynamics",
-      "collectedAt": "2026-12-14"
+      "collectedAt": "2026-12-15"
     },
     {
       "category": "ai",
@@ -2910,18 +3120,18 @@
     {
       "category": "ai",
       "title": "크래프톤, 독자 개발 LLM ‘라온-1 미니’ 출시",
-      "summary": "크래프톤이 독자적으로 개발한 LLM ‘라온-1 미니’를 출시했다. 이로 인해 AI 모델 경쟁이 본격화될 전망이다.",
-      "summary_full": "크래프톤이 새로운 LLM 모델인 ‘라온-1 미니’를 출시했다. 이 모델은 크래프톤의 독자적인 기술로 개발되었으며, AI 분야에서의 경쟁이 더욱 치열해질 것으로 예상된다. 이번 출시로 인해 다양한 기업들이 AI 모델 개발에 박차를 가할 것으로 보인다. 크래프톤은 앞으로도 지속적으로 AI 기술을 발전시킬 계획이다.",
+      "summary": "크래프톤이 자사의 독자 개발 대규모 언어 모델인 '라온-1 미니'를 출시했다. 이로 인해 AI 모델 경쟁이 본격화될 전망이다.",
+      "summary_full": "크래프톤은 새로운 대규모 언어 모델인 '라온-1 미니'를 출시했다. 이 모델은 독자적으로 개발된 것으로, AI 기술 분야에서의 경쟁을 더욱 치열하게 만들 것으로 기대된다. '라온-1 미니'는 다양한 AI 응용 프로그램에 활용될 수 있을 것으로 보인다. 크래프톤의 이번 출시는 AI 시장에서의 입지를 강화하는 중요한 계기가 될 것이다.",
       "keywords": [
         "크래프톤",
         "라온-1 미니",
-        "AI 모델 경쟁"
+        "AI 모델"
       ],
       "source": "Google News AI (KR)",
       "date": "11월 25일",
       "publishedAt": "2026-11-25T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEWF9USmtPQUdIajlhN2xSOTMyTkhTUXkydVJGREw4YlRMTG5XOWJSc3FwQVFoVno2RUd5MlU0d3hvcXBpd0tSOWM5cnpmU2lPaU9aenhSWVVzdmxTUFBKa01n?oc=5",
-      "collectedAt": "2026-12-14"
+      "collectedAt": "2026-12-15"
     },
     {
       "category": "frontend",
@@ -4562,54 +4772,6 @@
       "collectedAt": "2026-11-15"
     },
     {
-      "category": "frontend",
-      "title": "Grammarly의 5가지 무료 대안",
-      "summary": "Grammarly의 무료 대안으로 문법 검사 및 글쓰기 개선 도구를 소개합니다. LanguageTool과 같은 다양한 옵션을 통해 글을 더 매끄럽게 다듬을 수 있습니다.",
-      "summary_full": "Grammarly의 무료 대안으로는 LanguageTool과 같은 여러 도구가 있습니다. 이 도구들은 문법을 검사하고 어색한 문장을 수정하며 글을 간결하게 만드는 데 도움을 줍니다. 사용자는 이러한 도구를 통해 비용 부담 없이 글쓰기 품질을 향상시킬 수 있습니다. 다양한 기능을 제공하는 무료 대안들을 활용해 보세요.",
-      "keywords": [
-        "Grammarly",
-        "무료 대안",
-        "문법 검사"
-      ],
-      "source": "dev.to",
-      "date": "11월 14일",
-      "publishedAt": "2026-11-14T04:56:42.000Z",
-      "url": "https://dev.to/usamafarooq/5-free-alternatives-to-grammarly-5b52",
-      "collectedAt": "2026-11-14"
-    },
-    {
-      "category": "trend",
-      "title": "브랜드 팔레트를 헥스에서 OKLCH로 변환하기",
-      "summary": "Tailwind v4의 기본 색상과 shadcn/ui의 테마 변수는 oklch()로 작성된다. 헥스에서 변환할 때의 수학적 과정과 결과를 살펴본다.",
-      "summary_full": "Tailwind v4의 기본 색상과 shadcn/ui의 테마 변수는 oklch()로 작성되어 있다. 브랜드 팔레트가 헥스에 있을 경우, 언젠가는 이를 변환해야 한다. 온라인 변환기도 있지만, 수학적 과정을 직접 확인하고 싶어서 작은 변환기를 만들었다. 이 과정에서 얻은 결과는 내가 잘 알고 있는 팔레트와 비교하여 유용한 통찰을 제공했다.",
-      "keywords": [
-        "브랜드 팔레트",
-        "OKLCH",
-        "색상 변환"
-      ],
-      "source": "dev.to",
-      "date": "11월 14일",
-      "publishedAt": "2026-11-14T04:45:49.000Z",
-      "url": "https://dev.to/casper_tran_59c6a8b1e1f3d/converting-a-brand-palette-from-hex-to-oklch-and-what-the-numbers-do-and-dont-tell-you-348o",
-      "collectedAt": "2026-11-14"
-    },
-    {
-      "category": "trend",
-      "title": "FAA 전국적 지상 정지 종료",
-      "summary": "5시간의 고난이 금요일 저녁에 끝났다. 비행기는 다시 이륙할 수 있지만, 정지의 여파는 주말 내내 계속될 것이다.",
-      "summary_full": "FAA의 전국적 지상 정지가 5시간 만에 종료되었다. 금요일 저녁부터 비행기 이륙이 재개되지만, 그로 인한 영향은 주말 내내 지속될 것으로 예상된다. 항공사들은 정지로 인해 발생한 지연과 취소를 처리해야 할 것이다. 승객들은 여행 계획에 차질이 없도록 주의해야 한다.",
-      "keywords": [
-        "FAA",
-        "지상 정지",
-        "항공사"
-      ],
-      "source": "wired.com",
-      "date": "11월 14일",
-      "publishedAt": "2026-11-14T01:46:40.000Z",
-      "url": "https://www.wired.com/story/the-faa-nationwide-ground-stop-is-over/",
-      "collectedAt": "2026-11-14"
-    },
-    {
       "category": "industry",
       "title": "결정 극장인가, 결정 디자인인가?",
       "summary": "AI는 정보를 쉽게 만들었지만 결정을 간단하게 하지는 못했다. 우리는 지식을 쌓는 것에서 결정을 소유하는 것으로 역할이 변화하고 있다.",
@@ -4624,22 +4786,6 @@
       "publishedAt": "2026-11-13T23:51:42.000Z",
       "url": "https://uxdesign.cc/decision-theatre-or-decision-design-f1604f178685?source=rss----138adf9c44c---4",
       "collectedAt": "2026-11-16"
-    },
-    {
-      "category": "industry",
-      "title": "Nvidia와 Dyania, 병원 서버에 AI 차트 리뷰 도입",
-      "summary": "Dyania Health의 Synapsis AI가 클리블랜드 클리닉의 심장 판막 환자 기록을 분석했다. 이 데이터는 교체 판막의 실패 시점을 예측하는 모델을 구축하는 데 사용되었다.",
-      "summary_full": "Dyania Health의 Synapsis AI는 7,800명 이상의 클리블랜드 클리닉 심장 판막 환자의 기록을 병원 자체의 Nvidia 서버에서 검토했다. 이 AI 시스템은 16년 이상의 기록을 분석하여 교체 판막의 실패 시점을 예측하는 모델을 구축했다. 그러나 모든 결정은 여전히 의사가 내린다. 이 이야기는 The Next Web에서 계속됩니다.",
-      "keywords": [
-        "Nvidia",
-        "Dyania Health",
-        "AI 차트 리뷰"
-      ],
-      "source": "thenextweb.com",
-      "date": "11월 13일",
-      "publishedAt": "2026-11-13T20:56:44.000Z",
-      "url": "https://thenextweb.com/news/dyania-health-synapsis-ai-cleveland-clinic-nvidia-hospital",
-      "collectedAt": "2026-11-14"
     },
     {
       "category": "ai",
@@ -4688,22 +4834,6 @@
       "publishedAt": "2026-11-13T14:05:24.000Z",
       "url": "https://css-tricks.com/2027-front-end-black-friday-deals/",
       "collectedAt": "2026-11-16"
-    },
-    {
-      "category": "ai",
-      "title": "앤트로픽, 제조업용 '클로드' 출시",
-      "summary": "앤트로픽이 제조업을 위한 AI 모델 '클로드'를 출시했다. 이는 오픈AI와의 산업별 AI 시장 경쟁을 더욱 확대할 것으로 보인다.",
-      "summary_full": "앤트로픽이 새로운 AI 모델 '클로드'를 제조업에 맞춰 출시했다. 이 모델은 다양한 제조업체들이 활용할 수 있도록 설계되었다. 앤트로픽의 이번 출시는 오픈AI와의 경쟁을 심화시키며, 산업별 AI 시장에서의 입지를 강화할 것으로 예상된다. 이러한 경쟁은 AI 기술 발전에 긍정적인 영향을 미칠 것으로 기대된다.",
-      "keywords": [
-        "앤트로픽",
-        "클로드",
-        "AI 모델"
-      ],
-      "source": "Google News Anthropic",
-      "date": "11월 13일",
-      "publishedAt": "2026-11-13T09:03:44.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCaElYVmlvWFc4NHE3NGpTZTBNaGdTdVVDcldVdVA1bEJqaWFBeThRZHRPQVBIOXl6ZUx6OXp5YWZoX3B5MmdLVmQzc0lpT0stNGpFQkhVR0M2UkVpNGhoYXN2dTAtcUN3dGc?oc=5",
-      "collectedAt": "2026-11-14"
     },
     {
       "category": "industry",
@@ -4868,8 +4998,8 @@
     {
       "category": "design",
       "title": "디자이너들이 주목하는 새로운 UX/UI 트렌드",
-      "summary": "최근 UX/UI 디자인에서 주목받고 있는 새로운 트렌드를 소개한다. 이 트렌드는 사용자 경험을 향상시키기 위한 혁신적인 접근 방식을 포함하고 있다.",
-      "summary_full": "디자이너들이 현재 주목하고 있는 UX/UI 트렌드에 대한 분석을 제공한다. 이 트렌드는 사용자 경험을 개선하고, 인터페이스의 직관성을 높이기 위한 다양한 전략을 포함하고 있다. 또한, 최신 기술과 디자인 원칙을 결합하여 더욱 매력적인 사용자 경험을 창출하는 방법을 다룬다. 이러한 트렌드는 앞으로의 디자인 방향성을 제시하는 중요한 요소로 작용할 것이다.",
+      "summary": "최근 UX/UI 디자인에서 주목할 만한 새로운 트렌드가 등장하고 있다. 이 트렌드는 사용자 경험을 향상시키기 위한 혁신적인 접근 방식을 포함하고 있다.",
+      "summary_full": "디자이너들은 최신 UX/UI 트렌드에 주목하고 있으며, 이는 사용자 경험을 극대화하기 위한 다양한 방법론을 제시하고 있다. 새로운 디자인 요소와 기술이 결합되어 사용자와의 상호작용을 더욱 매끄럽고 직관적으로 만들어준다. 이러한 트렌드는 특히 모바일 환경에서 더욱 두드러지며, 사용자 맞춤형 경험을 제공하는 데 중점을 두고 있다. 따라서 디자이너들은 이러한 변화를 반영하여 더욱 창의적이고 효과적인 디자인 솔루션을 모색해야 한다.",
       "keywords": [
         "UX/UI",
         "디자인 트렌드",
@@ -4879,13 +5009,13 @@
       "date": "8월 3일",
       "publishedAt": "2026-08-03T07:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Cb2Y4dXVSZWNmYUwzMVNpWjZEY2hPWUJoc2NxZkhfNGRPU2VUbFhJNkc0OXBocmNlcXZ2bEIyQnZhNFZ3Z3JCUzN6WDFRbzB2bmc?oc=5",
-      "collectedAt": "2026-12-14"
+      "collectedAt": "2026-12-15"
     },
     {
       "category": "design",
       "title": "죽은 언어를 위한 디자인",
-      "summary": "모든 언어 앱은 라틴어를 위해 만들어진 교수법을 계승했다. 그 이유를 이해하는 것이 앱이 가르치는 것보다 더 유용한 디자인 교훈이다.",
-      "summary_full": "모든 언어 앱은 라틴어를 위해 만들어진 교수법을 계승했다. 1788년 프로이센은 대학과 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이를 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경을 이해하는 것이 앱이 가르치는 것보다 더 유용한 디자인 교훈이다.",
+      "summary": "모든 언어 앱은 라틴어를 위해 개발된 교수법을 계승했다. 이러한 배경을 이해하는 것이 앱이 가르치는 것보다 더 유용한 디자인 교훈이 된다.",
+      "summary_full": "1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 학생들은 이를 통과하기 위해 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경이 현재의 언어 학습 앱 디자인에 미친 영향을 이해하는 것이 중요하다. 이는 언어 교육 방법론의 발전을 이해하는 데 도움을 준다.",
       "keywords": [
         "언어 앱",
         "라틴어",
@@ -4895,7 +5025,7 @@
       "date": "6월 30일",
       "publishedAt": "2026-06-30T16:22:27.000Z",
       "url": "https://alistapart.com/article/designed-for-a-dead-language/",
-      "collectedAt": "2026-12-14"
+      "collectedAt": "2026-12-15"
     }
   ]
 }
