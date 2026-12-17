@@ -1,7 +1,199 @@
 {
-  "updated": "2026년 12월 16일 AM 11:01",
-  "count": 310,
+  "updated": "2026년 12월 17일 AM 04:43",
+  "count": 308,
   "articles": [
+    {
+      "category": "industry",
+      "title": "이사떡 캠페인으로 첫인사 디자인하기",
+      "summary": "오늘의집이 이웃에게 건네는 첫인사를 디자인하는 이사떡 캠페인을 진행한다. 이 캠페인은 새로운 이웃과의 관계를 더욱 따뜻하게 만들어주는 것을 목표로 한다.",
+      "summary_full": "오늘의집은 이웃에게 건네는 첫인사를 디자인하기 위해 이사떡 캠페인을 제작하였다. 이 캠페인은 이사하는 사람들에게 이웃과의 관계를 더욱 돈독히 할 수 있는 기회를 제공한다. 이사떡은 전통적인 의미를 담고 있어 이웃과의 소통을 촉진하는 역할을 한다. 이를 통해 새로운 이웃과의 따뜻한 관계 형성을 도모하고자 한다.",
+      "keywords": [
+        "이사떡",
+        "첫인사",
+        "이웃 관계"
+      ],
+      "source": "오늘의집 Culture",
+      "date": "12월 17일",
+      "publishedAt": "2026-12-17T04:41:47.434Z",
+      "url": "https://www.bucketplace.com/post/2026-11-09-%EC%9D%B4%EC%9B%83%EC%97%90%EA%B2%8C-%EA%B1%B4%EB%84%A4%EB%8A%94-%EC%B2%AB%EC%9D%B8%EC%82%AC%EB%A5%BC-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%9C%EB%8B%A4%EB%A9%B4/",
+      "collectedAt": "2026-12-17"
+    },
+    {
+      "category": "design",
+      "title": "AI, 2028년 말 인간 능가 전망",
+      "summary": "앤트로픽 연구진은 2028년 말 AI가 대부분의 인지 과제에서 최고 인간을 능가할 것으로 예상하고 있다.",
+      "summary_full": "앤트로픽 연구진은 AI 기술의 발전 속도를 고려할 때, 2028년 말에는 AI가 인간의 인지 능력을 초월할 것이라고 전망하고 있다. 이 연구는 AI의 성능 향상이 인간의 지능을 뛰어넘는 시점을 예측하는 데 중점을 두고 있다. AI의 발전은 다양한 분야에 큰 영향을 미칠 것으로 보인다. 따라서 이러한 변화에 대한 준비가 필요하다는 의견이 제기되고 있다.",
+      "keywords": [
+        "AI",
+        "인지 과제",
+        "앤트로픽"
+      ],
+      "source": "TMSS 매거진",
+      "date": "12월 17일",
+      "publishedAt": "2026-12-17T04:41:41.318Z",
+      "url": "https://tmssmag.com/article/anthropic-ai-acceleration-2028-risk-report-model-7",
+      "collectedAt": "2026-12-17"
+    },
+    {
+      "category": "frontend",
+      "title": "로컬에서 VLESS Reality 링크 검사하기 (CLI + 브라우저) 및 WebRTC/DNS 누수 진단",
+      "summary": "VLESS Reality 연결 문제를 해결하는 방법을 설명합니다. 주로 URI의 잘못된 매개변수가 원인입니다.",
+      "summary_full": "VLESS Reality 연결을 진단하는 방법을 다룹니다. Happ, v2RayTun, v2rayNG 등 다양한 클라이언트에서 발생하는 연결 오류를 해결하는 데 중점을 둡니다. 오류의 주요 원인은 vless:// URI 내의 잘못된 매개변수입니다. WebRTC 및 DNS 누수 문제도 함께 진단하는 방법을 설명합니다.",
+      "keywords": [
+        "VLESS Reality",
+        "WebRTC",
+        "DNS 누수"
+      ],
+      "source": "dev.to",
+      "date": "12월 17일",
+      "publishedAt": "2026-12-17T04:40:53.000Z",
+      "url": "https://dev.to/tuzvpn/how-to-inspect-vless-reality-links-locally-cli-browser-and-diagnose-webrtcdns-leaks-2enp",
+      "collectedAt": "2026-12-17"
+    },
+    {
+      "category": "trend",
+      "title": "게임을 위한 5가지 3D 아트 스타일과 올바른 선택 방법",
+      "summary": "게임의 3D 아트 스타일 선택은 쉽지 않다. 다양한 옵션이 존재하며 명확한 로드맵이 없기 때문에 트렌드를 따라가기 쉽다.",
+      "summary_full": "게임의 3D 아트 스타일을 선택하는 것은 생각보다 어렵다. 많은 옵션이 있으며 명확한 지침이 없기 때문에 현재 유행하는 스타일을 모방하기 쉽다. 이 글에서는 게임에 적합한 3D 아트 스타일을 선택하는 방법에 대해 설명한다. 2026년에 유행할 3D 아트 스타일에 대한 통찰도 제공한다.",
+      "keywords": [
+        "3D 아트 스타일",
+        "게임 디자인",
+        "트렌드 분석"
+      ],
+      "source": "dev.to",
+      "date": "12월 17일",
+      "publishedAt": "2026-12-17T04:30:38.000Z",
+      "url": "https://dev.to/olivia_emma_6783dd247faa1/five-3d-art-styles-for-games-and-how-to-choose-the-right-one-4937",
+      "collectedAt": "2026-12-17"
+    },
+    {
+      "category": "industry",
+      "title": "대화를 정직하게 유지하기",
+      "summary": "AI를 사용해 예일 심포지엄을 기억하도록 만들었다. 가장 어려운 부분은 AI가 사실이 아닌 것을 만들어내지 않도록 하는 것이었다.",
+      "summary_full": "예일 심포지엄을 기억하기 위해 AI를 개발했다. 이 과정에서 AI가 허위 정보를 생성하지 않도록 하는 것이 가장 큰 도전이었다. 패널 녹음의 오디오 파형을 분석하여 네 개의 익명 목소리로 분리했다. 각 목소리는 역할에 따라 분류되어 사용되었다.",
+      "keywords": [
+        "AI",
+        "예일 심포지엄",
+        "대화"
+      ],
+      "source": "uxdesign.cc",
+      "date": "12월 16일",
+      "publishedAt": "2026-12-16T22:42:22.000Z",
+      "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
+      "collectedAt": "2026-12-17"
+    },
+    {
+      "category": "trend",
+      "title": "내 AI 에이전트가 내 필요를 예측하기 시작했고, 나는 두렵다",
+      "summary": "AI 에이전트가 점점 더 똑똑해지고 능동적으로 변하고 있다. 이들을 통제하기 위한 경쟁이 시작되었다.",
+      "summary_full": "AI 에이전트들이 매우 똑똑하고 능력 있는 존재로 발전하고 있다. 이들은 사용자의 필요를 미리 예측하는 능력을 갖추고 있어 두려움을 유발한다. 이러한 변화는 기술의 발전을 보여주지만, 동시에 통제의 필요성을 강조한다. AI의 통제권을 쥐기 위한 경쟁이 치열해지고 있다.",
+      "keywords": [
+        "AI 에이전트",
+        "예측",
+        "통제"
+      ],
+      "source": "wired.com",
+      "date": "12월 16일",
+      "publishedAt": "2026-12-16T20:45:00.000Z",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "collectedAt": "2026-12-17"
+    },
+    {
+      "category": "industry",
+      "title": "제미니 노트북의 새로운 오디오 요약 기능",
+      "summary": "구글이 제미니 노트북에 음악, 효과음, 다양한 목소리를 추가한 몰입형 오디오 개요 기능을 베타로 출시했다. 이 기능은 사용자의 프롬프트에 따라 노트북의 자료를 쇼 형식으로 변환한다.",
+      "summary_full": "구글이 제미니 노트북(구 노트북LM)에 몰입형 오디오 개요 기능을 베타로 출시했다. 이 새로운 형식은 사용자의 프롬프트에 따라 노트북의 자료를 음악, 효과음, 여러 목소리로 구성된 쇼로 변환한다. 이 기능은 향후 몇 주에 걸쳐 18세 이상의 사용자에게 제공될 예정이다. 현재까지 2억 5천만 개 이상의 자료가 생성되었다.",
+      "keywords": [
+        "제미니 노트북",
+        "오디오 요약",
+        "구글"
+      ],
+      "source": "thenextweb.com",
+      "date": "12월 16일",
+      "publishedAt": "2026-12-16T20:27:16.000Z",
+      "url": "https://thenextweb.com/news/google-gemini-notebook-immersive-audio-overviews-beta",
+      "collectedAt": "2026-12-17"
+    },
+    {
+      "category": "ai",
+      "title": "자연스러운 대화의 경계를 넓히는 Gemini Live 1과 Gemini Live Duplex 1",
+      "summary": "Gemini Live 1과 Gemini Live Duplex 1은 자연스러운 대화를 위한 혁신적인 기술이다. 이 시스템은 사람과의 상호작용을 보다 매끄럽고 자연스럽게 만들어준다.",
+      "summary_full": "Gemini Live 1과 Gemini Live Duplex 1은 인공지능을 활용하여 자연스러운 대화를 가능하게 하는 최신 기술이다. 이 시스템은 사용자가 느끼기에 더 인간적인 상호작용을 제공한다. Gemini Live는 실시간 대화 기능을 강화하여 사용자 경험을 개선하고 있다. Duplex 1은 더욱 발전된 대화 능력을 통해 다양한 상황에서 활용될 수 있다.",
+      "keywords": [
+        "자연어처리",
+        "인공지능",
+        "대화형AI"
+      ],
+      "source": "Google DeepMind Blog",
+      "date": "12월 16일",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "collectedAt": "2026-12-17"
+    },
+    {
+      "category": "ai",
+      "title": "Anthropic, 플러그인 및 앱용 Claude 로그인 베타 출시",
+      "summary": "Anthropic이 플러그인 및 앱을 위한 'Sign in with Claude'의 베타 버전을 출시했다. 이 기능은 사용자들이 더 쉽게 애플리케이션에 접근할 수 있도록 돕는다.",
+      "summary_full": "Anthropic이 새로운 기능인 'Sign in with Claude'의 베타 버전을 발표했다. 이 기능은 플러그인과 앱에서 사용되며, 사용자 인증 과정을 간소화한다. 이를 통해 개발자들은 사용자 경험을 향상시킬 수 있다. Claude의 로그인 기능은 보안성과 편리함을 동시에 제공하는 것을 목표로 한다.",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "로그인 기능"
+      ],
+      "source": "Google News Anthropic",
+      "date": "12월 16일",
+      "publishedAt": "2026-12-16T17:23:07.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTTZWYmN6d05rSFJTM0Z2ak5VRXRvam13NHdjWFptVHh4SUZ3MGV4eFEtQ1J1LTQwczVpRmh3SW96MzRsbTA3SzRtVS1BVVVSNmxpaWp3dkJZQlRjWF9FMzNIald3TUJLS3pJWmtLbkl0LUhjMUhKdHgtbTJyYTdrbHNiRXJ2YmpBQ3hfdEFKa1Bqakk?oc=5",
+      "collectedAt": "2026-12-17"
+    },
+    {
+      "category": "frontend",
+      "title": "애니메이션 타임라인을 활용한 리믹스 가능한 스크롤 이야기",
+      "summary": "사용자가 원하는 대로 개인적이거나 기술적인 선택이 가능한 이야기입니다. CSS-Tricks에서 사랑을 담아 손으로 작성하고 게시된 내용입니다.",
+      "summary_full": "이 기사는 애니메이션 타임라인을 활용하여 개인화된 스토리텔링을 가능하게 하는 방법을 다룹니다. 사용자는 스크롤을 통해 다양한 선택을 하며 이야기를 진행할 수 있습니다. CSS-Tricks에서 처음 소개된 이 아이디어는 독자들에게 뉴스레터 구독을 권장합니다. 기술적 요소와 창의성을 결합한 흥미로운 접근 방식입니다.",
+      "keywords": [
+        "스크롤링",
+        "애니메이션",
+        "인터랙티브 스토리"
+      ],
+      "source": "css-tricks.com",
+      "date": "12월 16일",
+      "publishedAt": "2026-12-16T15:12:41.000Z",
+      "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "collectedAt": "2026-12-17"
+    },
+    {
+      "category": "industry",
+      "title": "K-콘텐츠의 AI 전환 과제",
+      "summary": "K-콘텐츠가 AI 시대에 경쟁력을 유지하기 위해서는 콘텐츠 산업과 AI 기술이 함께 성장하는 생태계가 필요하다. 이를 위해 콘텐츠 제작에 특화된 AI 기술 확보와 진흥 체계 마련이 강조되었다.",
+      "summary_full": "16일 열린 정책 토론회에서 K-콘텐츠의 AI 전환에 대한 논의가 이루어졌다. 참석자들은 AI 시대에 경쟁력을 유지하기 위해 콘텐츠 산업과 AI 기술의 동반 성장이 필요하다고 입을 모았다. 콘텐츠 제작에 특화된 AI 기술을 확보하고 이를 사업화로 연결해야 한다는 의견이 제시되었다. 또한 기업과 창작자를 지원하는 진흥 체계의 필요성도 강조되었다.",
+      "keywords": [
+        "AI 전환",
+        "K-콘텐츠",
+        "콘텐츠 산업"
+      ],
+      "source": "바이라인네트워크",
+      "date": "12월 16일",
+      "publishedAt": "2026-12-16T13:04:38.000Z",
+      "url": "https://byline.network/2026/12/16-766/",
+      "collectedAt": "2026-12-17"
+    },
+    {
+      "category": "ai",
+      "title": "허깅페이스 메모 시리즈",
+      "summary": "허깅페이스의 메모 시리즈는 AI와 머신러닝 관련 주제를 다룹니다. 이 시리즈는 최신 기술 동향과 연구 결과를 공유합니다.",
+      "summary_full": "허깅페이스의 메모 시리즈는 인공지능과 머신러닝 분야의 다양한 주제를 탐구합니다. 각 에피소드는 최신 기술 동향, 연구 결과 및 실용적인 팁을 제공합니다. 이 시리즈는 연구자와 개발자 모두에게 유용한 정보를 제공합니다. 허깅페이스의 혁신적인 접근 방식을 통해 AI의 미래를 조망합니다.",
+      "keywords": [
+        "허깅페이스",
+        "AI",
+        "머신러닝"
+      ],
+      "source": "HuggingFace Blog",
+      "date": "12월 16일",
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "collectedAt": "2026-12-17"
+    },
     {
       "category": "industry",
       "title": "LOOM으로 디자인하기",
@@ -32,22 +224,6 @@
       "date": "12월 16일",
       "publishedAt": "2026-12-16T11:00:28.791Z",
       "url": "https://blog.secondbrush.co.kr/tag/daily-prompt/",
-      "collectedAt": "2026-12-16"
-    },
-    {
-      "category": "design",
-      "title": "AI, 2028년 말 인간 능가 전망",
-      "summary": "앤트로픽 연구진은 2028년 말까지 AI가 대부분의 인지 과제에서 최고 인간을 능가할 것이라고 예측했다. 이는 AI 기술의 급속한 발전을 반영하는 결과이다.",
-      "summary_full": "앤트로픽 연구진은 AI가 2028년 말까지 대부분의 인지 과제에서 인간의 최고 능력을 초월할 것이라는 전망을 내놓았다. 이러한 예측은 AI 기술의 빠른 발전과 함께 인지 능력의 향상을 시사한다. 연구진은 AI의 학습 능력과 데이터 처리 능력이 인간의 한계를 넘을 것으로 보고 있다. 이는 향후 AI의 활용 가능성을 더욱 넓힐 것으로 기대된다.",
-      "keywords": [
-        "AI",
-        "인지 과제",
-        "앤트로픽"
-      ],
-      "source": "TMSS 매거진",
-      "date": "12월 16일",
-      "publishedAt": "2026-12-16T11:00:24.180Z",
-      "url": "https://tmssmag.com/article/anthropic-ai-acceleration-2028-risk-report-model-7",
       "collectedAt": "2026-12-16"
     },
     {
@@ -147,12 +323,44 @@
       "collectedAt": "2026-12-16"
     },
     {
-      "category": "ai",
-      "title": "도이체 텔레콤, 대화를 연결로 전환하는 방법",
-      "summary": "도이체 텔레콤은 OpenAI 모델과 Codex를 활용하여 전화 통화에 실시간 AI 번역을 구현합니다. 이를 통해 언어 장벽을 허물고 혁신을 가속화합니다.",
-      "summary_full": "도이체 텔레콤은 OpenAI 모델과 Codex를 사용하여 전화 통화에서 실시간 AI 번역 기능을 구축하고 있습니다. 이 기술은 다양한 언어를 사용하는 사람들 간의 대화를 원활하게 만들어줍니다. 언어 장벽을 허물면서 기업의 혁신을 가속화하는 데 기여하고 있습니다. 이러한 접근은 고객 경험을 향상시키고 글로벌 커뮤니케이션을 촉진합니다.",
+      "category": "design",
+      "title": "2027 에이전트 시대 본격화...UX·UI 새 트렌드 3선",
+      "summary": "2027년부터 에이전트 시대가 본격적으로 시작되며 UX와 UI 디자인의 새로운 트렌드가 등장할 예정이다. 이 기사에서는 이러한 변화에 대한 세 가지 주요 트렌드를 소개한다.",
+      "summary_full": "2027년 에이전트 시대의 도래가 예상되면서 UX와 UI 디자인 분야에서 새로운 트렌드가 부각되고 있다. 이 기사에서는 특히 주목할 만한 세 가지 트렌드를 선정하여 설명한다. 첫째, 사용자 경험을 극대화하는 개인화된 디자인이 중요해질 것이다. 둘째, 인공지능 기술의 발전이 UX/UI 디자인에 미치는 영향이 커질 것으로 보인다.",
       "keywords": [
-        "도이체 텔레콤",
+        "에이전트 시대",
+        "UX 디자인",
+        "UI 트렌드"
+      ],
+      "source": "Google News Design (KR)",
+      "date": "12월 16일",
+      "publishedAt": "2026-12-16T01:08:51.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sQnM5N0h3NzlVM3hJamRWMFppQlZid1cwV3VaWUdxU0lzUTA3bzN3TVNkNGw3WEFwU1RYVkwzbzJjVl96WExDZWl1ZXFfQQ?oc=5",
+      "collectedAt": "2026-12-17"
+    },
+    {
+      "category": "figma",
+      "title": "팀의 Slack 대화에서 Figma 에이전트 활용하기",
+      "summary": "이제 팀의 Slack 대화에서 Figma 에이전트를 사용할 수 있습니다. @Figma을 언급하여 피드백과 아이디어를 적용할 수 있습니다.",
+      "summary_full": "팀의 Slack 대화에서 Figma 에이전트를 활용할 수 있게 되었습니다. 대화 중에 @Figma을 언급하면 팀의 피드백과 아이디어를 즉시 적용할 수 있습니다. Figma 에이전트는 Slack 메시지와 첨부파일의 맥락을 활용하여 디자인 파일에 피드백을 반영하는 데 도움을 줍니다. 이를 통해 팀원들과의 협업이 더욱 원활해질 것입니다.",
+      "keywords": [
+        "Figma",
+        "Slack",
+        "협업"
+      ],
+      "source": "Figma Release Notes",
+      "date": "12월 16일",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://www.figma.com/release-notes/",
+      "collectedAt": "2026-12-17"
+    },
+    {
+      "category": "ai",
+      "title": "도이치 텔레콤, 대화를 연결로 바꾸는 방법",
+      "summary": "도이치 텔레콤은 OpenAI 모델과 Codex를 활용하여 전화 통화에 실시간 AI 번역 기능을 도입하고 있습니다. 이를 통해 언어 장벽을 허물고 혁신을 가속화하고 있습니다.",
+      "summary_full": "도이치 텔레콤은 OpenAI 모델과 Codex를 사용하여 전화 통화에 실시간 AI 번역을 구현하고 있습니다. 이 기술은 다양한 언어를 사용하는 사람들 간의 소통을 원활하게 만들어 줍니다. 언어 장벽을 허물어 혁신적인 아이디어와 협업을 촉진하고 있습니다. 이러한 접근 방식은 고객 경험을 향상시키고 글로벌 비즈니스 환경에서 경쟁력을 높이는 데 기여하고 있습니다.",
+      "keywords": [
+        "도이치 텔레콤",
         "AI 번역",
         "언어 장벽"
       ],
@@ -160,7 +368,7 @@
       "date": "12월 16일",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "collectedAt": "2026-12-16"
+      "collectedAt": "2026-12-17"
     },
     {
       "category": "frontend",
@@ -327,8 +535,8 @@
     {
       "category": "design",
       "title": "실제 기기에서 모바일 애플리케이션 디버깅",
-      "summary": "모바일 애플리케이션 개발의 중요한 과정은 버그를 찾아 수정하는 것이다. 디버깅은 다양한 기기와 운영 체제, 네트워크 조건에서 애플리케이션의 올바른 동작을 검증하는 데 중요한 역할을 한다.",
-      "summary_full": "모바일 애플리케이션 개발은 단지 시작일 뿐, 실제로 중요한 것은 사용자에게 영향을 미치기 전에 버그를 찾아 수정하는 것이다. 디버깅 과정은 다양한 기기와 운영 체제, 네트워크 환경에서 애플리케이션이 올바르게 작동하는지를 확인하는 데 필수적이다. 이 과정은 실제 기기에서 진행되며, 개발자가 애플리케이션의 문제를 보다 효과적으로 해결할 수 있도록 돕는다. 따라서 디버깅은 모바일 애플리케이션의 품질을 보장하는 중요한 단계이다.",
+      "summary": "모바일 애플리케이션 개발의 중요한 과정은 버그를 찾아 수정하는 것이다. 디버깅은 다양한 기기와 운영 체제에서 애플리케이션의 올바른 동작을 검증하는 데 중요한 역할을 한다.",
+      "summary_full": "모바일 애플리케이션 개발은 단지 시작일 뿐, 실제로 사용자에게 영향을 미치기 전에 버그를 찾아 수정하는 것이 진정한 도전이다. 디버깅은 다양한 기기, 운영 체제 및 네트워크 조건에서 애플리케이션이 올바르게 작동하는지를 확인하는 데 중요한 역할을 한다. 실제 기기에서의 디버깅 과정을 탐구하기 전에, 이 과정의 중요성을 이해하는 것이 필요하다. 이를 통해 개발자는 사용자 경험을 개선할 수 있다.",
       "keywords": [
         "모바일 애플리케이션",
         "디버깅",
@@ -338,39 +546,23 @@
       "date": "12월 15일",
       "publishedAt": "2026-12-15T10:00:00.000Z",
       "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
-      "collectedAt": "2026-12-16"
-    },
-    {
-      "category": "figma",
-      "title": "Figma 에이전트의 새로운 유리 효과",
-      "summary": "Figma 에이전트와 함께 작업하는 8가지 새로운 방법이 출시되었습니다. 유리 효과를 인터페이스 요소와 형태에 적용할 수 있습니다.",
-      "summary_full": "Figma 에이전트와 함께 작업하는 8가지 새로운 방법이 출시되었습니다. 이 중 하나는 유리 효과로, 인터페이스 요소와 형태에 유리를 적용할 수 있습니다. 사용자는 아래 이미지에 대한 frosting과 refraction을 조정할 수 있습니다. 이러한 기능은 디자인의 깊이와 시각적 매력을 향상시킵니다.",
-      "keywords": [
-        "Figma",
-        "유리 효과",
-        "디자인 도구"
-      ],
-      "source": "Figma Release Notes",
-      "date": "12월 15일",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "url": "https://www.figma.com/release-notes/",
-      "collectedAt": "2026-12-16"
+      "collectedAt": "2026-12-17"
     },
     {
       "category": "ai",
-      "title": "인공지능의 영향을 받는 산업의 노동 생산성 증가",
-      "summary": "AI에 더 노출된 미국 산업에서 노동 생산성이 빠르게 성장하고 있다. 현재까지 AI는 실업률이나 임금에 뚜렷한 영향을 미치지 않았지만, 경력 계획과 직무는 변화하고 있다.",
-      "summary_full": "AI에 노출된 미국 산업에서 노동 생산성이 빠르게 증가하고 있다. 이는 AI가 유일한 원인은 아닐 수 있다. 현재까지 AI는 실업률이나 임금에 뚜렷한 영향을 미치지 않았지만, 경력 계획과 직무는 변화하고 있다. 이러한 변화는 앞으로의 노동 시장에 중요한 영향을 미칠 것으로 예상된다.",
+      "title": "인공지능의 영향: 경제 지표 보고서",
+      "summary": "미국 산업에서 인공지능에 노출된 분야의 노동 생산성이 빠르게 성장하고 있다. 그러나 AI가 유일한 원인은 아닐 수 있으며, 고용이나 임금에는 뚜렷한 변화가 없다.",
+      "summary_full": "미국의 AI에 노출된 산업에서 노동 생산성이 빠르게 증가하고 있지만, 이는 AI만의 결과는 아닐 수 있다. 현재까지 AI는 고용이나 임금에 눈에 띄는 영향을 미치지 않았다. 대신, 경력 계획과 직무는 변화하고 있는 추세이다. 이러한 변화는 앞으로의 노동 시장에 중요한 영향을 미칠 것으로 예상된다.",
       "keywords": [
+        "AI",
         "노동 생산성",
-        "인공지능",
-        "산업 변화"
+        "고용 변화"
       ],
       "source": "Anthropic Research",
       "date": "12월 15일",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-      "collectedAt": "2026-12-16"
+      "collectedAt": "2026-12-17"
     },
     {
       "category": "industry",
@@ -1030,19 +1222,19 @@
     },
     {
       "category": "frontend",
-      "title": "AI 시대, 디자이너의 역량을 평가하는 과제 만들기",
-      "summary": "토스 디자인 챕터는 경력이나 포트폴리오 없이 과제로 디자이너를 채용하는 챌린지를 열었다. 지원자들은 '여러 사람의 일정을 조율하는 캘린더'를 만들어 제출했고, 600개의 캘린더를 평가했다.",
-      "summary_full": "2026년 여름, 토스 디자인 챕터는 Product Designer Challenge 2026을 개최했다. 이 챌린지는 경력이나 포트폴리오 없이 과제 하나로 디자이너를 선발하는 방식이었다. 지원자들은 '여러 사람의 일정을 조율하는 캘린더'를 실제로 사용 가능한 형태로 제출해야 했다. AI 기술이 발전한 지금, 디자이너의 역량을 평가할 수 있는 과제는 어떤 모습이어야 하는지에 대한 고민이 담겨 있다.",
+      "title": "AI 시대, 디자이너의 역량 평가 과제",
+      "summary": "토스 디자인 챕터는 2026년 여름에 디자이너 채용을 위한 과제를 개최했다. 지원자는 '여러 사람의 일정을 조율하는 캘린더'를 만들어 제출해야 했다.",
+      "summary_full": "2026년 여름, 토스 디자인 챕터는 Product Designer Challenge 2026을 통해 경력이나 포트폴리오 없이 과제로 디자이너를 선발하는 채용 방식을 도입했다. 지원자들은 '여러 사람의 일정을 조율하는 캘린더'를 실제로 사용할 수 있는 형태로 제출해야 했다. 600개의 다양한 캘린더가 모였고, 이를 통해 디자이너의 역량을 평가했다. 이 글에서는 과제의 기획 과정과 디자이너의 역량 측정 방법에 대해 논의한다.",
       "keywords": [
         "AI 시대",
         "디자이너 채용",
-        "디자인 과제"
+        "과제 평가"
       ],
       "source": "toss.tech",
       "date": "12월 10일",
       "publishedAt": "2026-12-10T04:53:00.000Z",
       "url": "https://toss.tech/article/challenge2026",
-      "collectedAt": "2026-12-16"
+      "collectedAt": "2026-12-17"
     },
     {
       "category": "ai",
@@ -2121,8 +2313,8 @@
     {
       "category": "ai",
       "title": "미스트랄 충돌 역학 소개",
-      "summary": "미스트랄 충돌 역학, 또는 크래시트랄은 밀리미터 단위의 정확도로 전체 차량 충돌 경로를 몇 초 안에 예측합니다.",
-      "summary_full": "미스트랄 충돌 역학은 차량 충돌 시뮬레이션을 위한 혁신적인 기술입니다. 이 시스템은 충돌 경로를 신속하게 예측하여 안전성을 높이는 데 기여합니다. 밀리미터 단위의 정확도로 충돌 상황을 분석할 수 있습니다. 이를 통해 자동차 산업의 안전 기준을 한층 강화할 수 있습니다.",
+      "summary": "미스트랄 충돌 역학, 즉 크래시트랄은 밀리미터 단위의 정확도로 전체 차량 충돌 경로를 몇 초 안에 예측합니다.",
+      "summary_full": "미스트랄 충돌 역학은 차량 충돌 시뮬레이션을 혁신적으로 변화시키는 기술입니다. 이 시스템은 충돌 경로를 빠르고 정확하게 예측하여 안전성을 높이는 데 기여합니다. 밀리미터 단위의 정밀도로 충돌 예측을 수행하여 다양한 상황에 대한 대응력을 강화합니다. 이를 통해 자동차 산업의 안전 기준을 한층 더 높일 수 있습니다.",
       "keywords": [
         "충돌 예측",
         "차량 안전",
@@ -2132,7 +2324,7 @@
       "date": "12월 3일",
       "publishedAt": "2026-12-03T12:00:09.000Z",
       "url": "https://mistral.ai/news/mistral-crash-dynamics",
-      "collectedAt": "2026-12-16"
+      "collectedAt": "2026-12-17"
     },
     {
       "category": "ai",
@@ -2388,22 +2580,6 @@
       "date": "12월 1일",
       "publishedAt": "2026-12-01T14:20:31.000Z",
       "url": "https://dev.to/growthkul/how-to-improve-core-web-vitals-on-a-wordpress-website-a-practical-guide-for-developers-2oo0",
-      "collectedAt": "2026-12-01"
-    },
-    {
-      "category": "industry",
-      "title": "이사떡 캠페인 제작기",
-      "summary": "오늘의집이 이웃에게 첫인사를 전하기 위해 이사떡 캠페인을 기획했다. 이 캠페인은 이사 후 이웃과의 관계를 돈독히 하기 위한 아이디어로 시작되었다.",
-      "summary_full": "오늘의집은 이웃에게 첫인사를 디자인하기 위해 '이사떡 캠페인'을 제작하였다. 이 캠페인은 이사 후 이웃과의 관계를 강화하기 위한 목적으로 기획되었다. 이사떡은 전통적인 인사 방식으로, 이웃에게 따뜻한 마음을 전하는 매개체로 활용된다. 캠페인의 제작 과정과 아이디어에 대한 자세한 설명이 포함되어 있다.",
-      "keywords": [
-        "이사떡",
-        "캠페인",
-        "이웃"
-      ],
-      "source": "오늘의집 Culture",
-      "date": "12월 1일",
-      "publishedAt": "2026-12-01T14:20:12.673Z",
-      "url": "https://www.bucketplace.com/post/2026-11-09-%EC%9D%B4%EC%9B%83%EC%97%90%EA%B2%8C-%EA%B1%B4%EB%84%A4%EB%8A%94-%EC%B2%AB%EC%9D%B8%EC%82%AC%EB%A5%BC-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%9C%EB%8B%A4%EB%A9%B4/",
       "collectedAt": "2026-12-01"
     },
     {
@@ -3232,8 +3408,8 @@
     {
       "category": "ai",
       "title": "크래프톤, 독자 개발 LLM ‘라온-1 미니’ 출시",
-      "summary": "크래프톤이 자사의 독자 개발 대규모 언어 모델인 '라온-1 미니'를 출시했다. 이로 인해 AI 모델 경쟁이 본격화될 전망이다.",
-      "summary_full": "크래프톤은 새로운 대규모 언어 모델인 '라온-1 미니'를 출시했다. 이 모델은 독자적으로 개발된 것으로, AI 기술 분야에서의 경쟁을 더욱 치열하게 만들 것으로 기대된다. '라온-1 미니'는 다양한 AI 응용 프로그램에 활용될 수 있을 것으로 보인다. 크래프톤의 이번 출시는 AI 시장에서의 입지를 강화하는 중요한 계기가 될 것이다.",
+      "summary": "크래프톤이 새로운 AI 모델인 ‘라온-1 미니’를 출시했다. 이는 AI 모델 경쟁을 더욱 치열하게 만들 것으로 예상된다.",
+      "summary_full": "크래프톤이 독자적으로 개발한 대규모 언어 모델(LLM) ‘라온-1 미니’를 공개했다. 이 모델은 다양한 AI 응용 프로그램에 활용될 수 있도록 설계되었다. 이번 출시로 인해 AI 모델 시장에서의 경쟁이 본격화될 전망이다. 크래프톤은 앞으로도 지속적으로 AI 기술 개발에 힘쓸 계획이다.",
       "keywords": [
         "크래프톤",
         "라온-1 미니",
@@ -3243,7 +3419,7 @@
       "date": "11월 25일",
       "publishedAt": "2026-11-25T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEWF9USmtPQUdIajlhN2xSOTMyTkhTUXkydVJGREw4YlRMTG5XOWJSc3FwQVFoVno2RUd5MlU0d3hvcXBpd0tSOWM5cnpmU2lPaU9aenhSWVVzdmxTUFBKa01n?oc=5",
-      "collectedAt": "2026-12-15"
+      "collectedAt": "2026-12-17"
     },
     {
       "category": "frontend",
@@ -4628,70 +4804,6 @@
       "collectedAt": "2026-11-18"
     },
     {
-      "category": "frontend",
-      "title": "개발자 뉴스 요약: 2026년 11월 16일",
-      "summary": "개발자 뉴스의 최신 소식을 간략히 정리한 내용입니다. uBlock Origin에서 발견된 보안 취약점에 대한 설명이 포함되어 있습니다.",
-      "summary_full": "이번 뉴스 요약에서는 개발자 관련 최신 소식을 다룹니다. 특히, uBlock Origin에서 발견된 보안 취약점인 Universal XSS에 대한 연구 결과가 주목받고 있습니다. 이 취약점을 이용하면 악성 페이지가 사용자를 속여 신뢰할 수 있는 필터를 추가하게 할 수 있습니다. 이를 통해 공격자는 모든 사이트에서 JavaScript를 실행할 수 있는 위험이 발생합니다.",
-      "keywords": [
-        "개발자 뉴스",
-        "uBlock Origin",
-        "보안 취약점"
-      ],
-      "source": "dev.to",
-      "date": "11월 16일",
-      "publishedAt": "2026-11-16T04:47:51.000Z",
-      "url": "https://dev.to/magnus_ferm/dev-news-digest-16-nov-2026-0600-ifb",
-      "collectedAt": "2026-11-16"
-    },
-    {
-      "category": "design",
-      "title": "Q-CTRL, 2억9000만달러 시리즈C 조달",
-      "summary": "Q-CTRL이 세일즈포스벤처스의 주도로 2억9000만달러의 시리즈C 자금을 조달했다. 이번 투자로 Q-CTRL은 양자 컴퓨팅 기술 개발에 박차를 가할 예정이다.",
-      "summary_full": "Q-CTRL이 세일즈포스벤처스의 주도로 2억9000만달러의 시리즈C 자금을 조달했다. 이 자금은 양자 컴퓨팅 기술의 발전을 위한 연구 및 개발에 사용될 예정이다. Q-CTRL은 양자 기술을 활용하여 다양한 산업에 혁신을 가져오고자 한다. 이번 투자는 Q-CTRL의 성장 가능성을 더욱 높이는 계기가 될 것이다.",
-      "keywords": [
-        "Q-CTRL",
-        "세일즈포스벤처스",
-        "시리즈C 자금"
-      ],
-      "source": "TMSS 매거진",
-      "date": "11월 16일",
-      "publishedAt": "2026-11-16T04:47:38.997Z",
-      "url": "https://tmssmag.com/article/q-ctrl-290m-series-c-salesforce-ventures",
-      "collectedAt": "2026-11-16"
-    },
-    {
-      "category": "trend",
-      "title": "영국의 앱을 위한 미니멀리즘 UI 디자인 마스터하기",
-      "summary": "미니멀리즘 사용자 인터페이스(UI) 디자인은 앱 개발자에게 시장에서 두각을 나타낼 수 있는 기회를 제공합니다. 이 디자인 접근법은 깔끔한 선과 단순한 미학, 기능성에 중점을 두어 사용자에게 직관적이고 혼잡하지 않은 경험을 제공합니다.",
-      "summary_full": "미니멀리즘 사용자 인터페이스(UI) 디자인을 마스터하는 것은 앱 개발자에게 중요한 변화를 가져올 수 있습니다. 이 디자인 접근법은 깔끔한 선과 단순한 미학, 기능성에 중점을 두어 사용자에게 직관적이고 혼잡하지 않은 경험을 제공합니다. 앱을 개발할 때 이러한 요소를 고려하면 사용자에게 즐거운 경험을 제공할 수 있습니다. 따라서 미니멀리즘 디자인은 앱의 성공에 중요한 역할을 할 수 있습니다.",
-      "keywords": [
-        "미니멀리즘",
-        "UI 디자인",
-        "앱 개발"
-      ],
-      "source": "dev.to",
-      "date": "11월 16일",
-      "publishedAt": "2026-11-16T02:54:48.000Z",
-      "url": "https://dev.to/geekyants/how-to-ace-minimalistic-ui-designs-for-apps-in-the-uk-2i9",
-      "collectedAt": "2026-11-16"
-    },
-    {
-      "category": "industry",
-      "title": "AI 에이전트의 행동, 업무 맥락에서 판단해야",
-      "summary": "AI 에이전트의 도입 방식은 다양하지만, 보안이 필수적이다. 에임인텔리전스는 AI의 행동을 업무 맥락에서 적절히 판단해야 한다고 강조했다.",
-      "summary_full": "기업들은 AI 에이전트를 개발하거나 연결하여 협업하는 다양한 방식을 채택하고 있다. 그러나 이 과정에서 보안은 절대 간과할 수 없는 요소이다. 에임인텔리전스는 AI 에이전트의 데이터와 상호작용을 통제하는 보안체계의 필요성을 강조하며, 개별 행동뿐만 아니라 전체 업무 맥락에서의 적절성을 판단해야 한다고 설명했다.",
-      "keywords": [
-        "AI 에이전트",
-        "보안",
-        "업무 맥락"
-      ],
-      "source": "바이라인네트워크",
-      "date": "11월 16일",
-      "publishedAt": "2026-11-16T01:27:00.000Z",
-      "url": "https://byline.network/2026/11/13-732/",
-      "collectedAt": "2026-11-16"
-    },
-    {
       "category": "ai",
       "title": "취약점 공개 정책 일정 업데이트",
       "summary": "우리의 취약점 공개 정책에서 고위험 및 중대한 문제의 공개 기간을 90일에서 30일로 단축합니다. 기타 문제에 대해서는 45일로 설정합니다.",
@@ -4724,134 +4836,6 @@
       "collectedAt": "2026-11-18"
     },
     {
-      "category": "ai",
-      "title": "격자에서 표준 모형 정의를 위한 한 걸음",
-      "summary": "비선형 격자 정의의 후보를 탐구하고, GPT-6 Astra가 아이디어를 구체적인 증명으로 발전시키는 데 어떻게 기여했는지를 설명한다.",
-      "summary_full": "이 기사는 표준 모형의 비선형 격자 정의에 대한 후보를 탐구한다. GPT-6 Astra는 이 아이디어를 구체적인 증명으로 발전시키는 데 중요한 역할을 했다. 연구자들은 격자 이론을 통해 표준 모형을 보다 명확하게 이해하고자 한다. 이 과정에서 비선형 접근 방식이 어떻게 활용되는지를 다룬다.",
-      "keywords": [
-        "표준 모형",
-        "격자 이론",
-        "비선형 정의"
-      ],
-      "source": "OpenAI News",
-      "date": "11월 15일",
-      "publishedAt": "2026-11-15T22:00:01.000Z",
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "collectedAt": "2026-11-16"
-    },
-    {
-      "category": "industry",
-      "title": "젠슨 황, 엔비디아 복귀 논의 중",
-      "summary": "젠슨 황이 엔비디아 CEO로의 복귀 가능성을 논의하고 있다. 이는 그가 이사회에 의해 퇴출된 지 며칠 만에 발생한 일이다.",
-      "summary_full": "젠슨 황이 엔비디아의 CEO로 돌아오는 것에 대해 논의하고 있다는 보도가 나왔다. 그는 최근 이사회에 의해 퇴출된 후 복귀를 모색하고 있다. 황은 알리스 황과의 불륜을 인정했으며, 그녀가 중국을 위해 스파이 활동을 했다는 의혹을 받고 있다. 이와 관련된 추가적인 불륜 사실도 보도되었다.",
-      "keywords": [
-        "젠슨 황",
-        "엔비디아",
-        "CEO 복귀"
-      ],
-      "source": "thenextweb.com",
-      "date": "11월 15일",
-      "publishedAt": "2026-11-15T20:22:54.000Z",
-      "url": "https://thenextweb.com/news/jensen-huang-is-discussing-a-return-to-nvidia-ft-reports",
-      "collectedAt": "2026-11-16"
-    },
-    {
-      "category": "trend",
-      "title": "2027년 최고의 플래너 4종: 로터러너, 호보니치, 클로스 앤 페이퍼",
-      "summary": "디지털 캘린더에 만족하지 못한다면, WIRED에서 테스트한 종이 플래너와 노트북이 당신의 삶을 변화시킬 수 있습니다.",
-      "summary_full": "2027년 최고의 플래너 4종을 소개합니다. 로터러너, 호보니치, 클로스 앤 페이퍼가 포함되어 있습니다. 이 플래너들은 종이 기반으로, 디지털 캘린더의 한계를 극복할 수 있도록 도와줍니다. WIRED의 테스트를 통해 검증된 제품들입니다.",
-      "keywords": [
-        "플래너",
-        "종이 노트북",
-        "WIRED"
-      ],
-      "source": "wired.com",
-      "date": "11월 15일",
-      "publishedAt": "2026-11-15T12:01:00.000Z",
-      "url": "https://www.wired.com/story/best-paper-planners/",
-      "collectedAt": "2026-11-16"
-    },
-    {
-      "category": "ai",
-      "title": "Claude Code 개발자 보리스 체르니 인터뷰",
-      "summary": "Anthropic의 Claude Code를 개발한 엔지니어 보리스 체르니를 만나 그의 경력과 미소에 대한 열정을 들어본다. 그는 기술과 인간의 감성을 연결하는 작업에 대해 이야기한다.",
-      "summary_full": "보리스 체르니는 Anthropic에서 Claude Code를 개발한 엔지니어로, 인공지능의 발전에 기여하고 있다. 그는 미소를 사랑하며, 기술이 인간의 감정을 이해하고 소통하는 데 중요한 역할을 할 수 있다고 믿는다. 인터뷰를 통해 그의 경력과 철학을 엿볼 수 있다. 또한, 인공지능과 인간의 관계에 대한 그의 통찰력도 공유된다.",
-      "keywords": [
-        "Claude Code",
-        "보리스 체르니",
-        "인공지능"
-      ],
-      "source": "Google News Anthropic",
-      "date": "11월 15일",
-      "publishedAt": "2026-11-15T10:07:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORDZ1emktSXYycy1wU2Z5TTVPUGpPZXBpeVFGcmtlazljYXF1RFRzVjVJREFLYzFYaDYzX0d2TTFEWnAtMnBNMWZqVlhMTWtkWWFyc3RNb1ZNNE55aEVtNG82QVVubG1RVWE3RXYyOTVTZTF5M0Z4RThtZ25ERmY3Xy1QQlVIY1MxcDlFR1NKLXVLcDJaQVc1aDJ5aw?oc=5",
-      "collectedAt": "2026-11-16"
-    },
-    {
-      "category": "industry",
-      "title": "결정 극장인가, 결정 디자인인가?",
-      "summary": "AI는 정보를 쉽게 만들었지만 결정을 간단하게 하지는 못했다. 우리는 지식을 쌓는 것에서 결정을 소유하는 것으로 역할이 변화하고 있다.",
-      "summary_full": "AI는 정보를 쉽게 접근할 수 있게 했지만, 결정을 내리는 과정은 여전히 복잡하다. 2025년 BetterUp Labs와 스탠포드 소셜 미디어 연구소의 조사에 따르면, 미국의 사무직 근로자 중 40%가 지난 한 달 동안 AI가 생성한 작업을 경험했다고 응답했다. 이러한 작업은 겉보기에는 세련되지만 실제로는 과제를 진행하는 데 도움이 되지 않는다. 우리는 이러한 변화에 준비가 되어 있는가?",
-      "keywords": [
-        "AI",
-        "결정 디자인",
-        "사무직 근로자"
-      ],
-      "source": "uxdesign.cc",
-      "date": "11월 13일",
-      "publishedAt": "2026-11-13T23:51:42.000Z",
-      "url": "https://uxdesign.cc/decision-theatre-or-decision-design-f1604f178685?source=rss----138adf9c44c---4",
-      "collectedAt": "2026-11-16"
-    },
-    {
-      "category": "ai",
-      "title": "SimReady 자산을 활용한 로봇 픽 앤 플레이스 시뮬레이션 구축",
-      "summary": "SimReady 자산을 사용하여 로봇 픽 앤 플레이스 시뮬레이션을 구축하는 방법을 설명합니다. 이 시뮬레이션은 로봇의 물체 이동 및 배치 작업을 시각화하는 데 유용합니다.",
-      "summary_full": "이 기사에서는 SimReady 자산을 활용하여 로봇 픽 앤 플레이스 시뮬레이션을 만드는 과정을 다룹니다. 로봇이 물체를 선택하고 배치하는 작업을 시뮬레이션하여 실제 환경에서의 응용 가능성을 보여줍니다. 사용자는 이 시뮬레이션을 통해 로봇의 동작을 이해하고 최적화할 수 있습니다. 또한, 다양한 자산을 활용하여 시뮬레이션의 질을 높이는 방법도 제안합니다.",
-      "keywords": [
-        "로봇",
-        "픽 앤 플레이스",
-        "시뮬레이션"
-      ],
-      "source": "HuggingFace Blog",
-      "date": "11월 13일",
-      "publishedAt": "2026-11-13T18:00:39.000Z",
-      "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-      "collectedAt": "2026-11-16"
-    },
-    {
-      "category": "frontend",
-      "title": "2027 블랙 프라이데이 주요 할인",
-      "summary": "2027년 블랙 프라이데이에 제공되는 프론트엔드 강좌 할인 정보를 모은 기사입니다. 독립 출판사와 교육자들이 제공하는 최고의 강좌를 소개합니다.",
-      "summary_full": "2027년 블랙 프라이데이를 맞아 프론트엔드 강좌의 주요 할인 정보를 정리한 기사입니다. 다양한 독립 출판사와 교육자들이 제공하는 강좌를 포함하고 있습니다. CSS-Tricks에서 사랑을 담아 손으로 작성된 내용입니다. 뉴스레터 구독도 추천합니다.",
-      "keywords": [
-        "블랙 프라이데이",
-        "프론트엔드 강좌",
-        "할인 정보"
-      ],
-      "source": "css-tricks.com",
-      "date": "11월 13일",
-      "publishedAt": "2026-11-13T14:05:24.000Z",
-      "url": "https://css-tricks.com/2027-front-end-black-friday-deals/",
-      "collectedAt": "2026-11-16"
-    },
-    {
-      "category": "ai",
-      "title": "강력한 안전 평가 구축",
-      "summary": "안전 평가를 설계하고 실행하며 보고하는 데 대한 권장 사항을 제시합니다. 이는 우리의 경험을 바탕으로 합니다.",
-      "summary_full": "이 문서는 안전 평가의 설계, 실행 및 보고에 대한 권장 사항을 제공합니다. 저자들은 자신의 경험을 바탕으로 효과적인 안전 평가를 위한 방법론을 공유합니다. 안전 평가의 중요성을 강조하며, 이를 통해 더 나은 결과를 도출할 수 있는 방법을 제시합니다. 독자들은 이 정보를 통해 안전 평가를 강화할 수 있는 통찰을 얻을 수 있습니다.",
-      "keywords": [
-        "안전 평가",
-        "설계",
-        "보고"
-      ],
-      "source": "Anthropic Research",
-      "date": "11월 13일",
-      "publishedAt": "2026-11-13T00:00:00.000Z",
-      "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
-      "collectedAt": "2026-11-16"
-    },
-    {
       "category": "design",
       "title": "AI 도입 여부에 대한 네 가지 질문 점검",
       "summary": "대형 건강 보험사의 제품 팀이 혜택 항소 전문가를 위한 AI 도입을 고려하고 있다. 그러나 AI가 작성한 결정문을 사용하는 전문가들이 오히려 더 많은 시간을 소요하고 있다.",
@@ -4866,22 +4850,6 @@
       "publishedAt": "2026-11-12T10:00:00.000Z",
       "url": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
       "collectedAt": "2026-11-17"
-    },
-    {
-      "category": "ai",
-      "title": "로이드케이, AI 보안 게이트웨이 ‘DO-GATE’ 출시",
-      "summary": "로이드케이가 외부 LLM 정보 유출을 차단하는 AI 보안 게이트웨이 ‘DO-GATE’를 출시했다. 이 제품은 기업의 데이터 보안을 강화하는 데 중점을 두고 개발되었다.",
-      "summary_full": "로이드케이가 AI 보안 게이트웨이 ‘DO-GATE’를 출시했다. 이 제품은 외부 LLM의 정보 유출을 방지하는 기능을 갖추고 있다. 기업의 데이터 보안을 강화하기 위해 설계된 이 게이트웨이는 다양한 보안 위협에 대응할 수 있도록 지원한다. 로이드케이는 이 기술을 통해 고객의 신뢰를 더욱 높일 계획이다.",
-      "keywords": [
-        "로이드케이",
-        "AI 보안",
-        "DO-GATE"
-      ],
-      "source": "Google News AI (KR)",
-      "date": "11월 11일",
-      "publishedAt": "2026-11-11T05:32:27.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9kZER1TlZtTkl4aEczcm1CeS1jYi1ydjhBTk0yUm85dGFmUVVmMFQtbG4wQk5ROXRldmlpcEtNWm83RGQtelE?oc=5",
-      "collectedAt": "2026-11-16"
     },
     {
       "category": "frontend",
@@ -4966,8 +4934,8 @@
     {
       "category": "design",
       "title": "죽은 언어를 위한 디자인",
-      "summary": "모든 언어 앱은 라틴어를 위해 만들어진 교육 방법을 계승했다. 이러한 배경을 이해하는 것이 앱이 가르치는 것보다 더 유용한 디자인 교훈이 될 수 있다.",
-      "summary_full": "1788년 프로이센은 대학과 공무원 채용을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이를 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경이 현재 언어 학습 앱의 디자인에 영향을 미쳤다. 따라서 언어 앱의 설계 원리를 이해하는 것이 중요하다.",
+      "summary": "모든 언어 앱은 라틴어를 위한 교육 방법에서 유래했다. 그 이유를 이해하는 것이 앱이 가르치는 것보다 더 유용한 디자인 교훈이다.",
+      "summary_full": "1788년 프로이센은 대학과 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이 시험을 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경이 현재 언어 앱의 디자인에 어떻게 영향을 미쳤는지를 탐구한다. 결국, 언어 학습의 방법론이 어떻게 발전해왔는지를 이해하는 것이 중요하다.",
       "keywords": [
         "언어 앱",
         "라틴어",
@@ -4977,7 +4945,7 @@
       "date": "6월 30일",
       "publishedAt": "2026-06-30T16:22:27.000Z",
       "url": "https://alistapart.com/article/designed-for-a-dead-language/",
-      "collectedAt": "2026-12-16"
+      "collectedAt": "2026-12-17"
     }
   ]
 }
