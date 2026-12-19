@@ -1,38 +1,198 @@
 {
-  "updated": "2026년 12월 18일 AM 03:59",
+  "updated": "2026년 12월 19일 AM 03:55",
   "count": 312,
   "articles": [
     {
       "category": "industry",
       "title": "LOOM으로 디자인하기",
       "summary": "Figma 대신 LOOM을 사용하여 디자인하는 방법을 소개한다. LOOM은 팀원들이 같은 맥락에서 디자인할 수 있도록 돕는 도구이다.",
-      "summary_full": "이 글에서는 Figma 대신 LOOM을 활용하여 디자인하는 과정을 다룬다. LOOM은 사용자들이 협업하여 동일한 이해를 바탕으로 디자인할 수 있도록 지원한다. 이를 통해 팀원 간의 소통이 원활해지고, 디자인 품질이 향상된다. LOOM의 제작 과정을 통해 실질적인 디자인 경험을 공유한다.",
+      "summary_full": "이 글에서는 Figma 대신 LOOM을 활용하여 디자인하는 과정을 설명한다. LOOM은 팀원들이 동일한 이해를 바탕으로 디자인 작업을 진행할 수 있도록 지원한다. 이를 통해 보다 협업적인 디자인 환경을 조성할 수 있다. LOOM의 제작 과정을 통해 효과적인 디자인 방법론을 제시한다.",
       "keywords": [
         "LOOM",
         "디자인",
         "협업"
       ],
       "source": "오늘의집 Culture",
-      "date": "12월 18일",
-      "publishedAt": "2026-12-18T03:58:00.592Z",
+      "date": "12월 19일",
+      "publishedAt": "2026-12-19T03:54:09.799Z",
       "url": "https://www.bucketplace.com/post/2026-12-02-%EC%9E%98-%EB%A7%8C%EB%93%A0-%ED%99%94%EB%A9%B4-%EB%A7%90%EA%B3%A0-%EC%9A%B0%EB%A6%AC-%ED%99%94%EB%A9%B4-figma-%EB%A7%90%EA%B3%A0-loom%EC%9C%BC%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EA%B8%B0/",
-      "collectedAt": "2026-12-18"
+      "collectedAt": "2026-12-19"
     },
     {
       "category": "design",
       "title": "Daily Prompt 전체",
-      "summary": "Daily Prompt의 모든 내용을 포함합니다. 다양한 주제와 아이디어를 제공합니다.",
-      "summary_full": "Daily Prompt는 창의적인 글쓰기와 아이디어 생성을 위한 다양한 주제를 제공합니다. 이 자료는 작가들이 영감을 얻고, 글쓰기 연습을 할 수 있도록 돕습니다. 각 프롬프트는 독창적인 사고를 촉진하며, 다양한 장르에 적용할 수 있습니다. 이를 통해 사용자는 자신의 글쓰기 능력을 향상시킬 수 있습니다.",
+      "summary": "Daily Prompt의 모든 내용을 다룹니다. 다양한 주제와 아이디어를 제공합니다.",
+      "summary_full": "Daily Prompt는 창의력을 자극하는 다양한 주제를 제공합니다. 매일 새로운 아이디어를 통해 글쓰기 연습을 할 수 있습니다. 이 자료는 작가와 창작자에게 유용한 도구로 활용될 수 있습니다. 또한, 다양한 형식의 글쓰기에도 적용할 수 있습니다.",
       "keywords": [
-        "프롬프트",
-        "창의적 글쓰기",
-        "아이디어 생성"
+        "Daily Prompt",
+        "창의력",
+        "글쓰기"
       ],
       "source": "Secondbrush Blog",
-      "date": "12월 18일",
-      "publishedAt": "2026-12-18T03:57:56.252Z",
+      "date": "12월 19일",
+      "publishedAt": "2026-12-19T03:54:05.118Z",
       "url": "https://blog.secondbrush.co.kr/tag/daily-prompt/",
-      "collectedAt": "2026-12-18"
+      "collectedAt": "2026-12-19"
+    },
+    {
+      "category": "design",
+      "title": "앤트로픽, 4만 3,000개의 AI 에이전트 동시 가동",
+      "summary": "앤트로픽이 약 4만 3,000개의 AI 에이전트를 동시에 운영하고 있다. 이는 정규직 직원 수의 8배에 해당한다.",
+      "summary_full": "앤트로픽은 자사의 AI 에이전트를 약 4만 3,000개 동시 가동하고 있다. 이 수치는 정규직 직원 수인 약 5,300명의 8배에 달한다. 이러한 대규모 운영은 회사의 AI 기술력과 효율성을 보여준다. 앤트로픽의 AI 에이전트는 다양한 업무를 수행하며, 인력의 보완 역할을 하고 있다.",
+      "keywords": [
+        "앤트로픽",
+        "AI 에이전트",
+        "동시 가동"
+      ],
+      "source": "TMSS 매거진",
+      "date": "12월 19일",
+      "publishedAt": "2026-12-19T03:54:00.070Z",
+      "url": "https://tmssmag.com/article/anthropic-43000-internal-agents-scaling-report",
+      "collectedAt": "2026-12-19"
+    },
+    {
+      "category": "frontend",
+      "title": "증명이 다가온다 — Stripe는 여전히 당신을 놀라게 할 것이다",
+      "summary": "Anthropic이 Rust와 유사한 언어 Rattle을 출시했다. 이 언어는 함수가 계약을 가지고 있으며, 컴파일러가 프로그램을 검증할 수 있다.",
+      "summary_full": "Anthropic이 이번 주에 Rattle이라는 Rust 유사 언어를 출시했다. 이 언어는 함수가 'requires'와 'ensures' 계약을 가지고 있으며, 컴파일러는 프로그램을 x86 바이트까지 검증할 수 있다. README에서는 검증된 zlib와 검증된 컴파일러의 데모를 보여준다. 나는 Laravel 앱에서 Stripe와 웹훅 오류를 수정하는 일을 하고 있다.",
+      "keywords": [
+        "Anthropic",
+        "Rattle",
+        "Stripe"
+      ],
+      "source": "dev.to",
+      "date": "12월 19일",
+      "publishedAt": "2026-12-19T03:53:23.000Z",
+      "url": "https://dev.to/ahmedashrafmemon/proofs-are-coming-stripe-will-still-surprise-you-2oak",
+      "collectedAt": "2026-12-19"
+    },
+    {
+      "category": "trend",
+      "title": "아이들을 위한 무료 프린트 색칠 페이지 만들기: 인쇄 중심 웹사이트의 교훈",
+      "summary": "색칠 페이지는 화면에서 간단해 보이지만, 인쇄를 누르면 문제가 발생할 수 있다. 부모는 불안한 아이 옆에서 PDF 파일을 찾기 어려워하며, 전체 경험이 실패로 돌아갈 수 있다.",
+      "summary_full": "색칠 페이지는 화면에서 간단해 보이지만, 인쇄를 누르면 프린터 여백에 의해 테두리가 잘리거나, 썸네일에서 선명해 보였던 선이 종이에 인쇄되면 흐릿하게 보일 수 있다. 부모는 불안한 아이 옆에서 PDF 파일을 찾기 위해 가입 양식 뒤에 숨겨진 파일을 찾기 어려워하며, 이로 인해 전체 경험이 실패로 돌아갈 수 있다. 이러한 문제를 해결하기 위한 방법과 교훈을 제시한다.",
+      "keywords": [
+        "색칠 페이지",
+        "프린트 경험",
+        "웹사이트 디자인"
+      ],
+      "source": "dev.to",
+      "date": "12월 19일",
+      "publishedAt": "2026-12-19T03:48:56.000Z",
+      "url": "https://dev.to/colorkidplay/building-free-printable-coloring-pages-for-kids-lessons-from-a-print-first-website-phi",
+      "collectedAt": "2026-12-19"
+    },
+    {
+      "category": "ai",
+      "title": "Anthropic, 차기 Claude Opus의 LLM 사전 학습 연구 차단 기능 도입 계획",
+      "summary": "Anthropic이 차기 Claude Opus에 LLM 사전 학습 연구 차단 기능을 도입할 계획이다. 이는 AI 모델의 안전성을 높이기 위한 조치로 보인다.",
+      "summary_full": "Anthropic은 차기 Claude Opus 모델에 LLM 사전 학습 연구 차단 기능을 도입할 계획을 발표했다. 이 기능은 AI 모델이 안전하게 학습할 수 있도록 지원하는 데 중점을 두고 있다. 이를 통해 연구자들은 AI의 잠재적인 위험을 줄이고, 보다 신뢰할 수 있는 모델을 개발할 수 있을 것으로 기대된다. 이러한 변화는 AI 기술의 발전과 함께 안전성을 강화하는 방향으로 나아가는 중요한 단계로 평가된다.",
+      "keywords": [
+        "Anthropic",
+        "Claude Opus",
+        "LLM 사전 학습"
+      ],
+      "source": "Google News Anthropic",
+      "date": "12월 19일",
+      "publishedAt": "2026-12-19T02:03:09.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY25vcWJuU2NRQ01ScDY0TkprX0R3ZEF5c3gzbTE4bm5pblhDam1ya1NQdFRDcWFvcU0tcTc3WHNuZ093TVVhbnpYMkVSTV9tUmtKNUxva1c5OWU3UVVCWmJNSGJlZ2tLZGRUeTVRa205cllCR2NRc0Vld3ZzakVpY2g1RDR3aFJ3ZEVZdlBmYVVQMENkLXR0Qw?oc=5",
+      "collectedAt": "2026-12-19"
+    },
+    {
+      "category": "trend",
+      "title": "내부 거래 혐의에서 무죄 판결을 받은 군인, 폴리마켓 사건의 이정표",
+      "summary": "특수부대 군인이 니콜라스 마두로의 체포를 예측하며 40만 달러 이상을 베팅한 사건에서 무죄 판결을 받았다. 이는 예측 시장에서의 내부 거래 단속을 위한 연방 정부의 노력에 차질을 빚는 결과가 되었다.",
+      "summary_full": "특수부대 군인이 니콜라스 마두로의 체포를 예측하며 40만 달러 이상을 베팅한 사건에서 무죄 판결을 받았다. 이 사건의 분할 평결은 예측 시장에서의 내부 거래 단속을 위한 연방 정부의 노력에 차질을 빚는 결과가 되었다. 법원은 내부 거래의 정의와 예측 시장의 특수성을 고려하여 판결을 내렸다. 이로 인해 향후 유사 사건에 대한 법적 기준이 더욱 복잡해질 것으로 예상된다.",
+      "keywords": [
+        "내부 거래",
+        "폴리마켓",
+        "니콜라스 마두로"
+      ],
+      "source": "wired.com",
+      "date": "12월 18일",
+      "publishedAt": "2026-12-18T23:41:56.000Z",
+      "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+      "collectedAt": "2026-12-19"
+    },
+    {
+      "category": "industry",
+      "title": "미국 법무부의 ADA 제2조 웹 접근성 규칙 설명",
+      "summary": "이 기사는 ADA 제2조에 따른 웹 접근성 규칙의 주요 내용과 마감일, 예외 사항을 설명합니다. 웹사이트의 접근성을 높이기 위한 법적 요구사항에 대한 이해를 돕습니다.",
+      "summary_full": "이 기사는 미국 법무부의 ADA 제2조 웹 접근성 규칙에 대한 설명을 제공합니다. 규칙의 주요 내용과 마감일, 예외 사항을 다루고 있습니다. 웹사이트 운영자들이 준수해야 할 법적 요구사항을 이해하는 데 도움을 줍니다. 이를 통해 모든 사용자가 웹 콘텐츠에 접근할 수 있도록 하는 중요성을 강조합니다.",
+      "keywords": [
+        "ADA",
+        "웹 접근성",
+        "법무부"
+      ],
+      "source": "uxdesign.cc",
+      "date": "12월 18일",
+      "publishedAt": "2026-12-18T20:53:06.000Z",
+      "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+      "collectedAt": "2026-12-19"
+    },
+    {
+      "category": "industry",
+      "title": "아마존, 2027년부터 Zipline 드론으로 30분 배송 서비스 도입",
+      "summary": "아마존은 2027년부터 Zipline과 협력하여 30분 배송 서비스인 아마존 나우의 일부 주문을 드론으로 배송할 예정이다. 이는 아마존이 경쟁사의 드론을 처음으로 사용하는 사례이다.",
+      "summary_full": "아마존은 드론 배송 회사 Zipline과 계약을 체결하여 2027년부터 일부 주문을 드론으로 배송할 계획이다. 이 서비스는 주로 30분 배송을 목표로 하는 아마존 나우에 적용된다. 아마존은 이 계약이 자사의 프라임 에어 플릿과 보완적이라고 밝혔다. Zipline은 현재 13개 미국 주에서 운영되고 있다.",
+      "keywords": [
+        "아마존",
+        "Zipline",
+        "드론 배송"
+      ],
+      "source": "thenextweb.com",
+      "date": "12월 18일",
+      "publishedAt": "2026-12-18T19:38:20.000Z",
+      "url": "https://thenextweb.com/news/amazon-zipline-drone-delivery-amazon-now-2027",
+      "collectedAt": "2026-12-19"
+    },
+    {
+      "category": "ai",
+      "title": "AI 연구에서 인간 감독 측정",
+      "summary": "OpenAI는 AI 연구에서 인간의 감독을 측정하고, Codex가 실험을 설계할 때 내리는 결정들을 추적합니다. 연구자들이 이러한 결정을 얼마나 자주 식별할 수 있는지를 분석합니다.",
+      "summary_full": "OpenAI는 AI 연구에서 인간의 감독을 측정하는 방법을 개발했습니다. 이 연구는 Codex가 실험을 설계할 때 내리는 결정들을 추적합니다. 또한, 연구자들이 이러한 결정들을 얼마나 자주 식별할 수 있는지를 분석하여 인간의 개입 정도를 평가합니다. 이를 통해 AI 연구의 투명성과 신뢰성을 높이는 데 기여하고자 합니다.",
+      "keywords": [
+        "AI 연구",
+        "인간 감독",
+        "Codex"
+      ],
+      "source": "OpenAI News",
+      "date": "12월 18일",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "collectedAt": "2026-12-19"
+    },
+    {
+      "category": "industry",
+      "title": "카카오 비즈니스의 AI 전략",
+      "summary": "카카오는 소비자와 사업자가 만나는 공간으로 카카오톡을 활용하고 있으며, AI 에이전트를 연결하는 데 집중하고 있습니다. 최근 카카오 비즈니스 페어와 '모두의 AI' 발표 등 다양한 행사를 통해 이러한 전략을 강화하고 있습니다.",
+      "summary_full": "카카오는 소비자와 사업자가 만나는 공간을 카카오톡으로 설정하고, AI 에이전트를 연결하는 데 많은 노력을 기울이고 있습니다. 이를 통해 양측의 상호작용을 개선하고자 합니다. 최근 카카오 비즈니스 페어와 '모두의 AI' 발표, 카나나 비즈니스 커넥트 출범식 등 다양한 행사를 통해 이러한 비즈니스 전략을 지속적으로 추진하고 있습니다. 이러한 일련의 활동은 카카오의 AI 중심 비즈니스 모델을 강화하는 데 기여하고 있습니다.",
+      "keywords": [
+        "카카오",
+        "AI",
+        "비즈니스 전략"
+      ],
+      "source": "바이라인네트워크",
+      "date": "12월 18일",
+      "publishedAt": "2026-12-18T09:31:42.000Z",
+      "url": "https://byline.network/2026/12/18_29182773-2/",
+      "collectedAt": "2026-12-19"
+    },
+    {
+      "category": "ai",
+      "title": "NVIDIA Nemotron 3.5를 활용한 아랍어 ASR: 프롬프트 언어의 중요성",
+      "summary": "NVIDIA Nemotron 3.5를 사용한 아랍어 자동 음성 인식(ASR)에서 프롬프트 언어의 중요성을 다룬다. 적절한 프롬프트 언어 선택이 ASR 성능에 미치는 영향을 설명한다.",
+      "summary_full": "NVIDIA Nemotron 3.5는 아랍어 자동 음성 인식(ASR) 기술을 제공한다. 이 기술에서 프롬프트 언어의 선택이 ASR의 정확도와 효율성에 중요한 역할을 한다. 다양한 프롬프트 언어가 ASR 시스템의 반응성과 이해도를 어떻게 변화시키는지를 분석한다. 결과적으로, 적절한 프롬프트 언어가 ASR 성능을 극대화하는 데 필수적임을 강조한다.",
+      "keywords": [
+        "NVIDIA",
+        "Nemotron 3.5",
+        "아랍어 ASR"
+      ],
+      "source": "HuggingFace Blog",
+      "date": "12월 18일",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "collectedAt": "2026-12-19"
     },
     {
       "category": "design",
@@ -197,8 +357,8 @@
     {
       "category": "ai",
       "title": "미스트랄 5. 나노와 플래시",
-      "summary": "미스트랄 5. 나노와 플래시는 최신 기술을 적용한 혁신적인 제품입니다. 이 제품은 성능과 효율성을 극대화하여 다양한 용도로 활용될 수 있습니다.",
-      "summary_full": "미스트랄 5. 나노와 플래시는 최신 기술을 적용하여 성능과 효율성을 극대화한 혁신적인 제품입니다. 이 제품은 다양한 용도로 활용될 수 있으며, 특히 고속 데이터 처리에 적합합니다. 또한, 나노 기술을 활용하여 소형화와 경량화를 이루었습니다. 플래시 메모리 기술을 통해 빠른 데이터 접근 속도를 제공합니다.",
+      "summary": "미스트랄 5. 나노와 플래시는 최신 기술을 적용한 혁신적인 제품입니다. 이 제품은 성능과 효율성을 극대화하여 다양한 분야에서 활용될 수 있습니다.",
+      "summary_full": "미스트랄 5. 나노와 플래시는 최신 기술을 적용하여 성능과 효율성을 극대화한 혁신적인 제품입니다. 이 제품은 특히 고속 데이터 처리와 저전력 소비를 목표로 설계되었습니다. 다양한 산업 분야에서의 활용 가능성을 가지고 있으며, 사용자에게 최적의 솔루션을 제공합니다. 앞으로의 기술 발전에 큰 기여를 할 것으로 기대됩니다.",
       "keywords": [
         "미스트랄",
         "나노",
@@ -208,13 +368,13 @@
       "date": "12월 17일",
       "publishedAt": "2026-12-17T12:00:06.000Z",
       "url": "https://mistral.ai/news/mistral-5",
-      "collectedAt": "2026-12-18"
+      "collectedAt": "2026-12-19"
     },
     {
       "category": "design",
       "title": "바이브 코딩의 접근성 부채",
-      "summary": "바이브 코딩은 프로그래밍 산업에서 AI를 활용하여 웹사이트와 애플리케이션을 구축하는 새로운 작업 흐름을 설명하는 현대 용어이다. 이 과정에서 전문가들은 엄격한 감사와 편집 대신 일상적인 '바이브'에 따라 결과물을 조정하게 된다.",
-      "summary_full": "바이브 코딩은 AI가 생성한 프롬프트와 알고리즘을 통해 웹사이트와 애플리케이션의 대부분 기초를 만드는 현대적인 프로그래밍 작업 방식이다. 결과물은 전문가들이 일상적인 '바이브'를 기준으로 조정하며, 이는 접근성 부채를 초래할 수 있다. 이 방법은 배달 시간을 단축시킬 수 있지만, 접근성 문제를 간과할 위험이 있다. 따라서 AI 기반 개발의 접근성을 높이는 방법에 대한 논의가 필요하다.",
+      "summary": "바이브 코딩은 AI를 활용하여 웹사이트와 애플리케이션을 구축하는 현대적인 프로그래밍 워크플로우를 설명한다. 이 과정에서 전문가들은 엄격한 감사 및 편집 대신 일상적인 '바이브'에 따라 결과물을 조정하지만, 이로 인해 접근성 부채가 발생할 수 있다.",
+      "summary_full": "바이브 코딩은 AI를 사용하여 웹사이트와 애플리케이션을 구축하는 새로운 프로그래밍 방식이다. AI는 생성 프롬프트와 알고리즘을 통해 대부분의 기초를 생성하고, 전문가들은 결과물을 일상적인 '바이브'에 따라 조정한다. 이로 인해 배달 시간은 빨라질 수 있지만, 접근성 부채가 발생할 위험이 있다. 따라서 접근성 문제를 간과하지 않는 것이 중요하다.",
       "keywords": [
         "바이브 코딩",
         "AI",
@@ -224,23 +384,23 @@
       "date": "12월 17일",
       "publishedAt": "2026-12-17T08:00:00.000Z",
       "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-      "collectedAt": "2026-12-18"
+      "collectedAt": "2026-12-19"
     },
     {
       "category": "design",
       "title": "2027 UX·UI 트렌드 3선",
-      "summary": "2027년의 UX·UI 디자인 트렌드에 대한 주요 사항을 다룬 기사이다. 기업들이 이 트렌드를 이해하고 적용하는 것이 중요하다고 강조한다.",
-      "summary_full": "이 기사는 2027년에 주목해야 할 UX·UI 디자인 트렌드 3가지를 소개한다. 첫째, 사용자 경험을 극대화하는 인터페이스의 중요성이 강조된다. 둘째, 개인화된 디자인이 더욱 중요해질 것으로 예상된다. 셋째, 지속 가능성과 접근성을 고려한 디자인이 필수적이라는 점을 언급한다.",
+      "summary": "2027년의 UX·UI 트렌드에 대해 알아야 할 세 가지 주요 요소를 소개한다. 기업들이 이 트렌드를 이해하고 적용하는 것이 중요하다.",
+      "summary_full": "2027년에는 사용자 경험(UX)과 사용자 인터페이스(UI) 디자인에서 중요한 변화가 예상된다. 이 기사에서는 기업들이 주목해야 할 세 가지 트렌드를 다룬다. 이러한 트렌드는 고객의 요구에 부응하고, 경쟁력을 유지하는 데 필수적이다. 따라서 기업들은 이러한 트렌드를 미리 파악하고 준비하는 것이 필요하다.",
       "keywords": [
-        "UX",
-        "UI",
-        "디자인 트렌드"
+        "UX 트렌드",
+        "UI 트렌드",
+        "디자인 변화"
       ],
       "source": "Google News Design (KR)",
       "date": "12월 17일",
       "publishedAt": "2026-12-17T07:29:59.000Z",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZWDFpYzVXM0xZUlVObGdheFgwYXkyOEhiVE5aRnRaV3pFZXBQcFNHR3EtdjNTam1IeWtsTkRKTmRpRzVxcUlORXdOMkJwdw?oc=5",
-      "collectedAt": "2026-12-18"
+      "collectedAt": "2026-12-19"
     },
     {
       "category": "industry",
@@ -292,19 +452,35 @@
     },
     {
       "category": "figma",
-      "title": "SAML SSO가 구성된 Figma Enterprise 및 Organization 플랜의 관리자 기능",
-      "summary": "Figma Enterprise 및 Organization 플랜의 관리자들은 이제 OpenAI 발급 신원 또는 Okta Cross App Access를 사용하여 팀을 위해 Figma 플러그인을 한 번 설정할 수 있습니다. 팀원들은 별도의 로그인이나 설정 단계 없이 기존 Figma 권한으로 ChatGPT, Codex 및 dots에서 Figma를 사용할 수 있습니다.",
-      "summary_full": "SAML SSO가 구성된 Figma Enterprise 및 Organization 플랜의 관리자들은 OpenAI 발급 신원 또는 Okta Cross App Access를 통해 팀을 위한 Figma 플러그인을 한 번만 설정할 수 있습니다. 이를 통해 팀원들은 별도의 로그인이나 추가 설정 없이 기존 Figma 권한으로 ChatGPT, Codex, dots에서 Figma를 사용할 수 있습니다. 이 기능은 ChatGPT Business 및 Enterprise 플랜의 자격이 있는 사용자에게 베타로 제공됩니다. 따라서 팀의 협업 효율성을 높일 수 있습니다.",
+      "title": "Figma 엔터프라이즈 및 조직 플랜의 관리자 기능",
+      "summary": "SAML SSO가 설정된 Figma 엔터프라이즈 및 조직 플랜의 관리자는 팀을 위해 Figma 플러그인을 한 번만 설정할 수 있습니다. 팀원들은 별도의 로그인 없이 ChatGPT, Codex 및 dots에서 기존 Figma 권한으로 Figma를 사용할 수 있습니다.",
+      "summary_full": "SAML SSO가 설정된 Figma 엔터프라이즈 및 조직 플랜의 관리자는 OpenAI 발급 신원 또는 Okta Cross App Access를 사용하여 팀을 위해 Figma 플러그인을 한 번만 설정할 수 있습니다. 이를 통해 팀원들은 ChatGPT, Codex 및 dots에서 별도의 로그인이나 설정 단계 없이 기존 Figma 권한으로 Figma를 사용할 수 있습니다. 이 기능은 적격한 ChatGPT 비즈니스 및 엔터프라이즈 플랜에서 베타로 제공됩니다.",
       "keywords": [
         "Figma",
         "SAML SSO",
-        "OpenAI"
+        "ChatGPT"
       ],
       "source": "Figma Release Notes",
       "date": "12월 17일",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "url": "https://www.figma.com/release-notes/",
-      "collectedAt": "2026-12-18"
+      "collectedAt": "2026-12-19"
+    },
+    {
+      "category": "ai",
+      "title": "FlashProve의 발전: 새로운 기능과 향상된 효율성",
+      "summary": "FlashProve는 AI 제공자의 응답이 약속한 모델과 일치함을 증명하는 오픈 소스 연구 프로토타입입니다. 이번 릴리스에서는 더 빠른 증명기, 긴 컨텍스트, 아키텍처 숨기기 및 부동 소수점 증명에 대한 진전을 추가했습니다.",
+      "summary_full": "FlashProve는 AI 제공자의 응답이 약속한 모델과 일치함을 증명하기 위한 오픈 소스 연구 프로토타입입니다. 이번 업데이트는 더 빠른 증명기와 긴 컨텍스트를 지원하며, 아키텍처 숨기기 기능도 추가되었습니다. 또한 부동 소수점 증명에 대한 개발이 진행되고 있습니다. 이러한 개선 사항들은 FlashProve의 효율성을 크게 향상시킵니다.",
+      "keywords": [
+        "FlashProve",
+        "AI 증명",
+        "오픈 소스"
+      ],
+      "source": "Anthropic Research",
+      "date": "12월 17일",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove",
+      "collectedAt": "2026-12-19"
     },
     {
       "category": "ai",
@@ -404,19 +580,19 @@
     },
     {
       "category": "frontend",
-      "title": "애니메이션 타임라인을 활용한 리믹스 가능한 스크롤 이야기",
-      "summary": "사용자가 원하는 대로 개인적이거나 기술적인 이야기를 선택할 수 있는 형식이다. CSS-Tricks에서 손으로 작성되어 사랑으로 출판된 콘텐츠이다.",
-      "summary_full": "이 콘텐츠는 사용자가 선택할 수 있는 스토리 형식으로, 개인적이거나 기술적인 요소를 포함할 수 있다. 애니메이션 타임라인을 활용하여 스크롤링하면서 이야기를 진행하는 방식이다. CSS-Tricks에서 처음 손으로 작성되어 출판되었으며, 뉴스레터 구독을 권장한다. 다양한 스토리텔링 방식에 대한 새로운 접근을 제시한다.",
+      "title": "애니메이션 타임라인을 활용한 리믹스 가능한 스크롤텔링",
+      "summary": "사용자가 원하는 대로 개인적이거나 기술적인 이야기를 선택할 수 있는 형식이다. CSS-Tricks에서 손으로 작성하고 사랑을 담아 출판된 콘텐츠이다.",
+      "summary_full": "이 콘텐츠는 사용자가 선택할 수 있는 스토리 형식으로, 개인적이거나 기술적인 요소를 포함할 수 있다. 애니메이션 타임라인을 활용하여 스크롤링하면서 이야기를 전달하는 방식이다. 원본은 CSS-Tricks에서 손으로 작성되어 출판되었으며, 뉴스레터 구독을 권장한다. 다양한 사용자 경험을 제공하는 혁신적인 접근 방식이다.",
       "keywords": [
-        "스크롤링",
+        "스크롤텔링",
         "애니메이션",
-        "스토리텔링"
+        "CSS-Tricks"
       ],
       "source": "css-tricks.com",
       "date": "12월 16일",
       "publishedAt": "2026-12-16T15:12:41.000Z",
       "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-      "collectedAt": "2026-12-18"
+      "collectedAt": "2026-12-19"
     },
     {
       "category": "industry",
@@ -1430,9 +1606,9 @@
     },
     {
       "category": "frontend",
-      "title": "AI 시대, 디자이너의 역량 평가 과제",
-      "summary": "토스 디자인 챕터는 경력이나 포트폴리오 없이 과제로 디자이너를 선발하는 챌린지를 열었다. '여러 사람의 일정을 조율하는 캘린더'를 주제로 한 과제를 통해 디자이너의 역량을 평가했다.",
-      "summary_full": "2026년 여름, 토스 디자인 챕터는 Product Designer Challenge 2026을 개최했다. 이 챌린지는 경력이나 포트폴리오 없이 단 하나의 과제로 디자이너를 선발하는 방식이었다. 지원자들은 '여러 사람의 일정을 조율하는 캘린더'를 실제로 사용할 수 있는 형태로 제출해야 했다. 600개의 다양한 캘린더가 모였고, 이를 통해 디자이너의 역량을 평가하는 과제의 기획 과정에 대해 논의하고자 한다.",
+      "title": "AI 시대의 디자이너 역량 평가 과제",
+      "summary": "토스 디자인 챕터는 2026년 여름에 디자이너를 뽑기 위한 과제를 개최했다. 참가자들은 '여러 사람의 일정을 조율하는 캘린더'를 제작하여 제출했다.",
+      "summary_full": "2026년 여름, 토스 디자인 챕터는 경력이나 포트폴리오 없이 과제로 디자이너를 선발하는 Product Designer Challenge 2026을 열었다. 지원자들은 '여러 사람의 일정을 조율하는 캘린더'를 실제로 사용할 수 있는 형태로 제출해야 했다. 600개의 캘린더가 모였고, 이를 통해 디자이너의 역량을 평가했다. AI 시대에 디자이너의 역량을 어떻게 측정할 수 있을지에 대한 고민이 담긴 과제 기획 과정이 소개된다.",
       "keywords": [
         "AI 시대",
         "디자이너 평가",
@@ -1442,7 +1618,7 @@
       "date": "12월 10일",
       "publishedAt": "2026-12-10T04:53:00.000Z",
       "url": "https://toss.tech/article/challenge2026",
-      "collectedAt": "2026-12-18"
+      "collectedAt": "2026-12-19"
     },
     {
       "category": "ai",
@@ -3616,8 +3792,8 @@
     {
       "category": "ai",
       "title": "크래프톤, 독자 개발 LLM ‘라온-1 미니’ 출시",
-      "summary": "크래프톤이 독자적으로 개발한 LLM '라온-1 미니'를 출시했다. 이는 AI 모델 경쟁을 본격화하는 계기가 될 것으로 보인다.",
-      "summary_full": "크래프톤이 새로운 LLM '라온-1 미니'를 출시하며 AI 모델 개발에 박차를 가하고 있다. 이 모델은 크래프톤의 독자적인 기술로 개발되었으며, 시장에서의 경쟁력을 높일 것으로 기대된다. AI 분야에서의 경쟁이 심화되고 있는 가운데, 크래프톤의 이번 출시는 주목받고 있다. 앞으로의 AI 기술 발전에 큰 영향을 미칠 가능성이 있다.",
+      "summary": "크래프톤이 새로운 AI 모델인 ‘라온-1 미니’를 출시했다. 이는 AI 모델 경쟁을 더욱 치열하게 만들 것으로 기대된다.",
+      "summary_full": "크래프톤이 독자적으로 개발한 LLM ‘라온-1 미니’를 출시했다. 이 모델은 AI 기술의 발전을 선도하며, 기업 간 경쟁을 더욱 심화시킬 것으로 보인다. 크래프톤은 이 모델을 통해 다양한 AI 응용 분야에서의 활용 가능성을 모색하고 있다. 이를 통해 AI 시장에서의 입지를 강화할 계획이다.",
       "keywords": [
         "크래프톤",
         "라온-1 미니",
@@ -3627,7 +3803,7 @@
       "date": "11월 25일",
       "publishedAt": "2026-11-25T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEWF9USmtPQUdIajlhN2xSOTMyTkhTUXkydVJGREw4YlRMTG5XOWJSc3FwQVFoVno2RUd5MlU0d3hvcXBpd0tSOWM5cnpmU2lPaU9aenhSWVVzdmxTUFBKa01n?oc=5",
-      "collectedAt": "2026-12-18"
+      "collectedAt": "2026-12-19"
     },
     {
       "category": "frontend",
@@ -4708,134 +4884,6 @@
       "collectedAt": "2026-11-19"
     },
     {
-      "category": "frontend",
-      "title": "WebRTC 앱의 여섯 가지 프로덕션 버그와 이를 고정하는 테스트",
-      "summary": "Chatter3는 1:1 영어 회화 앱으로, 여섯 가지 프로덕션 버그와 이를 해결하기 위한 코드 및 테스트를 기록한 엔지니어링 로그를 소개한다.",
-      "summary_full": "Chatter3는 무료 1:1 영어 회화 앱으로, 두 학습자가 다섯 분 동안 비디오 통화를 진행한다. 이 글에서는 프로덕션에 도달한 여섯 가지 버그를 다루며, 각 버그에 대한 코드와 이를 수정하기 위한 테스트를 제시한다. 버그 수정 과정에서의 경험과 교훈도 함께 공유된다. 이를 통해 안정적인 앱 운영을 위한 중요성을 강조한다.",
-      "keywords": [
-        "WebRTC",
-        "버그 수정",
-        "테스트"
-      ],
-      "source": "dev.to",
-      "date": "11월 18일",
-      "publishedAt": "2026-11-18T05:54:48.000Z",
-      "url": "https://dev.to/chatter3_lab/six-production-bugs-in-a-webrtc-app-with-the-tests-that-keep-them-fixed-25oj",
-      "collectedAt": "2026-11-18"
-    },
-    {
-      "category": "trend",
-      "title": "Z세대의 3분의 1 이상, AI에 의존해 친구를 찾다",
-      "summary": "온라인 친구나 AI를 사회적 동반자로 사용하는 젊은이들이 그렇지 않은 이들보다 외로움을 느낄 가능성이 더 높다는 새로운 갤럽 보고서가 발표됐다.",
-      "summary_full": "젊은 세대가 온라인 친구나 AI를 친구로 삼는 경우, 외로움을 느낄 확률이 증가한다. 갤럽의 새로운 보고서에 따르면, 이러한 경향은 특히 Z세대에서 두드러진다. AI와의 상호작용이 사회적 관계를 대체할 수 있지만, 이는 외로움으로 이어질 수 있다. 따라서, AI의 사용이 긍정적인지 부정적인지에 대한 논의가 필요하다.",
-      "keywords": [
-        "Z세대",
-        "AI친구",
-        "외로움"
-      ],
-      "source": "wired.com",
-      "date": "11월 18일",
-      "publishedAt": "2026-11-18T05:01:00.000Z",
-      "url": "https://www.wired.com/story/over-a-third-of-gen-z-rely-on-ai-for-friendship/",
-      "collectedAt": "2026-11-18"
-    },
-    {
-      "category": "trend",
-      "title": "정적 웹사이트에서 대형 카드 인쇄하기",
-      "summary": "GentlePoints를 만들 때 독자가 편안한 거리에서 읽을 수 있도록 카드를 설계했습니다. 카드 레이아웃을 하기 전에 안전 영역을 확보하는 것이 중요합니다.",
-      "summary_full": "GentlePoints를 만들 때 독자가 편안한 거리에서 읽을 수 있도록 카드를 설계했습니다. 이를 위해 A4 및 Letter 페이지 크기를 사용하고, 카드 레이아웃을 하기 전에 안전 영역을 확보하는 것이 중요합니다. 이 과정은 독자가 카드를 쉽게 읽을 수 있도록 돕습니다. 최종적으로, 카드를 효과적으로 인쇄할 수 있는 방법을 제시합니다.",
-      "keywords": [
-        "카드 인쇄",
-        "정적 웹사이트",
-        "디자인"
-      ],
-      "source": "dev.to",
-      "date": "11월 18일",
-      "publishedAt": "2026-11-18T04:42:20.000Z",
-      "url": "https://dev.to/gentlepoints/printing-large-type-cards-from-a-static-website-2n6o",
-      "collectedAt": "2026-11-18"
-    },
-    {
-      "category": "industry",
-      "title": "마이크로소프트, 코파일럿을 OS의 지위에 올리다",
-      "summary": "마이크로소프트의 코파일럿이 사용자 보조도구에서 새로운 운영체제로 자리잡았다. 사티아 나델라 회장은 이를 이그나이트 2026 컨퍼런스에서 발표했다.",
-      "summary_full": "마이크로소프트의 생성형 AI 도구인 코파일럿이 이제 OS의 지위를 차지하게 되었다. 사티아 나델라 회장은 이 사실을 샌프란시스코에서 열린 이그나이트 2026 컨퍼런스에서 강조했다. 코파일럿은 사용자 보조도구로 시작했으나, 이제는 새로운 운영체제로 발전하였다. 이는 마이크로소프트의 기술 혁신을 보여주는 사례로 평가된다.",
-      "keywords": [
-        "마이크로소프트",
-        "코파일럿",
-        "운영체제"
-      ],
-      "source": "바이라인네트워크",
-      "date": "11월 18일",
-      "publishedAt": "2026-11-18T03:00:59.000Z",
-      "url": "https://byline.network/2026/11/18-646/",
-      "collectedAt": "2026-11-18"
-    },
-    {
-      "category": "industry",
-      "title": "연구자의 가치란 무엇인가?",
-      "summary": "연구의 중요성에 대한 논의는 기술 이야기와는 다르며, AI의 발전으로 인간의 마찰이 가장 귀중한 자산이 되고 있다.",
-      "summary_full": "연구자들은 팀의 성숙도를 높여 자신의 연구가 성공에 기여하는 가치를 이해하도록 노력해왔다. 연구의 가치는 단순한 기술적 성과를 넘어서 인간의 상호작용과 마찰에서 더욱 드러난다. AI의 발전으로 인해 인간의 역할이 더욱 중요해지고 있으며, 이는 연구자들이 직면한 새로운 도전이다. 따라서 연구의 가치는 기술적 요소뿐만 아니라 인간적 요소에서도 찾아야 한다.",
-      "keywords": [
-        "연구자",
-        "AI",
-        "인간의 마찰"
-      ],
-      "source": "uxdesign.cc",
-      "date": "11월 17일",
-      "publishedAt": "2026-11-17T23:26:24.000Z",
-      "url": "https://uxdesign.cc/what-is-a-researchers-worth-ea14c95c6d12?source=rss----138adf9c44c---4",
-      "collectedAt": "2026-11-18"
-    },
-    {
-      "category": "industry",
-      "title": "AI 에이전트로 훌륭한 영상 만들기",
-      "summary": "AI 비디오 에이전트를 통해 간단한 문장으로 영상을 제작할 수 있다. 좋은 영상을 얻기 위해서는 요청하는 방법과 창의적인 아이디어가 중요하다.",
-      "summary_full": "오늘날 누구나 간단한 문장으로 AI 비디오 에이전트에게 영상을 요청하고 결과물을 받을 수 있다. 하지만 좋은 영상을 얻기 위해서는 요청하는 방법을 잘 알고, 요청할 가치가 있는 창의적인 아이디어가 필요하다. 소규모 비즈니스나 팀을 운영하는 경우 AI를 활용하는 것이 유용할 수 있다. 이 이야기는 The Next Web에서 계속된다.",
-      "keywords": [
-        "AI",
-        "비디오 제작",
-        "창의적인 아이디어"
-      ],
-      "source": "thenextweb.com",
-      "date": "11월 17일",
-      "publishedAt": "2026-11-17T20:36:12.000Z",
-      "url": "https://thenextweb.com/news/how-to-make-great-video-ai-agent",
-      "collectedAt": "2026-11-18"
-    },
-    {
-      "category": "ai",
-      "title": "앤트로픽, 클로드 API 앱 연결 결제 베타 출시",
-      "summary": "앤트로픽이 클로드 API 앱을 위한 연결 결제의 베타 버전을 출시했다. 이로 인해 개발자들은 보다 쉽게 앱 내 결제 기능을 통합할 수 있게 된다.",
-      "summary_full": "앤트로픽이 클로드 API 앱을 위한 새로운 연결 결제 베타 버전을 출시했다. 이 서비스는 개발자들이 앱 내에서 결제 기능을 통합하는 과정을 간소화할 예정이다. 이를 통해 사용자 경험이 향상되고, 다양한 결제 옵션이 제공될 것으로 기대된다. 앤트로픽은 이러한 기능이 개발자와 사용자 모두에게 유익할 것이라고 밝혔다.",
-      "keywords": [
-        "앤트로픽",
-        "클로드 API",
-        "연결 결제"
-      ],
-      "source": "Google News Anthropic",
-      "date": "11월 17일",
-      "publishedAt": "2026-11-17T17:57:02.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcjBacEkyTm1zbU5selFCUGhCc0tnRjNlNHJVS3JOcjJ5QzktZnlObXJRVzg5Z0lGSGlzSDdvMFZuUFhCcTlkS3lMbUE4V1hzMUFubV84eURhS3ZfRWl5SmlWc25XZldUTFVqNmVuLXpQbFpzWVo3NTJjRVpwSHdJd2dQWGJGN2liMTFj?oc=5",
-      "collectedAt": "2026-11-18"
-    },
-    {
-      "category": "ai",
-      "title": "GPT-6.2 아스트라와 솔 소개",
-      "summary": "GPT-6.2 아스트라와 솔은 더 나은 전문 출력과 코딩, 컴퓨터 사용, 효율성을 제공합니다. ChatGPT Work, Codex, API에서 더 낮은 비용으로 개선된 성능을 보여줍니다.",
-      "summary_full": "GPT-6.2 아스트라와 솔은 최신 기술로 더 나은 전문적인 결과물을 제공합니다. 이 모델은 코딩과 컴퓨터 사용에서의 효율성을 높이며, 비용을 절감하는 데 기여합니다. ChatGPT Work, Codex, API 등 다양한 플랫폼에서 활용될 수 있습니다. 이를 통해 사용자들은 더 나은 성과를 얻을 수 있습니다.",
-      "keywords": [
-        "GPT-6.2",
-        "아스트라",
-        "솔"
-      ],
-      "source": "OpenAI News",
-      "date": "11월 17일",
-      "publishedAt": "2026-11-17T17:45:00.000Z",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "collectedAt": "2026-11-18"
-    },
-    {
       "category": "design",
       "title": "AI 2027 컨퍼런스 소개",
       "summary": "AI가 디자인과 구축 방식을 변화시키고 있으며, 2027년의 전망을 논의하는 온라인 반일 행사입니다.",
@@ -4882,54 +4930,6 @@
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "url": "https://www.anthropic.com/research/claude-black-hole-physics",
       "collectedAt": "2026-11-23"
-    },
-    {
-      "category": "frontend",
-      "title": "스크롤 기반 애니메이션의 혁신",
-      "summary": "CSS를 활용한 스크롤 기반 애니메이션 기법을 소개한다. 음성 인식을 통해 진행 상황에 따라 텍스트를 강조하는 방식으로, 예측 가능한 효과를 구현할 수 있다.",
-      "summary_full": "이 글에서는 CSS를 이용한 스크롤 기반 애니메이션 기법을 다룬다. 사용자가 음성으로 진행 상황을 인식할 수 있도록 하여, 텍스트가 점진적으로 강조되는 효과를 보여준다. 이러한 애니메이션은 하나의 진행 값에 의해 구동되는 통합된 효과로 구현된다. 원래 CSS-Tricks에 사랑을 담아 손으로 작성된 이 기법은 웹 디자인에 새로운 가능성을 제시한다.",
-      "keywords": [
-        "CSS",
-        "애니메이션",
-        "스크롤 기반"
-      ],
-      "source": "css-tricks.com",
-      "date": "11월 16일",
-      "publishedAt": "2026-11-16T16:47:05.000Z",
-      "url": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
-      "collectedAt": "2026-11-18"
-    },
-    {
-      "category": "ai",
-      "title": "취약점 공개 정책 일정 업데이트",
-      "summary": "우리의 취약점 공개 정책에서 고위험 및 중대한 문제의 공개 기간을 90일에서 30일로 단축합니다. 기타 문제에 대해서는 45일로 설정합니다.",
-      "summary_full": "우리의 협조적 취약점 공개(CVD) 정책에서 고위험 및 중대한 문제의 공개 기간을 90일에서 30일로 단축합니다. 모든 다른 문제에 대해서는 공개 기간을 45일로 설정합니다. 이러한 변경은 취약점 대응의 효율성을 높이기 위한 것입니다. 정책의 업데이트는 보안 커뮤니티와의 협력을 강화하는 데 기여할 것입니다.",
-      "keywords": [
-        "취약점",
-        "공개 정책",
-        "보안"
-      ],
-      "source": "Anthropic Research",
-      "date": "11월 16일",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
-      "collectedAt": "2026-11-18"
-    },
-    {
-      "category": "ai",
-      "title": "Hugging Face와 OpenRouter의 협력으로 오픈 가중치 모델 실행 용이해져",
-      "summary": "Hugging Face와 OpenRouter가 협력하여 오픈 가중치 모델을 쉽게 실행할 수 있도록 지원한다. 이로 인해 개발자들은 더 간편하게 모델을 활용할 수 있게 된다.",
-      "summary_full": "Hugging Face와 OpenRouter가 협력하여 오픈 가중치 모델을 쉽게 실행할 수 있는 환경을 제공한다. 두 회사의 협업은 개발자들이 복잡한 설정 없이도 모델을 사용할 수 있도록 돕는다. 이러한 변화는 AI 모델의 접근성을 높이고, 다양한 응용 프로그램에서의 활용을 촉진할 것으로 기대된다. 결과적으로, 오픈 가중치 모델의 사용이 더욱 보편화될 전망이다.",
-      "keywords": [
-        "Hugging Face",
-        "OpenRouter",
-        "오픈 가중치 모델"
-      ],
-      "source": "HuggingFace Blog",
-      "date": "11월 16일",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "url": "https://huggingface.co/blog/openrouter",
-      "collectedAt": "2026-11-18"
     },
     {
       "category": "ai",
@@ -4998,18 +4998,18 @@
     {
       "category": "design",
       "title": "죽은 언어를 위한 디자인",
-      "summary": "모든 언어 앱은 라틴어를 위해 만들어진 교수법을 계승했다. 이러한 배경을 이해하는 것이 앱 자체에서 배우는 것보다 더 유용한 디자인 교훈이다.",
-      "summary_full": "1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이를 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경이 현재의 언어 학습 앱에 어떻게 영향을 미쳤는지를 이해하는 것이 중요하다. 결국, 언어 교육의 방식은 과거의 유산을 반영하고 있다.",
+      "summary": "모든 언어 앱은 라틴어를 위해 만들어진 교수법을 계승하고 있다. 이러한 배경을 이해하는 것이 앱 자체에서 배우는 것보다 더 유용한 디자인 교훈이 된다.",
+      "summary_full": "1788년 프로이센은 대학과 공무원 시험에 필요한 표준화된 국가 시험인 아비투르를 도입했다. 이 시험을 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경이 현재의 언어 학습 앱 디자인에 어떤 영향을 미쳤는지를 이해하는 것이 중요하다. 이는 언어 교육의 발전과 관련된 중요한 통찰을 제공한다.",
       "keywords": [
-        "언어 앱",
-        "라틴어",
-        "아비투르"
+        "언어 학습",
+        "디자인 교훈",
+        "라틴어 교수법"
       ],
       "source": "alistapart.com",
       "date": "6월 30일",
       "publishedAt": "2026-06-30T16:22:27.000Z",
       "url": "https://alistapart.com/article/designed-for-a-dead-language/",
-      "collectedAt": "2026-12-18"
+      "collectedAt": "2026-12-19"
     }
   ]
 }
