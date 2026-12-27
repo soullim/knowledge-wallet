@@ -1,38 +1,118 @@
 {
-  "updated": "2026년 12월 26일 AM 04:40",
-  "count": 305,
+  "updated": "2026년 12월 27일 AM 04:25",
+  "count": 301,
   "articles": [
     {
       "category": "industry",
-      "title": "Figma 대신 LOOM으로 디자인하기",
-      "summary": "LOOM을 활용하여 팀원들과 같은 맥락으로 디자인하는 방법을 소개한다. LOOM 제작 과정을 통해 효과적인 디자인 협업을 강조한다.",
-      "summary_full": "이 글에서는 Figma 대신 LOOM을 사용하여 디자인하는 방법을 설명한다. LOOM은 팀원들이 동일한 맥락에서 디자인할 수 있도록 돕는 도구이다. 제작 과정을 통해 LOOM의 장점을 강조하며, 협업의 중요성을 논의한다. 궁극적으로, LOOM을 통해 더 나은 디자인 결과물을 얻을 수 있음을 보여준다.",
+      "title": "LOOM으로 디자인하기",
+      "summary": "Figma 대신 LOOM을 활용한 디자인 방법을 소개한다. LOOM은 팀원들이 같은 맥락으로 디자인할 수 있도록 돕는 플랫폼이다.",
+      "summary_full": "LOOM은 Figma와는 다른 접근 방식으로 디자인 작업을 지원한다. 이 플랫폼은 팀원들이 협업하며 같은 비전을 공유할 수 있는 기반을 제공한다. LOOM을 사용하면 디자인 프로세스가 더 효율적이고 직관적으로 진행된다. 이 글에서는 LOOM을 활용한 디자인 제작 과정을 자세히 설명한다.",
       "keywords": [
         "LOOM",
         "디자인",
         "협업"
       ],
       "source": "오늘의집 Culture",
-      "date": "12월 26일",
-      "publishedAt": "2026-12-26T04:38:52.166Z",
+      "date": "12월 27일",
+      "publishedAt": "2026-12-27T04:23:35.915Z",
       "url": "https://www.bucketplace.com/post/2026-12-02-%EC%9E%98-%EB%A7%8C%EB%93%A0-%ED%99%94%EB%A9%B4-%EB%A7%90%EA%B3%A0-%EC%9A%B0%EB%A6%AC-%ED%99%94%EB%A9%B4-figma-%EB%A7%90%EA%B3%A0-loom%EC%9C%BC%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EA%B8%B0/",
-      "collectedAt": "2026-12-26"
+      "collectedAt": "2026-12-27"
     },
     {
       "category": "design",
-      "title": "데일리 프롬프트 전체",
-      "summary": "데일리 프롬프트는 매일 새로운 아이디어를 제공하는 시스템이다. 이를 통해 창의성을 자극하고 다양한 주제에 대한 글쓰기를 촉진한다.",
-      "summary_full": "데일리 프롬프트는 매일 새로운 주제를 제시하여 사용자들이 글쓰기 연습을 할 수 있도록 돕는다. 이 시스템은 창의적인 사고를 유도하고, 다양한 장르와 스타일의 글쓰기를 장려한다. 사용자는 제공된 프롬프트를 바탕으로 자신의 생각을 표현할 수 있으며, 이를 통해 글쓰기 능력을 향상시킬 수 있다. 또한, 커뮤니티와의 상호작용을 통해 다양한 시각을 공유할 수 있는 기회를 제공한다.",
+      "title": "Daily Prompt 전체",
+      "summary": "Daily Prompt의 모든 내용을 다룹니다. 다양한 주제와 아이디어를 제공하여 창의력을 자극합니다.",
+      "summary_full": "Daily Prompt는 매일 새로운 주제를 제시하여 사용자들이 글쓰기와 창작 활동을 할 수 있도록 돕습니다. 이 자료는 다양한 장르와 스타일의 글쓰기를 위한 영감을 제공합니다. 또한, 사용자들이 자신의 생각을 표현할 수 있는 기회를 제공합니다. 매일 업데이트되는 프롬프트는 창의적인 사고를 촉진합니다.",
       "keywords": [
-        "글쓰기",
-        "창의성",
-        "프롬프트"
+        "프롬프트",
+        "창의력",
+        "글쓰기"
       ],
       "source": "Secondbrush Blog",
-      "date": "12월 26일",
-      "publishedAt": "2026-12-26T04:38:46.354Z",
+      "date": "12월 27일",
+      "publishedAt": "2026-12-27T04:23:29.970Z",
       "url": "https://blog.secondbrush.co.kr/tag/daily-prompt/",
-      "collectedAt": "2026-12-26"
+      "collectedAt": "2026-12-27"
+    },
+    {
+      "category": "trend",
+      "title": "Purl: 흑백의 여백을 활용한 애프터 아워 바 페이지",
+      "summary": "Purl은 애프터 아워 칵테일 룸을 위한 웹사이트입니다. 이 사이트는 CanvFlow Templates의 템플릿 중 하나로 제작되었습니다.",
+      "summary_full": "Purl은 최근 추가된 애프터 아워 칵테일 룸을 위한 웹사이트입니다. 이 사이트는 CanvFlow Templates의 템플릿 중 하나로, 저자 본인이 제작하였습니다. Purl은 흑백의 여백을 활용하여 독특한 디자인을 제공합니다. 사용자는 이 사이트를 통해 특별한 음료를 즐길 수 있는 공간을 찾을 수 있습니다.",
+      "keywords": [
+        "Purl",
+        "애프터 아워",
+        "칵테일 룸"
+      ],
+      "source": "dev.to",
+      "date": "12월 27일",
+      "publishedAt": "2026-12-27T04:18:42.000Z",
+      "url": "https://dev.to/urlhearts/purl-an-after-hours-bar-page-that-lets-black-do-the-whitespace-11jn",
+      "collectedAt": "2026-12-27"
+    },
+    {
+      "category": "frontend",
+      "title": "Chapter 27: Cloudflare와 함께한 29밀리초에서 1.6밀리초로의 변화",
+      "summary": "Cloudflare와의 협업을 통해 서버 응답 시간을 대폭 단축시켰다. 이 이메일은 우리가 기다려온 중요한 기회였다.",
+      "summary_full": "Cloudflare와의 협업을 통해 서버 응답 시간을 29밀리초에서 1.6밀리초로 줄이는 성과를 거두었다. 이 이메일은 우리가 오랫동안 기다려온 중요한 기회로, 온라인 미팅을 제안하는 내용이었다. 서버를 정렬하는 것만으로는 의미가 없다는 점을 깨달았다. 이 과정에서 효율성을 극대화하는 방법을 모색했다.",
+      "keywords": [
+        "Cloudflare",
+        "서버 응답 시간",
+        "효율성"
+      ],
+      "source": "dev.to",
+      "date": "12월 27일",
+      "publishedAt": "2026-12-27T04:14:38.000Z",
+      "url": "https://dev.to/kawasakirpc/chapter-27-with-cloudflare-29-milliseconds-became-16-milliseconds-5h30",
+      "collectedAt": "2026-12-27"
+    },
+    {
+      "category": "industry",
+      "title": "SOOP의 AI와 휴머노이드 방송 지원",
+      "summary": "SOOP은 내년에 AI를 활용해 스트리머를 지원할 계획이다. 휴머노이드 로봇이 공식 방송과 행사에서 방송을 도울 예정이다.",
+      "summary_full": "SOOP은 내년부터 AI를 통해 스트리머를 지원하는 프로그램을 시작한다. AI 매니저는 방송 준비와 콘텐츠 제안 등을 도와줄 예정이다. 또한, 공식 방송과 행사에서는 휴머노이드 로봇이 방송을 지원할 계획이다. 이를 통해 온라인과 오프라인에서 AI 활용 범위를 넓히겠다는 구상을 가지고 있다.",
+      "keywords": [
+        "AI",
+        "휴머노이드",
+        "스트리머 지원"
+      ],
+      "source": "바이라인네트워크",
+      "date": "12월 27일",
+      "publishedAt": "2026-12-27T02:38:10.000Z",
+      "url": "https://byline.network/2026/12/26-671/",
+      "collectedAt": "2026-12-27"
+    },
+    {
+      "category": "industry",
+      "title": "요양원 소프트웨어 PointClickCare, 보안 사고 확인",
+      "summary": "PointClickCare는 요양원 소프트웨어의 중단 원인이 보안 사고임을 확인했다. 이 회사는 크리스마스 날 플랫폼을 종료했으며, 현재 단계적으로 복구 중이다.",
+      "summary_full": "PointClickCare는 요양원 소프트웨어의 중단이 보안 사고로 인한 것임을 공식적으로 발표했다. 이 회사는 크리스마스 날 소프트웨어를 종료했으며, 최근에는 상태 페이지를 통해 단계적으로 서비스를 복구하고 있다고 밝혔다. 미국과 캐나다의 많은 요양원이 이 플랫폼을 사용하여 거주자의 데이터를 관리하고 있다. 이 사건은 요양원 운영에 큰 영향을 미칠 것으로 보인다.",
+      "keywords": [
+        "PointClickCare",
+        "보안 사고",
+        "요양원 소프트웨어"
+      ],
+      "source": "thenextweb.com",
+      "date": "12월 26일",
+      "publishedAt": "2026-12-26T21:14:19.000Z",
+      "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records",
+      "collectedAt": "2026-12-27"
+    },
+    {
+      "category": "trend",
+      "title": "아이폰 듀오에 애플 펜슬이 필요한가?",
+      "summary": "애플의 첫 번째 폴더블 폰은 79달러짜리 애플 펜슬 USB-C를 지원하지만, 꼭 구매해야 하는 것은 아니다.",
+      "summary_full": "애플의 첫 번째 폴더블 폰은 애플 펜슬을 지원하지만, 사용자의 필요에 따라 선택이 달라질 수 있다. 애플 펜슬은 추가 기능을 제공하지만, 모든 사용자에게 필수적인 것은 아니다. 따라서 구매 결정을 내리기 전에 자신의 사용 용도를 고려해야 한다. 이 기사는 애플 펜슬의 필요성을 평가하는 데 도움을 줄 것이다.",
+      "keywords": [
+        "애플 펜슬",
+        "아이폰 듀오",
+        "폴더블 폰"
+      ],
+      "source": "wired.com",
+      "date": "12월 26일",
+      "publishedAt": "2026-12-26T12:00:00.000Z",
+      "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+      "collectedAt": "2026-12-27"
     },
     {
       "category": "design",
@@ -100,19 +180,19 @@
     },
     {
       "category": "industry",
-      "title": "2026년 제품 관리자의 24가지 성찰",
-      "summary": "제품 관리자로서의 변화와 신뢰의 중요성에 대한 성찰을 담고 있다.",
-      "summary_full": "2026년을 맞이하여 제품 관리자는 자신의 경험을 통해 여러 가지 주제를 성찰한다. 신뢰와 기술적 변화, 개인의 역할 변화가 주요 내용이다. AGI와 같은 복잡한 주제도 다루며, 개인의 성장과 관리자로서의 전환을 이야기한다. 이는 새로운 시대의 시작을 알리는 중요한 시점으로 여겨진다.",
+      "title": "2026년, 제품 관리자의 24가지 성찰",
+      "summary": "제품 관리자로서의 경험과 변화에 대한 성찰을 담고 있다. 기술적 발전과 개인적 변화가 맞물리는 시기를 다룬다.",
+      "summary_full": "2026년을 맞이하며 제품 관리자는 자신의 경험과 배운 점을 돌아본다. 기술적 요소와 개인적 변화가 교차하는 가운데, 관리자로서의 새로운 역할을 받아들이는 과정을 이야기한다. 신뢰와 자기 개선, AGI와 같은 주제를 통해 미래에 대한 통찰을 제공한다. 이는 개인의 성장과 직업적 전환을 동시에 반영한다.",
       "keywords": [
         "제품 관리",
-        "AGI",
-        "개인 성장"
+        "기술 발전",
+        "자기 개선"
       ],
       "source": "uxdesign.cc",
       "date": "12월 25일",
       "publishedAt": "2026-12-25T19:21:35.000Z",
       "url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
-      "collectedAt": "2026-12-26"
+      "collectedAt": "2026-12-27"
     },
     {
       "category": "trend",
@@ -261,8 +341,8 @@
     {
       "category": "frontend",
       "title": "토스증권 데이터 플랫폼의 쿠버네티스 용량 엔지니어링",
-      "summary": "토스증권은 데이터 플랫폼을 위해 쿠버네티스 클러스터를 운영하며, Spark, Flink, Airflow 등의 도구를 사용하고 있다. 평균 8,800개의 파드가 동시에 실행되고 있으며, 하루 평균 6만 7천 개의 파드가 생성된다.",
-      "summary_full": "토스증권의 Data Infra 팀은 쿠버네티스 클러스터를 통해 데이터 플랫폼의 컴퓨팅 인프라를 운영하고 있다. 데이터 처리에는 Spark와 Flink, 워크플로 관리에는 Airflow를 사용하며, 로그 파이프라인과 머신러닝 플랫폼도 쿠버네티스 위에서 실행된다. 메인 클러스터는 250여 대의 워커 노드를 보유하고 있으며, 약 2만 3천 vCPU를 지원한다. 평균적으로 8,800개의 파드가 동시에 실행되고, 하루에 6만 7천 개의 새로운 파드가 생성된다.",
+      "summary": "토스증권은 데이터 플랫폼의 컴퓨팅 인프라로 쿠버네티스 클러스터를 운영하며, 다양한 데이터 처리 및 워크플로 관리 도구를 사용하고 있다. 메인 클러스터는 250여 대의 워커 노드와 약 2만 3천 vCPU를 보유하고 있으며, 하루 평균 6만 7천 개의 파드가 생성된다.",
+      "summary_full": "토스증권 Data Infra 팀은 쿠버네티스 클러스터를 통해 데이터 플랫폼의 컴퓨팅 인프라를 운영하고 있다. 이 클러스터에서는 Spark, Flink, Airflow, Kafka Connect, Vector, Milvus, Kubeflow와 같은 다양한 도구가 사용된다. 메인 클러스터는 250여 대의 워커 노드와 약 2만 3천 vCPU를 보유하고 있으며, 평균 8,800개의 파드가 동시에 실행된다. 하루 평균 6만 7천 개의 파드가 새롭게 생성되고, Vector 파드의 CPU 사용량을 분석하고 있다.",
       "keywords": [
         "토스증권",
         "쿠버네티스",
@@ -272,7 +352,7 @@
       "date": "12월 24일",
       "publishedAt": "2026-12-24T04:31:00.000Z",
       "url": "https://toss.tech/article/data-platform-kubernetes",
-      "collectedAt": "2026-12-26"
+      "collectedAt": "2026-12-27"
     },
     {
       "category": "industry",
@@ -423,8 +503,8 @@
     {
       "category": "ai",
       "title": "세계 애니메이션",
-      "summary": "AI를 활용하여 아티스트들이 완전히 편집 가능한 애니메이션을 생성하고 다듬는 방법을 심층적으로 살펴본다.",
-      "summary_full": "이 기사에서는 아티스트들이 AI 기술을 통해 애니메이션을 어떻게 창조하고 개선할 수 있는지를 탐구한다. AI의 도움으로 애니메이션 제작 과정이 어떻게 변화하고 있는지를 보여준다. 또한, 이러한 기술이 아티스트의 창의성을 어떻게 확장할 수 있는지에 대한 논의도 포함되어 있다. 최종적으로, AI가 애니메이션 제작에 미치는 영향과 가능성을 제시한다.",
+      "summary": "AI를 활용하여 아티스트들이 완전히 편집 가능한 애니메이션을 생성하고 다듬는 방법을 탐구한다.",
+      "summary_full": "이 기사에서는 아티스트들이 AI 기술을 통해 애니메이션 제작 과정에서 어떻게 창의성을 발휘할 수 있는지를 살펴본다. AI는 애니메이션의 각 요소를 쉽게 수정하고 개선할 수 있는 도구를 제공한다. 이를 통해 아티스트들은 더 많은 실험과 혁신을 시도할 수 있게 된다. 궁극적으로, AI는 애니메이션 제작의 새로운 가능성을 열어준다.",
       "keywords": [
         "애니메이션",
         "AI",
@@ -434,23 +514,23 @@
       "date": "12월 23일",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "url": "https://openai.com/index/animating-worlds",
-      "collectedAt": "2026-12-26"
+      "collectedAt": "2026-12-27"
     },
     {
       "category": "ai",
       "title": "모든 수학을 위한 황금 라이브러리 구축 도구",
-      "summary": "우리 엔지니어들은 수학자들과 협력하여 Lean에서 양자 위상수학의 현재 상태를 형식화하고 있습니다. 양자 위상수학자인 데이비드 조던이 이 라이브러리 구축에 대해 논의합니다.",
-      "summary_full": "우리 엔지니어들은 수학자들과 협력하여 Lean에서 양자 위상수학의 현재 상태를 형식화하고 있습니다. 이 과정에서 양자 위상수학자인 데이비드 조던이 이 라이브러리를 구축하는 방법과 수학자들에게 도움이 되기를 바라는 점에 대해 논의합니다. 그는 이 라이브러리가 수학 연구에 기여할 수 있는 잠재력에 대해 설명합니다. 이러한 노력은 수학의 다양한 분야를 통합하는 데 중요한 역할을 할 것으로 기대됩니다.",
+      "summary": "우리 엔지니어들은 수학자들과 협력하여 Lean에서 양자 위상수학의 현재 상태를 형식화하고 있습니다. 양자 위상수학자 데이비드 조던은 이 라이브러리 구축에 대해 논의하며, 수학자들에게 도움이 되기를 희망합니다.",
+      "summary_full": "우리 엔지니어들은 수학자들과 협력하여 Lean에서 양자 위상수학의 현재 상태를 형식화하고 있습니다. 이 과정에서 양자 위상수학자 데이비드 조던이 게스트 포스트를 통해 라이브러리 구축에 대한 자신의 생각을 공유합니다. 그는 이 라이브러리가 수학자들에게 어떤 도움이 될 수 있을지에 대한 기대를 표현합니다. 이러한 작업은 수학의 다양한 분야에 기여할 수 있는 중요한 이정표가 될 것입니다.",
       "keywords": [
+        "수학",
         "양자 위상수학",
-        "Lean",
-        "수학 라이브러리"
+        "Lean"
       ],
       "source": "Anthropic Research",
       "date": "12월 23일",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
-      "collectedAt": "2026-12-26"
+      "collectedAt": "2026-12-27"
     },
     {
       "category": "industry",
@@ -550,35 +630,35 @@
     },
     {
       "category": "design",
-      "title": "사용자가 소유할 수 있는 AI 추천 디자인",
-      "summary": "AI 디자인 가이드는 설명 가능성과 인간의 감독의 중요성을 강조한다. 그러나 투명성만으로는 실무자가 행동할 때의 문제를 해결하지 못한다.",
-      "summary_full": "AI 디자인 가이드는 설명 가능성과 인간의 감독의 중요성을 강조하며, Google PAIR와 NIST AI 위험 관리 프레임워크와 같은 산업 자원에서 이를 다룬다. 그러나 단순한 투명성은 실무자가 실제 행동을 취할 때의 문제를 해결하지 못한다. AI 추천 시스템은 사용자에게 소유감을 주어야 하며, 이를 통해 더 나은 사용자 경험을 제공할 수 있다. 따라서 AI 추천 시스템의 디자인은 사용자의 참여와 이해를 촉진해야 한다.",
+      "title": "사용자가 소유할 수 있는 AI 추천 설계",
+      "summary": "AI 추천 시스템의 설명 가능성과 인간의 감독이 중요하다는 점을 강조한다. 그러나 단순한 투명성만으로는 실제 행동 시 문제를 해결할 수 없다.",
+      "summary_full": "AI 추천 시스템 설계에서 설명 가능성과 인간의 감독이 필수적이라는 점을 다룬다. Google PAIR 가이드북과 NIST AI 위험 관리 프레임워크와 같은 자원들이 이 중요성을 강조한다. 그러나 이러한 투명성만으로는 실무자가 직면하는 문제를 해결하기 어렵다. AI 추천이 실제 행동에 미치는 영향을 고려해야 한다.",
       "keywords": [
-        "AI 디자인",
+        "AI 추천",
         "설명 가능성",
-        "사용자 참여"
+        "인간 감독"
       ],
       "source": "smashingmagazine.com",
       "date": "12월 22일",
       "publishedAt": "2026-12-22T13:00:00.000Z",
       "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
-      "collectedAt": "2026-12-26"
+      "collectedAt": "2026-12-27"
     },
     {
       "category": "ai",
-      "title": "미스트랄 디스커버리: 과학자들의 손에 쥔 최전선 AI",
-      "summary": "미스트랄 디스커버리는 과학을 위한 새로운 연구 팀입니다. 물리학, 화학, 수학 분야의 과학자들과 함께 구축된 공개 모델, 데이터셋 및 도구를 제공합니다.",
-      "summary_full": "미스트랄 디스커버리는 과학자들을 위한 새로운 연구 팀으로, 다양한 과학 분야에서 활용될 수 있는 AI 도구를 개발하고 있습니다. 이 팀은 물리학, 화학, 수학 분야의 과학자들과 협력하여 공개 모델과 데이터셋을 제공합니다. 이를 통해 연구자들은 최첨단 AI 기술을 활용하여 과학적 발견을 촉진할 수 있습니다. 미스트랄 디스커버리는 과학 연구의 경계를 넓히는 데 기여하고자 합니다.",
+      "title": "미스트랄 디스커버리: 과학자들의 손에 쥐어진 최전선 AI",
+      "summary": "미스트랄 디스커버리는 과학을 위한 새로운 연구 팀입니다. 물리학, 화학, 수학 분야의 과학자들과 함께 구축된 개방형 모델, 데이터셋 및 도구를 제공합니다.",
+      "summary_full": "미스트랄 디스커버리는 과학자들을 위한 혁신적인 연구 팀입니다. 이 팀은 물리학, 화학, 수학 분야의 과학자들과 협력하여 다양한 개방형 모델과 데이터셋을 개발하고 있습니다. 이를 통해 과학자들은 최전선 AI 기술을 활용하여 연구의 효율성을 높일 수 있습니다. 또한, 이러한 도구들은 과학적 발견을 가속화하는 데 기여할 것입니다.",
       "keywords": [
+        "미스트랄 디스커버리",
         "AI",
-        "과학 연구",
-        "모델 개발"
+        "과학 연구"
       ],
       "source": "Mistral AI",
       "date": "12월 22일",
       "publishedAt": "2026-12-22T12:00:42.000Z",
       "url": "https://mistral.ai/news/mistral-discovery",
-      "collectedAt": "2026-12-26"
+      "collectedAt": "2026-12-27"
     },
     {
       "category": "design",
@@ -726,9 +806,9 @@
     },
     {
       "category": "ai",
-      "title": "DFlash2 드래프터로 노트북과 휴대폰에서 LFM3 최대 4.5배 속도 향상",
-      "summary": "DFlash2 드래프터를 사용하면 노트북과 휴대폰에서 LFM3의 속도가 최대 4.5배 빨라진다. 이는 사용자 경험을 크게 향상시킬 수 있는 기술이다.",
-      "summary_full": "DFlash2 드래프터는 최신 기술을 통해 LFM3의 성능을 극대화한다. 이를 통해 노트북과 휴대폰에서의 작업 효율성이 크게 향상된다. 최대 4.5배의 속도 향상은 다양한 응용 프로그램에서의 성능 개선을 의미한다. 이러한 기술 발전은 사용자들에게 더 나은 경험을 제공할 것으로 기대된다.",
+      "title": "DFlash2 드래프터로 노트북과 스마트폰에서 LFM3 최대 4.5배 속도 향상",
+      "summary": "DFlash2 드래프터를 사용하면 노트북과 스마트폰에서 LFM3의 속도가 최대 4.5배 빨라진다. 이는 사용자 경험을 크게 향상시킬 것으로 기대된다.",
+      "summary_full": "DFlash2 드래프터는 LFM3의 성능을 극대화하여 노트북과 스마트폰에서 최대 4.5배의 속도 향상을 가능하게 한다. 이 기술은 특히 모바일 기기에서의 효율성을 높여준다. 사용자들은 더 빠른 처리 속도로 인해 더욱 원활한 작업을 경험할 수 있다. 이러한 혁신은 다양한 애플리케이션에서의 성능 개선으로 이어질 것이다.",
       "keywords": [
         "LFM3",
         "DFlash2",
@@ -738,7 +818,7 @@
       "date": "12월 21일",
       "publishedAt": "2026-12-21T18:12:39.000Z",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "collectedAt": "2026-12-26"
+      "collectedAt": "2026-12-27"
     },
     {
       "category": "ai",
@@ -1366,9 +1446,9 @@
     },
     {
       "category": "figma",
-      "title": "SAML SSO가 구성된 Figma Enterprise 및 Organization 플랜의 관리자 기능",
-      "summary": "Figma Enterprise 및 Organization 플랜의 관리자들은 SAML SSO를 통해 팀을 위한 Figma 플러그인을 한 번만 설정할 수 있습니다. 팀원들은 별도의 로그인 없이 ChatGPT, Codex 및 dots에서 기존 Figma 권한으로 Figma를 사용할 수 있습니다.",
-      "summary_full": "SAML SSO가 구성된 Figma Enterprise 및 Organization 플랜의 관리자들은 OpenAI 발급 신원 또는 Okta Cross App Access를 사용하여 팀을 위한 Figma 플러그인을 한 번만 설정할 수 있습니다. 이를 통해 팀원들은 ChatGPT, Codex 및 dots에서 기존 Figma 권한으로 Figma를 사용할 수 있으며, 별도의 로그인이나 설정 단계가 필요하지 않습니다. 이 기능은 ChatGPT Business 및 Enterprise 플랜의 적격 사용자에게 베타로 제공됩니다.",
+      "title": "Figma 엔터프라이즈 및 조직 계획의 관리자 SAML SSO 설정",
+      "summary": "Figma 엔터프라이즈 및 조직 계획의 관리자는 이제 OpenAI 발급 신원 또는 Okta Cross App Access를 사용하여 팀을 위한 Figma 플러그인을 한 번 설정할 수 있습니다. 팀원들은 별도의 로그인이나 설정 단계 없이 기존 Figma 권한으로 ChatGPT, Codex 및 dots에서 Figma를 사용할 수 있습니다.",
+      "summary_full": "Figma 엔터프라이즈 및 조직 계획의 관리자들은 SAML SSO가 설정된 경우 팀을 위해 Figma 플러그인을 한 번만 설정할 수 있게 되었습니다. 이를 통해 팀원들은 OpenAI 발급 신원이나 Okta Cross App Access를 사용하여 Figma에 접근할 수 있습니다. 이제 팀원들은 별도의 로그인이나 추가 설정 없이 ChatGPT, Codex 및 dots에서 Figma를 사용할 수 있습니다. 이 기능은 자격이 있는 ChatGPT 비즈니스 및 엔터프라이즈 계획에서 베타로 제공됩니다.",
       "keywords": [
         "Figma",
         "SAML SSO",
@@ -1378,7 +1458,7 @@
       "date": "12월 17일",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "url": "https://www.figma.com/release-notes/",
-      "collectedAt": "2026-12-26"
+      "collectedAt": "2026-12-27"
     },
     {
       "category": "ai",
@@ -4525,71 +4605,6 @@
       "collectedAt": "2026-11-27"
     },
     {
-      "category": "frontend",
-      "title": "자수 파일 라이브러리를 파이썬에서 타입스크립트로 포팅하기",
-      "summary": "자수 기계는 다양한 파일 형식을 요구하여 사용자가 파일 변환에 어려움을 겪고 있다. 우리는 파일을 서버에 업로드하지 않는 변환기를 원했다.",
-      "summary_full": "자수 기계는 다양한 파일 형식을 요구하여 사용자가 자주 잘못된 파일을 구매하게 된다. 사용자는 'DST를 PES로 변환하기'와 같은 검색을 하게 되지만, 대부분의 무료 변환기는 파일을 서버에 업로드해야 한다. 우리는 파일을 서버에 업로드하지 않고도 변환할 수 있는 솔루션을 원했다. 이 글에서는 자수 파일 라이브러리를 파이썬에서 타입스크립트로 포팅하는 과정을 다룬다.",
-      "keywords": [
-        "자수 기계",
-        "파일 변환",
-        "타입스크립트"
-      ],
-      "source": "dev.to",
-      "date": "11월 26일",
-      "publishedAt": "2026-11-26T06:53:40.000Z",
-      "url": "https://dev.to/mehmettagil/porting-an-embroidery-file-library-from-python-to-typescript-byte-for-byte-1dm2",
-      "collectedAt": "2026-11-26"
-    },
-    {
-      "category": "trend",
-      "title": "지역 비즈니스 웹사이트의 첫 5초가 중요한 이유",
-      "summary": "지역 비즈니스 웹사이트는 방문자가 처음 5초 동안 판단하는 요소가 중요하다. 이 짧은 시간 안에 방문자는 해당 비즈니스가 자신의 문제를 해결할 수 있는지 결정하게 된다.",
-      "summary_full": "지역 비즈니스 웹사이트를 구축하는 경우, 방문자가 처음 5초 동안 웹사이트를 보고 판단하는 것이 매우 중요하다. 대부분의 방문자는 아름답게 디자인된 홈페이지를 보지 않고, 모바일 화면에서 첫 화면만을 본다. 이 짧은 시간 안에 방문자는 비즈니스가 자신의 문제를 해결할 수 있는지, 아니면 검색 결과로 돌아갈지를 결정한다. 따라서 웹사이트의 첫인상이 매우 중요하다.",
-      "keywords": [
-        "지역 비즈니스",
-        "웹사이트 디자인",
-        "첫인상"
-      ],
-      "source": "dev.to",
-      "date": "11월 26일",
-      "publishedAt": "2026-11-26T06:52:46.000Z",
-      "url": "https://dev.to/elina_clothing_554e0b6dda/what-a-local-business-website-has-to-do-in-the-first-five-seconds-5dl4",
-      "collectedAt": "2026-11-26"
-    },
-    {
-      "category": "trend",
-      "title": "레노버 쿠폰 코드: 2026년 11월 15% 할인",
-      "summary": "레노버의 다양한 제품을 할인받아 구매할 수 있는 쿠폰 코드에 대한 정보입니다. ThinkPad, Yoga 노트북, Legion 게임 PC를 포함한 여러 제품에서 큰 절약을 할 수 있습니다.",
-      "summary_full": "레노버는 2026년 11월에 사용할 수 있는 쿠폰 코드를 제공합니다. 이를 통해 ThinkPad, Yoga 노트북, Legion 게임 PC 등 다양한 제품을 할인된 가격에 구매할 수 있습니다. 이러한 할인 코드는 고객들이 기술 업그레이드를 할 때 큰 도움이 됩니다. 따라서 레노버 제품을 고려하는 소비자들에게 유용한 정보입니다.",
-      "keywords": [
-        "레노버",
-        "쿠폰 코드",
-        "할인"
-      ],
-      "source": "wired.com",
-      "date": "11월 26일",
-      "publishedAt": "2026-11-26T06:00:00.000Z",
-      "url": "https://www.wired.com/story/lenovo-coupon-code/",
-      "collectedAt": "2026-11-26"
-    },
-    {
-      "category": "ai",
-      "title": "Nemotron 3.5 Parse의 발전: 개방형 데이터, 미세 조정 및 빠른 추론",
-      "summary": "Nemotron 3.5 Parse의 기능을 개선하기 위한 개방형 데이터 활용과 미세 조정 기법을 다룬다. 이로 인해 추론 속도가 향상된다.",
-      "summary_full": "Nemotron 3.5 Parse는 개방형 데이터를 기반으로 하여 성능을 개선하는 방법을 제시한다. 미세 조정 기술을 통해 모델의 정확성을 높일 수 있다. 또한, 이러한 접근은 추론 속도를 더욱 빠르게 만들어준다. 결과적으로, 데이터 활용의 효율성을 극대화하는 방향으로 발전하고 있다.",
-      "keywords": [
-        "Nemotron 3.5",
-        "개방형 데이터",
-        "미세 조정",
-        "빠른 추론"
-      ],
-      "source": "HuggingFace Blog",
-      "date": "11월 26일",
-      "publishedAt": "2026-11-26T05:05:36.000Z",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "collectedAt": "2026-11-26"
-    },
-    {
       "category": "ai",
       "title": "크래프톤, 독자 LLM '라온-1 미니' 출시",
       "summary": "크래프톤이 새로운 AI 모델 '라온-1 미니'를 출시했다. 이로써 AI 모델 경쟁에 본격적으로 참여하게 되었다.",
@@ -4604,38 +4619,6 @@
       "publishedAt": "2026-11-25T23:57:10.000Z",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lOGo1VmtpaHU4NVJlclNPR0xHdl9OMXdrU180TnFDdkRpa3FYMURNYVRoMGJDbE43cU91V3BxTDBEcFYyWTZHN1FmTVpZNF9VT0JuVmtfVDdGZVoxai0wa0VGSGJ4d1NIY1E?oc=5",
       "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "industry",
-      "title": "링크드인에서 말하면 안 되는 것들",
-      "summary": "링크드인에서 사람들이 직장에 대해 어떻게 글을 쓰는지에 대한 논의입니다. 독자가 그들을 고용하거나 해고할 수 있는 상황에서의 글쓰기 방식에 대해 설명합니다.",
-      "summary_full": "링크드인에서는 직장에 대한 표현이 매우 조심스러워져야 합니다. 독자가 글쓴이를 고용하거나 해고할 수 있는 상황에서는 더욱 그렇습니다. 이 글에서는 이러한 맥락에서 사람들이 어떤 내용을 피해야 하는지를 다룹니다. 링크드인에서의 적절한 커뮤니케이션 방식에 대한 통찰을 제공합니다.",
-      "keywords": [
-        "링크드인",
-        "직장 글쓰기",
-        "커뮤니케이션"
-      ],
-      "source": "uxdesign.cc",
-      "date": "11월 25일",
-      "publishedAt": "2026-11-25T22:34:52.000Z",
-      "url": "https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185?source=rss----138adf9c44c---4",
-      "collectedAt": "2026-11-26"
-    },
-    {
-      "category": "industry",
-      "title": "Perplexity의 타임 머신, AI 에이전트가 과거 웹 검색 가능",
-      "summary": "Perplexity는 AI 에이전트가 최대 365일 전의 웹을 검색할 수 있는 '타임 머신' 기능을 추가했다. 이는 예측 테스트에 대한 사후 분석을 방지하기 위한 것이다.",
-      "summary_full": "Perplexity는 검색 및 컨텍스트 API에 '타임 머신' 기능을 추가하여 AI 에이전트가 최대 365일 전의 웹을 볼 수 있게 했다. 이 기능은 예측 테스트가 사후 분석에 의해 영향을 받지 않도록 돕는다. 타임 머신은 Epochal의 타임 포털 출시 하루 뒤에 발표되었으며, Perplexity의 자체 테스트 결과를 기반으로 한다. 이 도구는 AI의 예측 능력을 향상시키기 위한 새로운 시도로 보인다.",
-      "keywords": [
-        "Perplexity",
-        "타임 머신",
-        "AI 에이전트"
-      ],
-      "source": "thenextweb.com",
-      "date": "11월 25일",
-      "publishedAt": "2026-11-25T20:55:32.000Z",
-      "url": "https://thenextweb.com/news/perplexity-time-machine-ai-agents-past-web",
-      "collectedAt": "2026-11-26"
     },
     {
       "category": "ai",
@@ -4654,38 +4637,6 @@
       "publishedAt": "2026-11-25T17:19:06.000Z",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdklpY3F2YnIzbUVuLXd2ZzlkMDhTdXFhWjV0Ry1iby1keEdoV0EtSWZLcXhLa2JYTVBEMFNrNFExbnV1Y2pKSmNZZUJWd2Foc1RGdXBzU2RoOV96SXF1Nk1wNmhCOVRQSmRRNnRrTS00WWRDa09PTnFzeVN6MS13MVFxTk1Cc0IxNVZWU28wVzRoSlk?oc=5",
       "collectedAt": "2026-11-27"
-    },
-    {
-      "category": "frontend",
-      "title": "RSS 클럽: 아트 디렉션이 적용된 스크롤텔링 기사 미리보기",
-      "summary": "이 프로젝트는 오랜 작가 리 마이어와 함께 진행 중이다. 2013년과 2026년의 요소가 결합된 아트 디렉션 기사를 선보일 예정이다.",
-      "summary_full": "RSS 클럽에서 아트 디렉션이 적용된 스크롤텔링 기사를 미리 공개한다. 이 프로젝트는 오랜 작가 리 마이어와의 협업으로 진행되고 있다. 2013년과 2026년의 디자인 요소가 결합된 독특한 형식으로 구성될 예정이다. 독자들에게 새로운 소식을 전할 준비가 되어 있다.",
-      "keywords": [
-        "RSS 클럽",
-        "스크롤텔링",
-        "아트 디렉션"
-      ],
-      "source": "css-tricks.com",
-      "date": "11월 25일",
-      "publishedAt": "2026-11-25T15:32:42.000Z",
-      "url": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
-      "collectedAt": "2026-11-26"
-    },
-    {
-      "category": "industry",
-      "title": "AI 시대 보안 통합 필요성",
-      "summary": "AI는 사이버보안의 해결책이자 새로운 문제를 야기하는 기술이다. 기업의 AI 모델이 공격 대상이 되면서 보안 관리가 복잡해지고 있다.",
-      "summary_full": "AI는 사이버보안 문제를 해결하는 동시에 새로운 보안 문제를 만들어내고 있다. 공격자들은 AI를 이용해 취약점을 찾아내고 악성코드를 개발하는 시간을 단축하고 있다. 기업이 사용하는 AI 모델과 에이전트가 공격의 대상이 되면서 보안 관리가 더욱 복잡해지고 있다. 여러 보안 제품에 개별적으로 AI를 도입함에 따라 보안 정책과 데이터 관리의 복잡성이 증가하고 있다.",
-      "keywords": [
-        "AI",
-        "사이버보안",
-        "보안 통합"
-      ],
-      "source": "바이라인네트워크",
-      "date": "11월 25일",
-      "publishedAt": "2026-11-25T08:57:36.000Z",
-      "url": "https://byline.network/2026/11/25-611/",
-      "collectedAt": "2026-11-26"
     },
     {
       "category": "frontend",
@@ -4750,22 +4701,6 @@
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "url": "https://www.anthropic.com/research/migrating-api-to-rust",
       "collectedAt": "2026-12-01"
-    },
-    {
-      "category": "ai",
-      "title": "스펙트럼에서 구조로: 구글 안티그래비티를 위한 질량 분석 기술로 분자 식별하기",
-      "summary": "질량 분석 기술은 구글 안티그래비티를 활용하여 과학자들이 질량 스펙트럼을 해석할 수 있도록 지원한다. 이를 통해 분자의 구조를 효과적으로 식별할 수 있다.",
-      "summary_full": "질량 분석 기술은 구글 안티그래비티와 함께 과학자들이 질량 스펙트럼을 해석하는 데 도움을 준다. 이 기술은 복합적인 질량 스펙트럼을 분석하여 분자의 구조를 식별하는 데 필요한 정보를 제공한다. 과학자들은 이를 통해 다양한 화합물의 특성을 이해하고 연구에 활용할 수 있다. 결과적으로, 질량 분석 기술은 분자 식별의 효율성을 크게 향상시킨다.",
-      "keywords": [
-        "질량 분석",
-        "구글 안티그래비티",
-        "분자 식별"
-      ],
-      "source": "Google DeepMind Blog",
-      "date": "11월 24일",
-      "publishedAt": "2026-11-24T13:07:53.000Z",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "collectedAt": "2026-11-26"
     },
     {
       "category": "ai",
@@ -4882,18 +4817,18 @@
     {
       "category": "design",
       "title": "죽은 언어를 위한 디자인",
-      "summary": "모든 언어 앱은 라틴어를 위해 만들어진 교수법을 계승했다. 이러한 배경을 이해하는 것이 앱 자체가 가르치는 것보다 더 유용한 디자인 교훈이 된다.",
-      "summary_full": "1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 이를 통과하기 위해 학생들은 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경이 현재의 언어 학습 앱 디자인에 영향을 미쳤다. 따라서 언어 학습 방법의 기원을 이해하는 것이 중요하다.",
+      "summary": "모든 언어 앱은 라틴어를 위해 개발된 교수법을 계승했다. 이러한 배경을 이해하는 것이 앱 자체에서 배우는 것보다 더 유용한 디자인 교훈이 된다.",
+      "summary_full": "1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 학생들은 이를 통과하기 위해 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이 과정에서 라틴어 교수법이 현대 언어 학습에 미친 영향을 살펴보는 것이 중요하다. 결국, 언어 앱의 디자인은 이러한 역사적 배경에 뿌리를 두고 있다.",
       "keywords": [
         "언어 앱",
         "라틴어",
-        "교수법"
+        "디자인 교훈"
       ],
       "source": "alistapart.com",
       "date": "6월 30일",
       "publishedAt": "2026-06-30T16:22:27.000Z",
       "url": "https://alistapart.com/article/designed-for-a-dead-language/",
-      "collectedAt": "2026-12-26"
+      "collectedAt": "2026-12-27"
     }
   ]
 }
