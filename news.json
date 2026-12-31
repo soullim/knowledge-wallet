@@ -1,7 +1,135 @@
 {
-  "updated": "2026년 12월 30일 AM 05:00",
-  "count": 302,
+  "updated": "2026년 12월 31일 AM 05:03",
+  "count": 295,
   "articles": [
+    {
+      "category": "industry",
+      "title": "LOOM으로 디자인하기",
+      "summary": "Figma 대신 LOOM을 활용한 디자인 방법을 소개한다. 모든 사용자가 동일한 맥락에서 디자인할 수 있는 기반을 제공한다.",
+      "summary_full": "이 글에서는 Figma가 아닌 LOOM을 사용하여 디자인하는 과정을 설명한다. LOOM은 사용자들이 같은 맥락에서 협업할 수 있도록 돕는 도구이다. 이를 통해 더 나은 디자인 결과물을 얻을 수 있는 방법을 제시한다. LOOM의 장점과 활용 사례를 통해 디자인의 새로운 가능성을 탐구한다.",
+      "keywords": [
+        "LOOM",
+        "디자인",
+        "협업"
+      ],
+      "source": "오늘의집 Culture",
+      "date": "12월 31일",
+      "publishedAt": "2026-12-31T05:01:47.929Z",
+      "url": "https://www.bucketplace.com/post/2026-12-02-%EC%9E%98-%EB%A7%8C%EB%93%A0-%ED%99%94%EB%A9%B4-%EB%A7%90%EA%B3%A0-%EC%9A%B0%EB%A6%AC-%ED%99%94%EB%A9%B4-figma-%EB%A7%90%EA%B3%A0-loom%EC%9C%BC%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EA%B8%B0/",
+      "collectedAt": "2026-12-31"
+    },
+    {
+      "category": "design",
+      "title": "Daily Prompt 전체",
+      "summary": "Daily Prompt의 모든 내용을 다룹니다. 다양한 주제와 아이디어를 제공하여 창의력을 자극합니다.",
+      "summary_full": "Daily Prompt는 매일 새로운 주제를 제시하여 사용자가 글쓰기나 창작 활동을 할 수 있도록 돕습니다. 이 자료는 다양한 장르와 스타일을 포함하여 폭넓은 창작의 기회를 제공합니다. 또한, 각 프롬프트는 독창적인 사고를 촉진하고, 작가들이 새로운 아이디어를 탐색할 수 있는 기회를 제공합니다. 이를 통해 창작 과정에서의 영감을 얻고, 지속적인 발전을 도모할 수 있습니다.",
+      "keywords": [
+        "프롬프트",
+        "창의력",
+        "글쓰기"
+      ],
+      "source": "Secondbrush Blog",
+      "date": "12월 31일",
+      "publishedAt": "2026-12-31T05:01:42.021Z",
+      "url": "https://blog.secondbrush.co.kr/tag/daily-prompt/",
+      "collectedAt": "2026-12-31"
+    },
+    {
+      "category": "design",
+      "title": "SAP, 프랑스 AI 스타트업 피그먼트 인수 협상",
+      "summary": "SAP가 프랑스의 AI 경영계획 스타트업 피그먼트 인수를 위한 독점 협상에 나섰다. 보도된 인수 가격은 약 30억 달러로 알려졌다.",
+      "summary_full": "SAP는 프랑스의 AI 경영계획 스타트업인 피그먼트를 인수하기 위한 독점 협상에 들어갔다. 이 인수는 SAP의 AI 및 경영 솔루션 포트폴리오를 강화하는 데 기여할 것으로 예상된다. 보도에 따르면, 인수 가격은 약 30억 달러에 이를 것으로 보인다. 이 협상은 SAP의 글로벌 전략에 중요한 이정표가 될 수 있다.",
+      "keywords": [
+        "SAP",
+        "AI 스타트업",
+        "피그먼트"
+      ],
+      "source": "TMSS 매거진",
+      "date": "12월 31일",
+      "publishedAt": "2026-12-31T05:01:36.330Z",
+      "url": "https://tmssmag.com/article/sap-exclusive-talks-acquire-pigment",
+      "collectedAt": "2026-12-31"
+    },
+    {
+      "category": "frontend",
+      "title": "파일 무결성 검증의 중요성",
+      "summary": "중요한 구성 파일이나 백업 디렉토리가 변경되었는지 확인하는 방법을 다룬다. 단순한 타임스탬프는 조작이 쉬우며, 대용량 파일을 메모리에 로드하는 것은 비효율적이다.",
+      "summary_full": "중요한 구성 파일, 빌드 아티팩트 또는 백업 디렉토리가 무단으로 수정되었는지 확인하는 것이 중요하다. 단순한 타임스탬프는 쉽게 조작될 수 있으며, 대용량 파일을 메모리에 로드하여 해시를 확인하는 것은 비효율적이다. 이를 해결하기 위해 간단한 방법을 제안하며, 무거운 서드파티 패키지를 사용하지 않고도 파일 무결성을 검증할 수 있는 방법을 소개한다.",
+      "keywords": [
+        "파일 무결성",
+        "구성 파일 검증",
+        "백업 디렉토리"
+      ],
+      "source": "dev.to",
+      "date": "12월 31일",
+      "publishedAt": "2026-12-31T04:59:43.000Z",
+      "url": "https://dev.to/khushi_chaudhary/-why-file-integrity-verification-matters-29c1",
+      "collectedAt": "2026-12-31"
+    },
+    {
+      "category": "trend",
+      "title": "격자 무늬 벽지: 단순한 격자 패턴이 방을 완성하는 이유",
+      "summary": "격자 무늬 벽지는 반복되는 다이아몬드, 쿼트로필 또는 서로 연결된 링크로 벽에 구조와 세련됨을 제공합니다. 이러한 디자인은 가구, 예술 작품, 섬유와 충돌하지 않으면서 차분하고 깔끔한 느낌을 줍니다.",
+      "summary_full": "격자 무늬 벽지는 반복되는 패턴으로 방에 구조와 세련됨을 더합니다. 이 벽지는 가구나 예술 작품과 조화를 이루어 방을 차분하고 우아하게 만들어 줍니다. 많은 디자이너들이 이러한 벽지를 선택하는 이유는 방의 느낌을 정돈되고 조용하게 유지할 수 있기 때문입니다. 격자 무늬 벽지는 다양한 공간에 적합하여 널리 사용됩니다.",
+      "keywords": [
+        "격자 무늬",
+        "벽지",
+        "디자인"
+      ],
+      "source": "dev.to",
+      "date": "12월 31일",
+      "publishedAt": "2026-12-31T04:41:21.000Z",
+      "url": "https://dev.to/giffywallswallpaper/lattice-wallpaper-why-a-simple-grid-pattern-makes-a-room-feel-finished-5e3l",
+      "collectedAt": "2026-12-31"
+    },
+    {
+      "category": "industry",
+      "title": "캘리포니아의 16세 이하 아동을 위한 중독성 피드 금지 법안 차단 거부",
+      "summary": "미국 판사가 캘리포니아의 새로운 소셜 미디어 법안을 차단하지 않기로 결정했다. 이 법안은 16세 이하 아동을 위한 개인화된 피드와 자동 재생을 금지한다.",
+      "summary_full": "미국 판사가 캘리포니아의 새로운 소셜 미디어 법안을 차단하지 않기로 결정했다. 이 법안은 16세 이하 아동을 위한 개인화된 피드와 자동 재생을 금지한다. 구글, 메타, 틱톡은 법안 시행 전에 이를 중단해 달라고 요청했지만, 판사는 이들이 승소할 가능성이 낮다고 판단했다. 법안은 1월 1일 금요일부터 시행된다.",
+      "keywords": [
+        "캘리포니아",
+        "소셜 미디어 법안",
+        "아동 보호"
+      ],
+      "source": "thenextweb.com",
+      "date": "12월 31일",
+      "publishedAt": "2026-12-31T00:17:45.000Z",
+      "url": "https://thenextweb.com/news/california-social-media-law-under-16-feeds-judge",
+      "collectedAt": "2026-12-31"
+    },
+    {
+      "category": "trend",
+      "title": "트럼프, 외계인 파일 공개 약속했지만 결과는 실망스러워",
+      "summary": "트럼프가 약속한 외계인 관련 정부 보고서와 영상이 공개되었으나, 결정적인 증거는 발견되지 않았다. 아홉 차례의 자료에서 흥미로운 데이터가 나왔지만, 기대에 미치지 못했다.",
+      "summary_full": "트럼프가 외계인 파일을 공개하겠다고 약속한 이후, 아홉 차례의 정부 보고서와 미확인 현상에 대한 영상이 공개되었다. 이 자료들은 일부 흥미로운 데이터를 제공했지만, 결정적인 증거는 없었다. 전문가들은 이러한 결과가 실망스럽다고 평가하고 있다. 외계 생명체에 대한 궁금증은 여전히 해소되지 않고 있다.",
+      "keywords": [
+        "트럼프",
+        "외계인",
+        "미확인 현상"
+      ],
+      "source": "wired.com",
+      "date": "12월 30일",
+      "publishedAt": "2026-12-30T11:30:00.000Z",
+      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "collectedAt": "2026-12-31"
+    },
+    {
+      "category": "industry",
+      "title": "정부, 내년 GPU 3만3000장 배분…프론티어AI에 8000장",
+      "summary": "정부가 내년 3만3000장의 GPU를 배분하여 AI 산업을 지원한다. 프론티어 AI에 8000장이 우선 배정된다.",
+      "summary_full": "정부는 내년에 엔비디아 B200 GPU 기준으로 3만3000장을 배분하여 국내 산업계와 학계, 연구계에 AI 컴퓨팅 자원을 공급할 계획이다. 이는 올해보다 2만4000장이 증가한 수치이다. 프론티어 AI와 독자 AI 모델 개발을 위해 1만3000장이 우선 배정되며, 중소기업과 스타트업의 GPU 이용료 부담을 경감하여 AI 전환을 지원할 예정이다.",
+      "keywords": [
+        "GPU",
+        "AI 컴퓨팅",
+        "프론티어 AI"
+      ],
+      "source": "바이라인네트워크",
+      "date": "12월 30일",
+      "publishedAt": "2026-12-30T08:21:08.000Z",
+      "url": "https://byline.network/2026/12/30-665/",
+      "collectedAt": "2026-12-31"
+    },
     {
       "category": "frontend",
       "title": "안녕하세요 DEV 커뮤니티!",
@@ -16,54 +144,6 @@
       "date": "12월 30일",
       "publishedAt": "2026-12-30T04:59:12.000Z",
       "url": "https://dev.to/sarvesh_ms_reddy/hello-dev-community-10o3",
-      "collectedAt": "2026-12-30"
-    },
-    {
-      "category": "industry",
-      "title": "LOOM으로 디자인하기",
-      "summary": "Figma 대신 LOOM을 활용하여 디자인하는 방법을 소개한다. LOOM은 팀원들이 같은 맥락에서 디자인할 수 있도록 돕는 도구이다.",
-      "summary_full": "이 기사에서는 Figma 대신 LOOM을 사용하여 디자인하는 과정을 다룬다. LOOM은 팀원들이 동일한 이해를 바탕으로 디자인 작업을 진행할 수 있게 해준다. 이를 통해 더 나은 협업과 창의적인 결과물을 도출할 수 있다. LOOM의 제작 과정을 통해 디자인의 새로운 가능성을 탐구한다.",
-      "keywords": [
-        "LOOM",
-        "디자인",
-        "협업"
-      ],
-      "source": "오늘의집 Culture",
-      "date": "12월 30일",
-      "publishedAt": "2026-12-30T04:58:48.299Z",
-      "url": "https://www.bucketplace.com/post/2026-12-02-%EC%9E%98-%EB%A7%8C%EB%93%A0-%ED%99%94%EB%A9%B4-%EB%A7%90%EA%B3%A0-%EC%9A%B0%EB%A6%AC-%ED%99%94%EB%A9%B4-figma-%EB%A7%90%EA%B3%A0-loom%EC%9C%BC%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EA%B8%B0/",
-      "collectedAt": "2026-12-30"
-    },
-    {
-      "category": "design",
-      "title": "Daily Prompt 전체",
-      "summary": "Daily Prompt의 모든 내용을 다룹니다. 다양한 주제와 아이디어를 제공합니다.",
-      "summary_full": "Daily Prompt는 창의적인 글쓰기와 아이디어 생성을 위한 다양한 주제를 제공합니다. 이 자료는 작가와 창작자들에게 영감을 주기 위해 설계되었습니다. 매일 새로운 프롬프트를 통해 독자들이 자신의 생각을 표현할 수 있도록 돕습니다. 전체적인 내용은 창의력 향상에 중점을 두고 있습니다.",
-      "keywords": [
-        "프롬프트",
-        "창의적 글쓰기",
-        "아이디어 생성"
-      ],
-      "source": "Secondbrush Blog",
-      "date": "12월 30일",
-      "publishedAt": "2026-12-30T04:58:43.669Z",
-      "url": "https://blog.secondbrush.co.kr/tag/daily-prompt/",
-      "collectedAt": "2026-12-30"
-    },
-    {
-      "category": "design",
-      "title": "SAP, 프랑스 AI 스타트업 피그먼트 인수 협상",
-      "summary": "SAP가 프랑스의 AI 경영계획 스타트업 피그먼트를 인수하기 위한 독점 협상에 들어갔다. 보도된 인수 가격은 약 30억 달러이다.",
-      "summary_full": "SAP는 프랑스에 본사를 둔 AI 경영계획 스타트업 피그먼트의 인수를 위한 독점 협상에 착수했다. 이 인수는 SAP의 인공지능 기술 강화와 경영 솔루션 확장을 목표로 하고 있다. 보도에 따르면, 인수 가격은 약 30억 달러에 달할 것으로 예상된다. 이는 SAP의 성장 전략에 중요한 이정표가 될 수 있다.",
-      "keywords": [
-        "SAP",
-        "피그먼트",
-        "AI 스타트업"
-      ],
-      "source": "TMSS 매거진",
-      "date": "12월 30일",
-      "publishedAt": "2026-12-30T04:58:39.467Z",
-      "url": "https://tmssmag.com/article/sap-exclusive-talks-acquire-pigment",
       "collectedAt": "2026-12-30"
     },
     {
@@ -116,19 +196,35 @@
     },
     {
       "category": "industry",
-      "title": "거절한 내용을 설명하는 디자인 스킬",
+      "title": "거절한 것을 설명하는 디자인 스킬",
       "summary": "디자인 과정에서 거절한 선택을 설명하는 능력은 팀에 큰 도움이 된다. 이는 팀원들이 디자인 결정의 배경을 이해하는 데 필수적이다.",
-      "summary_full": "디자인에서 거절한 요소를 명확히 설명하는 것은 팀의 협업에 중요한 역할을 한다. 이는 팀원들이 왜 특정 선택이 이루어졌는지를 이해하게 도와준다. 또한, 이러한 설명은 디자인 프로세스를 투명하게 만들어 팀의 신뢰를 구축하는 데 기여한다. 결국, 거절한 내용을 공유하는 것은 더 나은 디자인 결과를 도출하는 데 필수적이다.",
+      "summary_full": "디자인에서 거절한 요소를 설명하는 것은 중요한 스킬이다. 이는 팀원들이 왜 특정 선택이 이루어졌는지를 이해하는 데 도움을 준다. 또한, 이러한 설명은 팀의 협업을 강화하고 더 나은 결과물을 만드는 데 기여한다. 결국, 거절한 이유를 명확히 전달하는 것은 디자인 프로세스의 핵심이다.",
       "keywords": [
-        "디자인",
-        "거절",
-        "팀워크"
+        "디자인 스킬",
+        "팀 협업",
+        "결정 과정"
       ],
       "source": "uxdesign.cc",
       "date": "12월 29일",
       "publishedAt": "2026-12-29T20:13:54.000Z",
       "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
-      "collectedAt": "2026-12-30"
+      "collectedAt": "2026-12-31"
+    },
+    {
+      "category": "ai",
+      "title": "PartUp: 오픈 소스 컴파일러로 Claude의 CAD 언어 활용",
+      "summary": "PartUp는 Anthropic의 Claude CAD 언어를 외부에서도 사용할 수 있게 해주는 오픈 소스 컴파일러이다. 이를 통해 3D 빌드 작업이 가능해진다.",
+      "summary_full": "PartUp는 Anthropic의 Claude CAD 언어를 활용할 수 있는 오픈 소스 컴파일러로, 외부 개발자들이 3D 빌드 작업에 이 언어를 적용할 수 있도록 지원한다. 이로 인해 다양한 3D 모델링 및 제작 과정에서 Claude의 기능을 활용할 수 있게 된다. PartUp는 사용자가 CAD 언어를 보다 쉽게 접근하고 활용할 수 있도록 돕는 도구로 자리잡을 전망이다.",
+      "keywords": [
+        "PartUp",
+        "오픈 소스",
+        "Claude CAD 언어"
+      ],
+      "source": "Google News Anthropic",
+      "date": "12월 29일",
+      "publishedAt": "2026-12-29T15:08:14.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOdzhmdHNPUUFzUDB4M1FOdHRTMzJIajFSVUF3UlhzYUNkQjFXX3ZybGdwaG9Ia0dSV0wyWHk3UTJuWXprQjJNejhHb0p6QWRsRlJmazN0dENHWDc5RHliMXN2ck9UVnl6QXJxSzdkSTZJdDBmTS10TzVuZG9YUmxQM2hwNmJVWk4tR2o3TG5RQndFVk0yZmVsZHd0bVhHaVMzLUZNMUFDeE5LckRLU1dPVlVkWmdISUgyNDNQcmdUbklxUmNGQTQwTjRrTE5nZ2N1R1dFV2JlWUszbDdiaDFESlYyYlRxeE11cXhld21qY0JvYURpTDVvSWpLRDBxek11LUtTek9WY0xSenh6Nk0xbXJCVi1oZHc0bEJvTnJwZFVYTWhHSnJ4dTI0ZnRtT09rdkVOTnBsNGNvaWc4eW96SHdZbnUwUzJaaHNHZzJQYXdSdmdqWlpfeDBIYTZUU2JDVG84NXF6elpCQlJNWW1SblpYUQ?oc=5",
+      "collectedAt": "2026-12-31"
     },
     {
       "category": "trend",
@@ -148,19 +244,19 @@
     },
     {
       "category": "design",
-      "title": "수동 접근성 테스트와 자동화 접근성 테스트: 각각의 실패 지점",
-      "summary": "이 기사는 접근성 테스트의 중요성과 수동 및 자동화 방법의 장단점을 비교합니다. 각 방법이 어떤 상황에서 실패할 수 있는지를 다룹니다.",
-      "summary_full": "이 기사는 접근성 테스트가 디지털 플랫폼에서 장애인을 위한 접근성을 어떻게 검증하는지를 설명합니다. 수동 접근성 테스트와 자동화 접근성 테스트의 장단점을 비교하며, 각각의 방법이 실패할 수 있는 지점을 분석합니다. 접근성 테스트는 시각, 청각, 운동, 인지 장애인을 포함한 모든 사용자가 콘텐츠에 접근할 수 있도록 하는 것이 목표입니다. 이 글은 테스트 방법의 선택이 접근성 보장에 미치는 영향을 강조합니다.",
+      "title": "수동 접근성 테스트 대 자동 접근성 테스트: 각각의 실패 지점",
+      "summary": "이 기사는 접근성 테스트의 수동 방식과 자동 방식의 장단점을 비교합니다. 접근성 테스트는 장애인을 위한 디지털 플랫폼의 접근성을 확인하는 과정입니다.",
+      "summary_full": "이 기사는 수동 접근성 테스트와 자동 접근성 테스트의 장단점을 다룹니다. 접근성 테스트는 모바일 애플리케이션, 웹사이트 등 디지털 콘텐츠가 접근성 기준에 부합하는지 확인하는 과정입니다. 이 과정은 시각, 청각, 운동, 인지 장애인을 포함한 모든 사용자가 콘텐츠에 접근하고 상호작용할 수 있도록 보장하는 데 목적이 있습니다. 각 테스트 방식의 한계와 실패 사례를 통해 더 나은 접근성 확보를 위한 통찰을 제공합니다.",
       "keywords": [
         "접근성 테스트",
         "수동 테스트",
-        "자동화 테스트"
+        "자동 테스트"
       ],
       "source": "smashingmagazine.com",
       "date": "12월 29일",
       "publishedAt": "2026-12-29T10:00:00.000Z",
       "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
-      "collectedAt": "2026-12-30"
+      "collectedAt": "2026-12-31"
     },
     {
       "category": "frontend",
@@ -692,9 +788,9 @@
     },
     {
       "category": "frontend",
-      "title": "토스증권 데이터 플랫폼의 쿠버네티스 용량 엔지니어링",
-      "summary": "토스증권은 데이터 플랫폼을 위해 쿠버네티스 클러스터를 운영하며, 다양한 데이터 처리 및 워크플로 관리 도구를 사용하고 있다.",
-      "summary_full": "토스증권의 Data Infra 팀은 쿠버네티스 클러스터를 통해 데이터 플랫폼의 컴퓨팅 인프라를 운영하고 있다. Spark, Flink, Airflow, Kafka Connect, Vector, Milvus, Kubeflow 등 다양한 도구가 쿠버네티스 위에서 실행된다. 메인 클러스터는 250여 대의 워커 노드와 약 2만 3천 vCPU를 보유하고 있으며, 평균 8,800개의 파드가 동시에 실행된다. 하루 평균 6만 7천 개의 파드가 새롭게 생성되는 상황이다.",
+      "title": "토스증권의 쿠버네티스 기반 데이터 플랫폼",
+      "summary": "토스증권은 쿠버네티스 클러스터를 활용하여 데이터 플랫폼의 컴퓨팅 인프라를 운영하고 있다. Spark, Flink, Airflow 등 다양한 기술을 통해 데이터 처리 및 워크플로 관리를 수행하고 있다.",
+      "summary_full": "토스증권의 Data Infra 팀은 쿠버네티스 클러스터를 기반으로 데이터 플랫폼을 운영하고 있다. 이 플랫폼에서는 Spark와 Flink를 사용하여 데이터 처리를 하고, Airflow로 워크플로를 관리한다. 또한, Kafka Connect와 Vector로 구성된 로그 파이프라인과 Milvus, Kubeflow를 통해 머신러닝 플랫폼도 지원한다. 현재 메인 클러스터는 약 250개의 워커 노드와 2만 3천 vCPU를 보유하고 있으며, 하루 평균 6만 7천 개의 파드가 생성된다.",
       "keywords": [
         "토스증권",
         "쿠버네티스",
@@ -704,7 +800,7 @@
       "date": "12월 24일",
       "publishedAt": "2026-12-24T04:31:00.000Z",
       "url": "https://toss.tech/article/data-platform-kubernetes",
-      "collectedAt": "2026-12-30"
+      "collectedAt": "2026-12-31"
     },
     {
       "category": "industry",
@@ -854,25 +950,25 @@
     },
     {
       "category": "ai",
-      "title": "세계 애니메이션",
-      "summary": "AI를 활용하여 아티스트들이 완전히 편집 가능한 애니메이션을 생성하고 다듬는 방법을 심층적으로 살펴본다.",
-      "summary_full": "이 기사에서는 아티스트들이 AI 기술을 통해 애니메이션 제작 과정에서 어떻게 창의성을 발휘할 수 있는지를 탐구한다. AI는 애니메이션의 각 요소를 쉽게 수정하고 개선할 수 있는 도구를 제공한다. 이를 통해 아티스트들은 보다 효율적이고 혁신적인 방식으로 작업할 수 있다. 최종적으로, AI는 애니메이션 제작의 새로운 가능성을 열어준다.",
+      "title": "세계 애니메이션 만들기",
+      "summary": "AI를 활용하여 아티스트들이 완전 편집 가능한 애니메이션을 생성하고 다듬는 방법을 탐구합니다.",
+      "summary_full": "이 기사에서는 아티스트들이 AI 기술을 사용하여 애니메이션을 어떻게 창조하고 개선할 수 있는지를 심층적으로 살펴봅니다. AI는 애니메이션 제작 과정에서의 창의성을 증대시키고, 아티스트가 원하는 대로 쉽게 수정할 수 있는 기능을 제공합니다. 이를 통해 애니메이션 제작의 효율성과 품질이 향상될 수 있습니다. AI의 발전이 애니메이션 세계에 미치는 영향에 대해 논의합니다.",
       "keywords": [
-        "애니메이션",
         "AI",
+        "애니메이션",
         "창의성"
       ],
       "source": "OpenAI News",
       "date": "12월 23일",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "url": "https://openai.com/index/animating-worlds",
-      "collectedAt": "2026-12-30"
+      "collectedAt": "2026-12-31"
     },
     {
       "category": "ai",
       "title": "모든 수학을 위한 황금 라이브러리 구축 도구",
       "summary": "엔지니어들이 수학자들과 협력하여 Lean에서 양자 위상수학의 현재 상태를 형식화하고 있습니다. 양자 위상수학자인 데이비드 조던이 이 라이브러리 구축에 대해 논의합니다.",
-      "summary_full": "엔지니어들이 수학자들과 협력하여 Lean에서 양자 위상수학의 현재 상태를 형식화하고 있습니다. 이 과정에서 양자 위상수학자인 데이비드 조던이 게스트 포스트를 통해 라이브러리 구축의 중요성과 기대 효과에 대해 설명합니다. 그는 이 라이브러리가 수학자들에게 어떻게 도움이 될 수 있을지에 대한 비전을 공유합니다. 이러한 노력은 수학 분야의 발전에 기여할 것으로 기대됩니다.",
+      "summary_full": "우리 엔지니어들은 수학자들과 협력하여 Lean에서 양자 위상수학의 현재 상태를 형식화하는 작업을 진행하고 있습니다. 게스트 포스트에서 양자 위상수학자인 데이비드 조던은 이 라이브러리를 구축하는 과정과 그것이 수학자들에게 어떻게 도움이 될 것인지에 대해 논의합니다. 그는 이 라이브러리가 수학적 연구에 기여할 수 있는 방법에 대한 희망을 표현하고 있습니다. 이러한 노력은 수학의 발전에 중요한 기여를 할 것으로 기대됩니다.",
       "keywords": [
         "양자 위상수학",
         "Lean",
@@ -882,7 +978,7 @@
       "date": "12월 23일",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
-      "collectedAt": "2026-12-30"
+      "collectedAt": "2026-12-31"
     },
     {
       "category": "industry",
@@ -951,8 +1047,8 @@
     {
       "category": "frontend",
       "title": "중요한 뉴스레터 #24",
-      "summary": "올해 마지막 호로 CSS 관련 내용이 풍부하다. 2026년을 멋지게 마무리하는 좋은 방법이다.",
-      "summary_full": "이번 뉴스레터는 연말을 맞아 CSS 관련 콘텐츠로 가득 차 있다. 이전 호와 마찬가지로 유익한 정보가 많아 흥미롭다. CSS-Tricks에서 사랑을 담아 손으로 작성하고 발행된 뉴스레터이다. 구독을 추천한다.",
+      "summary": "올해 마지막 호인 이 뉴스레터는 CSS 관련 콘텐츠로 가득 차 있다. 2026년을 멋지게 마무리할 수 있는 좋은 방법이다.",
+      "summary_full": "이번 뉴스레터는 연말을 맞아 CSS 관련 다양한 내용을 담고 있다. 이전 호와 마찬가지로 유익한 정보가 많아 독자들에게 큰 도움이 될 것이다. CSS-Tricks에서 정성스럽게 작성되고 발행된 이 뉴스레터는 꼭 구독할 가치가 있다. 2026년을 멋지게 마무리하는 데 기여할 수 있는 좋은 자료이다.",
       "keywords": [
         "CSS",
         "뉴스레터",
@@ -962,7 +1058,7 @@
       "date": "12월 22일",
       "publishedAt": "2026-12-22T15:29:10.000Z",
       "url": "https://css-tricks.com/newsletter/whats-important-24/",
-      "collectedAt": "2026-12-30"
+      "collectedAt": "2026-12-31"
     },
     {
       "category": "ai",
@@ -999,8 +1095,8 @@
     {
       "category": "ai",
       "title": "미스트랄 디스커버리: 과학자들의 손에 쥐어진 최전선 AI",
-      "summary": "미스트랄 디스커버리는 과학을 위한 새로운 연구 팀입니다. 물리학, 화학, 수학 분야의 과학자들과 함께 구축된 개방형 모델, 데이터셋 및 도구를 제공합니다.",
-      "summary_full": "미스트랄 디스커버리는 과학자들을 위한 혁신적인 연구 팀입니다. 이 팀은 물리학, 화학, 수학 분야의 과학자들과 협력하여 개방형 모델과 데이터셋을 개발합니다. 또한, 과학 연구를 지원하기 위한 다양한 도구도 제공하고 있습니다. 이를 통해 과학자들은 최전선 AI 기술을 활용하여 연구를 진행할 수 있습니다.",
+      "summary": "미스트랄 디스커버리는 과학을 위한 새로운 연구팀입니다. 물리학, 화학, 수학 분야의 과학자들과 함께 구축된 공개 모델, 데이터셋 및 도구를 제공합니다.",
+      "summary_full": "미스트랄 디스커버리는 과학자들을 위한 혁신적인 연구팀으로, 최전선 AI 기술을 활용합니다. 이 팀은 물리학, 화학, 수학 분야의 과학자들과 협력하여 다양한 공개 모델과 데이터셋, 도구를 개발하고 있습니다. 이를 통해 과학 연구의 효율성을 높이고, 새로운 발견을 촉진하는 데 기여하고자 합니다. 과학자들이 AI 기술을 손쉽게 활용할 수 있도록 지원하는 것이 목표입니다.",
       "keywords": [
         "미스트랄 디스커버리",
         "AI",
@@ -1010,7 +1106,7 @@
       "date": "12월 22일",
       "publishedAt": "2026-12-22T12:00:42.000Z",
       "url": "https://mistral.ai/news/mistral-discovery",
-      "collectedAt": "2026-12-30"
+      "collectedAt": "2026-12-31"
     },
     {
       "category": "design",
@@ -1159,8 +1255,8 @@
     {
       "category": "ai",
       "title": "DFlash2 드래프터로 노트북과 휴대폰에서 LFM3 최대 4.5배 빨라짐",
-      "summary": "DFlash2 드래프터를 사용하면 노트북과 휴대폰에서 LFM3의 속도가 최대 4.5배 빨라진다. 이는 사용자 경험을 크게 향상시킬 것으로 기대된다.",
-      "summary_full": "DFlash2 드래프터를 통해 LFM3의 성능이 크게 향상되었다. 노트북과 휴대폰에서 최대 4.5배 빠른 속도를 자랑한다. 이는 다양한 애플리케이션에서 더 나은 성능을 제공할 수 있는 기회를 의미한다. 사용자들은 더 빠른 처리 속도로 인해 향상된 경험을 누릴 수 있을 것이다.",
+      "summary": "DFlash2 드래프터를 사용하면 노트북과 휴대폰에서 LFM3의 속도가 최대 4.5배 빨라진다. 이는 사용자에게 더 빠른 성능을 제공할 것으로 기대된다.",
+      "summary_full": "DFlash2 드래프터는 LFM3의 성능을 크게 향상시켜 노트북과 휴대폰에서 최대 4.5배 더 빠른 속도를 자랑한다. 이러한 기술적 발전은 모바일 기기에서의 작업 효율성을 높이는 데 기여할 것이다. 사용자들은 더 빠른 데이터 처리와 응답성을 경험할 수 있다. 이는 최신 기술이 모바일 환경에서도 중요한 역할을 하고 있음을 보여준다.",
       "keywords": [
         "LFM3",
         "DFlash2",
@@ -1170,7 +1266,7 @@
       "date": "12월 21일",
       "publishedAt": "2026-12-21T18:12:39.000Z",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "collectedAt": "2026-12-30"
+      "collectedAt": "2026-12-31"
     },
     {
       "category": "ai",
@@ -1718,6 +1814,22 @@
     },
     {
       "category": "design",
+      "title": "2027 UX·UI 트렌드 3선",
+      "summary": "2027년의 UX·UI 트렌드에 대한 주요 사항을 다룬 기사이다. 기업들이 이 트렌드를 이해하고 적용하는 것이 중요하다.",
+      "summary_full": "이 기사는 2027년에 주목해야 할 UX·UI 트렌드 3가지를 소개한다. 각 트렌드는 기업의 사용자 경험을 향상시키기 위한 필수 요소로 강조된다. 기업들이 이러한 트렌드를 미리 파악하고 준비하는 것이 경쟁력을 높이는 데 도움이 될 것이다.",
+      "keywords": [
+        "UX 트렌드",
+        "UI 트렌드",
+        "디자인"
+      ],
+      "source": "Google News Design (KR)",
+      "date": "12월 17일",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZWDFpYzVXM0xZUlVObGdheFgwYXkyOEhiVE5aRnRaV3pFZXBQcFNHR3EtdjNTam1IeWtsTkRKTmRpRzVxcUlORXdOMkJwdw?oc=5",
+      "collectedAt": "2026-12-31"
+    },
+    {
+      "category": "design",
       "title": "바이브 코딩의 접근성 부채",
       "summary": "바이브 코딩은 인공지능을 활용하여 웹사이트와 애플리케이션을 구축하는 새로운 프로그래밍 워크플로우를 설명한다. 이 과정에서 전문가들은 엄격한 감사 및 편집 대신 대중적인 '바이브'에 따라 결과물을 조정한다.",
       "summary_full": "바이브 코딩은 인공지능(AI)을 사용하여 웹사이트와 애플리케이션을 만드는 현대적인 프로그래밍 용어이다. AI는 생성적 프롬프트와 알고리즘을 통해 대부분의 기초를 생성하며, 전문가들은 결과물을 대중적인 '바이브'에 맞춰 조정한다. 이러한 접근 방식은 배달 시간을 단축시킬 수 있지만, 접근성 부채가 발생할 수 있다. 이는 사용자 경험에 부정적인 영향을 미칠 수 있는 요소로 작용할 수 있다.",
@@ -1731,22 +1843,6 @@
       "publishedAt": "2026-12-17T08:00:00.000Z",
       "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
       "collectedAt": "2026-12-22"
-    },
-    {
-      "category": "design",
-      "title": "2027 UX·UI 트렌드 3선",
-      "summary": "2027년의 UX·UI 트렌드에 대한 기업의 필수 정보가 소개된다. 이 트렌드는 사용자 경험을 향상시키기 위한 중요한 요소들로 구성된다.",
-      "summary_full": "2027년의 UX·UI 트렌드는 기업이 반드시 알아야 할 세 가지 주요 요소로 구성된다. 이 트렌드는 사용자 경험을 최적화하고, 디자인 혁신을 통해 브랜드 가치를 높이는 데 기여한다. 기업들은 이러한 트렌드를 반영하여 경쟁력을 강화할 수 있다. 따라서, UX·UI 디자인의 변화에 대한 이해가 필요하다.",
-      "keywords": [
-        "UX",
-        "UI",
-        "트렌드"
-      ],
-      "source": "Google News Design (KR)",
-      "date": "12월 17일",
-      "publishedAt": "2026-12-17T07:29:59.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZWDFpYzVXM0xZUlVObGdheFgwYXkyOEhiVE5aRnRaV3pFZXBQcFNHR3EtdjNTam1IeWtsTkRKTmRpRzVxcUlORXdOMkJwdw?oc=5",
-      "collectedAt": "2026-12-30"
     },
     {
       "category": "industry",
@@ -1798,19 +1894,19 @@
     },
     {
       "category": "figma",
-      "title": "Figma 엔터프라이즈 및 조직 계획의 관리자 기능",
-      "summary": "SAML SSO가 구성된 Figma 엔터프라이즈 및 조직 계획의 관리자들은 팀을 위해 Figma 플러그인을 한 번 설정할 수 있습니다. 팀원들은 별도의 로그인 없이 ChatGPT, Codex 및 dots에서 기존 Figma 권한으로 Figma를 사용할 수 있습니다.",
-      "summary_full": "Figma 엔터프라이즈 및 조직 계획의 관리자들은 SAML SSO가 구성된 경우, OpenAI에서 발급한 아이덴티티나 Okta Cross App Access를 사용하여 팀을 위한 Figma 플러그인을 한 번만 설정할 수 있습니다. 이를 통해 팀원들은 별도의 로그인이나 설정 단계 없이 ChatGPT, Codex, dots에서 기존 Figma 권한을 사용하여 Figma를 활용할 수 있습니다. 이 기능은 ChatGPT 비즈니스 및 엔터프라이즈 계획의 적격 사용자에게 베타로 제공됩니다.",
+      "title": "Figma 엔터프라이즈 및 조직 계획의 관리자, SAML SSO 설정 가능",
+      "summary": "Figma 엔터프라이즈 및 조직 계획의 관리자는 OpenAI 발급 신원 또는 Okta Cross App Access를 사용하여 팀을 위한 Figma 플러그인을 한 번 설정할 수 있다. 팀원들은 별도의 로그인이나 설정 단계 없이 기존 Figma 권한으로 ChatGPT, Codex 및 dots에서 Figma를 사용할 수 있다.",
+      "summary_full": "Figma 엔터프라이즈 및 조직 계획의 관리자들은 SAML SSO가 설정된 경우, OpenAI 발급 신원 또는 Okta Cross App Access를 통해 팀을 위한 Figma 플러그인을 한 번만 설정할 수 있다. 이를 통해 팀원들은 별도의 로그인이나 설정 없이 기존의 Figma 권한을 사용하여 ChatGPT, Codex 및 dots에서 Figma를 활용할 수 있다. 이 기능은 ChatGPT 비즈니스 및 엔터프라이즈 계획의 자격이 있는 사용자에게 베타로 제공된다. 이는 팀의 협업을 더욱 원활하게 만들어줄 것으로 기대된다.",
       "keywords": [
         "Figma",
         "SAML SSO",
-        "ChatGPT"
+        "OpenAI"
       ],
       "source": "Figma Release Notes",
       "date": "12월 17일",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "url": "https://www.figma.com/release-notes/",
-      "collectedAt": "2026-12-30"
+      "collectedAt": "2026-12-31"
     },
     {
       "category": "ai",
@@ -4506,168 +4602,6 @@
     },
     {
       "category": "frontend",
-      "title": "귀는 아무도 확인하지 않는 이음새",
-      "summary": "대부분의 얼굴 교환 리뷰는 턱에서 시작된다. 귀는 프레임의 가장자리에 위치해 있어 종종 간과된다.",
-      "summary_full": "얼굴 교환 이미지에서 턱은 명확한 경계로, 대부분의 수정이 이루어지는 부분이다. 반면 귀는 프레임의 끝에 있어 주목받지 않지만, 중요한 이음새가 된다. 이로 인해 귀 부분의 자연스러운 연결이 종종 간과된다. 따라서 귀를 잘 처리하는 것이 얼굴 교환의 품질을 높이는 열쇠가 될 수 있다.",
-      "keywords": [
-        "얼굴 교환",
-        "이미지 수정",
-        "귀 이음새"
-      ],
-      "source": "dev.to",
-      "date": "11월 30일",
-      "publishedAt": "2026-11-30T06:08:58.000Z",
-      "url": "https://dev.to/freeaigenerator_ai/the-ear-is-the-seam-nobody-checks-2m4l",
-      "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "trend",
-      "title": "로고 크기 변경 후 작은 간격이 생기는 이유",
-      "summary": "로고 크기를 조정하면 스티치 간격과 원단 움직임이 변화하여 작은 간격이 생길 수 있다. 원래 크기에서는 깔끔했던 디자인이 새로운 크기에서는 노출된 원단이나 경계 옆의 얇은 틈이 생길 수 있다.",
-      "summary_full": "로고 크기를 변경하면 새로운 치수가 스티치 간격과 원단의 움직임, 이웃한 형태의 만남에 영향을 줄 수 있다. 원래 크기에서 깔끔하게 보였던 디자인이 새로운 크기에서는 내부에 노출된 원단이나 경계 옆에 얇은 틈이 생길 수 있다. 이러한 증상은 각각 다른 수정이 필요하다. 더 많은 스티치를 추가하면 얇은 커버리지를 개선할 수 있다.",
-      "keywords": [
-        "로고",
-        "크기변경",
-        "디자인수정"
-      ],
-      "source": "dev.to",
-      "date": "11월 30일",
-      "publishedAt": "2026-11-30T05:45:57.000Z",
-      "url": "https://dev.to/bitsnpixs/why-do-small-gaps-appear-after-changing-a-logos-size-55io",
-      "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "ai",
-      "title": "Anthropic, 메시지 API를 Python에서 Rust로 전환",
-      "summary": "Anthropic이 Claude 에이전트와 함께 메시지 API를 Python에서 Rust로 이전했습니다. 이는 성능 향상과 안정성을 목표로 한 결정입니다.",
-      "summary_full": "Anthropic이 자사의 메시지 API를 Python에서 Rust로 이전했습니다. 이 변화는 Claude 에이전트와 함께 이루어졌으며, Rust의 성능과 안정성을 활용하기 위한 것입니다. Rust로의 전환은 개발자들이 보다 효율적으로 작업할 수 있도록 도와줄 것으로 기대됩니다. 이러한 변화는 AI 기술의 발전에 중요한 이정표가 될 수 있습니다.",
-      "keywords": [
-        "Anthropic",
-        "메시지 API",
-        "Rust",
-        "Claude 에이전트",
-        "Python"
-      ],
-      "source": "Google News Anthropic",
-      "date": "11월 30일",
-      "publishedAt": "2026-11-30T02:15:08.000Z",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxem5ENnVoOFZHa1hCVkVWRFZ3X2FidzJVZUlQYU9RZ3ZaMEpZTXY0bmtTYkhOSFFSQjNPOW5ENVdtdXBkSzRCemlpYjg1dFRHam0xNTYtR0F0NzZjd3FOSUxfdFNHeWRIQTlPSklCWUItem8?oc=5",
-      "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "trend",
-      "title": "최고의 사이버 먼데이 맥북 할인, 최대 300달러 할인",
-      "summary": "사이버 먼데이를 맞아 애플의 맥북 라인업에서 많은 할인 혜택이 제공되고 있습니다. 특히 맥북 에어와 맥북 네오에서 큰 폭의 가격 인하가 이루어지고 있습니다.",
-      "summary_full": "사이버 먼데이 기간 동안 애플의 맥북 라인업에서 다양한 할인 혜택이 제공되고 있습니다. 맥북 에어와 맥북 네오 모델에서 최대 300달러까지 할인된 가격으로 구매할 수 있습니다. 이 기회를 통해 소비자들은 최신 맥북을 보다 저렴하게 구입할 수 있습니다. 애플 제품을 찾는 이들에게는 좋은 시점이 될 것입니다.",
-      "keywords": [
-        "사이버 먼데이",
-        "맥북 할인",
-        "애플 제품"
-      ],
-      "source": "wired.com",
-      "date": "11월 30일",
-      "publishedAt": "2026-11-30T02:13:05.000Z",
-      "url": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/",
-      "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "industry",
-      "title": "네이버클라우드, 신규 데이터센터에 DLC 기본 적용",
-      "summary": "네이버클라우드는 내년부터 모든 신규 데이터센터에 직접액체냉각(DLC)을 기본 적용한다. 이는 GPU 서버의 전력 소비 증가에 따른 냉각 방식과 서버실 설계 변경을 포함한다.",
-      "summary_full": "네이버클라우드는 내년부터 새로 구축하는 모든 데이터센터 서버실에 직접액체냉각(DLC)을 기본 적용할 예정이다. 이는 GPU 서버의 전력 소비와 발열량 증가에 대응하기 위한 조치로, 냉각 방식뿐 아니라 서버실 설계와 전력·하중 관리 체계도 변경된다. 또한, 세종에서의 DLC 검증 경험을 바탕으로 2027년부터 2030년까지 AI 팩토리의 설계 기준에도 동일한 방식을 적용할 계획이다.",
-      "keywords": [
-        "네이버클라우드",
-        "데이터센터",
-        "직접액체냉각"
-      ],
-      "source": "바이라인네트워크",
-      "date": "11월 30일",
-      "publishedAt": "2026-11-30T02:04:11.000Z",
-      "url": "https://byline.network/2026/11/1127-9/",
-      "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "industry",
-      "title": "영국 스트리밍 시청자, BBC 라이센스료 지불할 것",
-      "summary": "영국의 스트리밍 서비스 이용자들이 BBC 라이센스료를 지불해야 할 것으로 보인다. 문화부 장관이 크리스마스 이전에 개편안을 발표할 예정이다.",
-      "summary_full": "영국의 넷플릭스와 아마존 프라임 비디오 이용자들이 BBC 라이센스료를 지불해야 한다는 정부 계획이 보도되었다. 이 소식은 Sunday Times에 의해 전해졌으며, Marcus Wright가 Bloomberg를 위해 보도하였다. 문화부 장관인 리사 난디는 크리스마스 이전에 이 개편안을 발표할 것이라고 한다. 그러나 신문은 구체적인 발표 장소에 대해서는 언급하지 않았다.",
-      "keywords": [
-        "BBC",
-        "라이센스료",
-        "스트리밍 서비스"
-      ],
-      "source": "thenextweb.com",
-      "date": "11월 29일",
-      "publishedAt": "2026-11-29T16:02:43.000Z",
-      "url": "https://thenextweb.com/news/uk-streaming-viewers-would-pay-the-bbc-licence-fee-sunday-times-reports",
-      "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "industry",
-      "title": "AI와 함께 일하는 것이 우리에게 미치는 영향",
-      "summary": "디자인 분야에서 AI의 영향을 다룬 에세이 시리즈입니다. AI가 디자인 프로세스와 사용자 연구에 미치는 영향을 넘어, 작업을 수행하는 사람들의 내면 변화에 주목합니다.",
-      "summary_full": "AI와 디자인의 관계를 탐구하는 이 에세이 시리즈는 AI가 어떻게 팀의 생산성을 높이고 프로토타입 작업에 활용되는지를 논의합니다. 그러나 이 시리즈는 단순한 기술적 변화에 그치지 않고, 작업자들의 내면에서 일어나는 변화에 초점을 맞추고 있습니다. AI의 도입이 디자인 프로세스에 미치는 영향뿐만 아니라, 인간의 감정과 사고 방식에도 어떤 변화를 가져오는지를 탐구합니다. 이는 AI 시대의 디자인 작업이 단순한 도구 사용을 넘어서는 것을 보여줍니다.",
-      "keywords": [
-        "AI",
-        "디자인",
-        "작업자 변화"
-      ],
-      "source": "uxdesign.cc",
-      "date": "11월 28일",
-      "publishedAt": "2026-11-28T11:48:55.000Z",
-      "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
-      "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "frontend",
-      "title": "light-dark() 사용 시 주의사항",
-      "summary": "light-dark()를 사용할 때의 사용자 및 렌더링 고려사항에 대해 설명한다. 이 글은 CSS-Tricks에 처음 작성되어 사랑으로 발표되었다.",
-      "summary_full": "light-dark()를 과도하게 의존할 때 '걸리는' 상황에 대해 생각해보지 않았지만, Martin Underhill이 사용자와 렌더링 고려사항을 설명하면서 나의 선택에 대해 다시 생각하게 되었다. 이 글은 CSS-Tricks에 처음 작성되어 사랑으로 발표되었다. 뉴스레터 구독도 추천한다.",
-      "keywords": [
-        "light-dark()",
-        "CSS-Tricks",
-        "렌더링 고려사항"
-      ],
-      "source": "css-tricks.com",
-      "date": "11월 27일",
-      "publishedAt": "2026-11-27T16:01:31.000Z",
-      "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
-      "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "ai",
-      "title": "Trainium3를 활용한 LTX-2.5 비디오 생성",
-      "summary": "Trainium3를 사용하여 LTX-2.5로 비디오를 생성하는 방법을 소개한다. 이 과정은 최신 기술을 활용하여 효율적인 비디오 제작을 가능하게 한다.",
-      "summary_full": "Trainium3는 LTX-2.5와 함께 사용되어 비디오 생성의 새로운 가능성을 열어준다. 이 기술은 고속 데이터 처리와 우수한 성능을 제공하여 다양한 비디오 콘텐츠 제작에 적합하다. 비디오 생성 과정에서의 혁신적인 접근 방식이 강조된다. 이로 인해 사용자들은 더욱 창의적이고 효과적인 비디오를 제작할 수 있다.",
-      "keywords": [
-        "Trainium3",
-        "LTX-2.5",
-        "비디오 생성"
-      ],
-      "source": "HuggingFace Blog",
-      "date": "11월 27일",
-      "publishedAt": "2026-11-27T00:00:00.000Z",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "ai",
-      "title": "크래프톤, 독자 LLM '라온-1 미니' 출시",
-      "summary": "크래프톤이 새로운 AI 모델 '라온-1 미니'를 출시했다. 이로써 AI 모델 경쟁에 본격적으로 참여하게 되었다.",
-      "summary_full": "크래프톤이 독자적으로 개발한 대형 언어 모델인 '라온-1 미니'를 출시했다. 이 모델은 다양한 AI 응용 프로그램에 활용될 수 있으며, 크래프톤은 이를 통해 AI 모델 경쟁에 본격적으로 가세하게 되었다. '라온-1 미니'는 크래프톤의 기술력을 바탕으로 한 혁신적인 AI 솔루션으로 기대를 모으고 있다. 향후 AI 시장에서의 입지를 강화할 계획이다.",
-      "keywords": [
-        "크래프톤",
-        "라온-1 미니",
-        "AI 모델"
-      ],
-      "source": "Google News AI (KR)",
-      "date": "11월 25일",
-      "publishedAt": "2026-11-25T23:57:10.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lOGo1VmtpaHU4NVJlclNPR0xHdl9OMXdrU180TnFDdkRpa3FYMURNYVRoMGJDbE43cU91V3BxTDBEcFYyWTZHN1FmTVpZNF9VT0JuVmtfVDdGZVoxai0wa0VGSGJ4d1NIY1E?oc=5",
-      "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "frontend",
       "title": "디자인 시스템이 있는데도 화면은 왜 제각각일까?",
       "summary": "대출 심사 플랫폼의 화면 일관성을 찾기 위한 노력에 대해 설명한다. 다양한 대출 상품에 따라 화면이 다르게 구성된 문제를 해결하고자 한다.",
       "summary_full": "토스뱅크의 Product Designer 신재희가 대출 심사 플랫폼의 화면 일관성을 높이기 위한 과정을 공유한다. 이 플랫폼은 대출 신청 건을 검토하는 내부 업무 툴로, 다양한 대출 상품에 따라 화면이 제각각이었다. 신재희는 복잡한 업무 툴에 일관성을 부여하기 위해 필요한 기준을 세우고, 이를 통해 사용자 경험을 개선하고자 한다. 디자인 시스템이 있음에도 불구하고 발생하는 화면의 불일치를 해결하는 방법을 논의한다.",
@@ -4685,18 +4619,18 @@
     {
       "category": "ai",
       "title": "크래프톤, 독자 개발 LLM ‘라온-1 미니’ 출시",
-      "summary": "크래프톤이 새로운 AI 모델인 ‘라온-1 미니’를 출시했다. 이는 AI 모델 경쟁을 더욱 치열하게 만들 것으로 예상된다.",
-      "summary_full": "크래프톤이 독자적으로 개발한 대규모 언어 모델(LLM) ‘라온-1 미니’를 출시했다. 이 모델은 다양한 AI 응용 프로그램에 활용될 수 있도록 설계되었다. 크래프톤의 이번 출시는 AI 모델 경쟁을 본격화하는 계기가 될 것으로 보인다. 업계에서는 이 모델이 향후 AI 기술 발전에 중요한 역할을 할 것으로 기대하고 있다.",
+      "summary": "크래프톤이 자사 개발의 대규모 언어 모델인 ‘라온-1 미니’를 출시했다. 이로 인해 AI 모델 경쟁이 본격화되고 있다.",
+      "summary_full": "크래프톤은 독자적으로 개발한 대규모 언어 모델 ‘라온-1 미니’를 출시했다. 이 모델은 다양한 AI 응용 프로그램에 활용될 수 있도록 설계되었다. 이번 출시로 인해 국내 AI 모델 경쟁이 더욱 치열해질 것으로 예상된다. 크래프톤은 AI 기술 발전에 기여하고자 지속적인 연구개발을 이어갈 계획이다.",
       "keywords": [
         "크래프톤",
         "라온-1 미니",
-        "AI 모델"
+        "AI 모델 경쟁"
       ],
       "source": "Google News AI (KR)",
       "date": "11월 25일",
       "publishedAt": "2026-11-25T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEWF9USmtPQUdIajlhN2xSOTMyTkhTUXkydVJGREw4YlRMTG5XOWJSc3FwQVFoVno2RUd5MlU0d3hvcXBpd0tSOWM5cnpmU2lPaU9aenhSWVVzdmxTUFBKa01n?oc=5",
-      "collectedAt": "2026-12-30"
+      "collectedAt": "2026-12-31"
     },
     {
       "category": "ai",
@@ -4716,22 +4650,6 @@
     },
     {
       "category": "ai",
-      "title": "GPT-6 모델, 내재된 단백질 디자인 능력 시연",
-      "summary": "GPT-6 모델이 추론과 코드를 활용하여 단백질 구조와 서열을 설계합니다. 실험실 테스트에서 다섯 가지 타겟에 대한 결합 증거가 발견되었습니다.",
-      "summary_full": "GPT-6 모델은 단백질 구조와 서열을 설계하는 데 있어 뛰어난 능력을 보여주고 있습니다. 이 모델은 추론과 프로그래밍 코드를 활용하여 단백질 디자인을 수행합니다. 최근 실험실 테스트에서 다섯 가지 타겟에 대한 결합 증거가 발견되어 그 유용성이 입증되었습니다. 이러한 결과는 단백질 디자인 분야에서 AI의 잠재력을 더욱 확장할 수 있는 가능성을 제시합니다.",
-      "keywords": [
-        "GPT-6",
-        "단백질 디자인",
-        "AI"
-      ],
-      "source": "OpenAI News",
-      "date": "11월 24일",
-      "publishedAt": "2026-11-24T13:00:00.000Z",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "ai",
       "title": "사이오닉에이아이, LLM 게이트웨이 ‘OpenGateway’ 출시",
       "summary": "사이오닉에이아이가 새로운 LLM 게이트웨이인 ‘OpenGateway’를 출시했다. 이 제품은 생성 속도를 최대 5배 향상시킨다.",
       "summary_full": "사이오닉에이아이가 최신 LLM 게이트웨이인 ‘OpenGateway’를 출시했다. 이 게이트웨이는 생성 속도를 최대 5배까지 증가시켜 사용자에게 더 빠른 서비스를 제공한다. 이를 통해 기업들은 AI 기반 솔루션을 더욱 효율적으로 활용할 수 있게 된다. 사이오닉에이아이는 이 기술을 통해 시장에서의 경쟁력을 강화할 계획이다.",
@@ -4745,38 +4663,6 @@
       "publishedAt": "2026-11-24T03:31:04.000Z",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KdnVmdHdLNVQ4S0pEUkdjZUYydk9fbWJETWQ0R1lnYzdwY0pfSDJPVGZtUjNUb1huUVEtV1htUExTUk1adlU0bHVIQ0QzbG5BRkJobHlpbkFqNTZxeklnUGx0bm5NTlhF0gFsQVVfeXFMTXdNUkVoT1NPdnA1cUllaktzdG1GcHM4Z1hKMlNwTjlmU3IwNzFuX3RXMWFsMkw1SnRiaTNMWWxsWGN0SC0zZGlLY2xxaEZqR0ZJLXdCYTQ0a2pYZm1ZdjdiVTZMa0xOXzhsOUhr?oc=5",
       "collectedAt": "2026-12-07"
-    },
-    {
-      "category": "design",
-      "title": "AI 2027 컨퍼런스 소개",
-      "summary": "AI가 디자인과 구축 방식을 변화시키고 있으며, 2027년의 전망을 논의하는 온라인 반일 행사입니다.",
-      "summary_full": "2026년 12월 1일, SmashingConf가 AI 2027 컨퍼런스를 개최합니다. 이 행사에서는 현재 AI의 위치와 2027년에 기대할 수 있는 사항을 점검합니다. AI의 성숙함에 따라 UX 디자이너와 디자인 시스템 엔지니어의 작업 흐름을 어떻게 향상시킬 수 있는지 배울 필요가 있습니다.",
-      "keywords": [
-        "AI",
-        "디자인",
-        "컨퍼런스"
-      ],
-      "source": "smashingmagazine.com",
-      "date": "11월 17일",
-      "publishedAt": "2026-11-17T12:00:00.000Z",
-      "url": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
-      "collectedAt": "2026-11-30"
-    },
-    {
-      "category": "ai",
-      "title": "Le Chonk의 지능을 활용한 Mistral Studio",
-      "summary": "Mistral Studio를 통해 기업 에이전트, 워크플로우 및 앱을 더 빠르게 구축하고 배포할 수 있습니다. Le Chonk는 모델, 데이터 및 인프라에 대한 완전한 제어를 제공합니다.",
-      "summary_full": "Mistral Studio는 기업 에이전트와 앱을 신속하게 구축하고 배포할 수 있는 솔루션입니다. Le Chonk는 이러한 과정에서 지능을 활용하여 효율성을 극대화합니다. 사용자는 모델, 데이터 및 인프라에 대한 완전한 제어를 통해 맞춤형 솔루션을 개발할 수 있습니다. 이를 통해 기업의 디지털 전환을 가속화할 수 있습니다.",
-      "keywords": [
-        "Mistral Studio",
-        "Le Chonk",
-        "기업 에이전트"
-      ],
-      "source": "Mistral AI",
-      "date": "11월 5일",
-      "publishedAt": "2026-11-05T12:00:14.000Z",
-      "url": "https://mistral.ai/news/build-with-studio",
-      "collectedAt": "2026-11-30"
     },
     {
       "category": "ai",
@@ -4829,18 +4715,18 @@
     {
       "category": "design",
       "title": "죽은 언어를 위한 디자인",
-      "summary": "모든 언어 앱은 라틴어를 위한 교육 방법을 계승했다. 이러한 배경을 이해하는 것이 앱 자체에서 배울 수 있는 것보다 더 유용한 디자인 교훈이다.",
-      "summary_full": "1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 학생들은 이를 통과하기 위해 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 배경이 현재 언어 앱의 디자인에 영향을 미쳤다. 결국, 언어 학습의 접근 방식은 라틴어 교육에서 유래한 것이다.",
+      "summary": "모든 언어 앱은 라틴어를 위해 만들어진 교수법을 계승했다. 이러한 배경을 이해하는 것이 앱 자체가 가르치는 것보다 더 유용한 디자인 교훈이 된다.",
+      "summary_full": "1788년 프로이센은 대학 및 공무원 진입을 위한 표준화된 국가 시험인 아비투르를 도입했다. 학생들은 이를 통과하기 위해 측정 가능하고 평가 가능한 지식을 보여줘야 했다. 이러한 역사적 맥락이 현재 언어 학습 앱의 디자인에 영향을 미쳤다. 따라서 언어 앱의 설계 원리를 이해하는 것이 중요하다.",
       "keywords": [
         "언어 앱",
         "라틴어",
-        "교육 방법"
+        "디자인 교훈"
       ],
       "source": "alistapart.com",
       "date": "6월 30일",
       "publishedAt": "2026-06-30T16:22:27.000Z",
       "url": "https://alistapart.com/article/designed-for-a-dead-language/",
-      "collectedAt": "2026-12-30"
+      "collectedAt": "2026-12-31"
     }
   ]
 }
